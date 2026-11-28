@@ -70,7 +70,8 @@ export function buildCheckout(body, promoConfig = null) {
       }
     }
 
-    let unitPrice = Number(variant.price);
+    const regularUnitPrice = Number(variant.price);
+    let unitPrice = regularUnitPrice;
     if (campaignActive) {
       if (hasKvConfig) {
         const discounts = Array.isArray(promoConfig.productDiscounts) ? promoConfig.productDiscounts : [];
@@ -117,10 +118,19 @@ export function buildCheckout(body, promoConfig = null) {
       if (offer) unitPrice = money(unitPrice * (1 - offer.discountPercent / 100));
     }
 
-    return { id: `${product.id}__${variant.id}`, productId: product.id, variantId: variant.id, title: `${product.name} — ${variant.name} (x${quantity})`, quantity, lineTotal: money(unitPrice * quantity) };
+    return {
+      id: `${product.id}__${variant.id}`,
+      productId: product.id,
+      variantId: variant.id,
+      title: `${product.name} — ${variant.name} (x${quantity})`,
+      quantity,
+      regularLineTotal: money(regularUnitPrice * quantity),
+      lineTotal: money(unitPrice * quantity)
+    };
   });
 
-  let subtotal = money(items.reduce((sum, item) => sum + item.lineTotal, 0));
+  const subtotalRegular = money(items.reduce((sum, item) => sum + item.regularLineTotal, 0));
+  let subtotalAfterPromos = money(items.reduce((sum, item) => sum + item.lineTotal, 0));
 
   // Evaluar Combos / Packs Sinergia desde PROMOTIONS_KV
   if (hasKvConfig && Array.isArray(promoConfig.combos) && promoConfig.combos.length > 0) {
@@ -168,47 +178,64 @@ export function buildCheckout(body, promoConfig = null) {
           if (bundleDiscount > 0) comboDiscountTotal += bundleDiscount;
         }
       }
-      subtotal = money(Math.max(0, subtotal - comboDiscountTotal));
+      subtotalAfterPromos = money(Math.max(0, subtotalAfterPromos - comboDiscountTotal));
     }
   }
 
+  const promoSavings = money(Math.max(0, subtotalRegular - subtotalAfterPromos));
+  let subtotal = subtotalAfterPromos;
+  let useRegularAllocation = false;
+  let couponApplied = "";
+
   const couponCode = typeof body.couponCode === "string" ? body.couponCode.trim().toUpperCase() : "";
   if (couponCode) {
+    let couponDiscount = 0;
     if (hasKvConfig) {
       const coupons = Array.isArray(promoConfig.coupons) ? promoConfig.coupons : [];
       const coupon = coupons.find(entry => String(entry.code || "").trim().toUpperCase() === couponCode);
       const validUses = !coupon?.maxUses || Number(coupon.usedCount || 0) < Number(coupon.maxUses);
-      if (!coupon || coupon.enabled === false || !isDateWithinRange(coupon.startDate, coupon.endDate, now) || !validUses || subtotal < Number(coupon.minSpend || 0)) {
+      if (!coupon || coupon.enabled === false || !isDateWithinRange(coupon.startDate, coupon.endDate, now) || !validUses || subtotalRegular < Number(coupon.minSpend || 0)) {
         throw new Error("El cupón no es válido para este pedido. Revisa su vigencia y el monto mínimo.");
       }
-      const discount = coupon.discountType === "percent"
-        ? subtotal * (Number(coupon.discountValue || 0) / 100)
-        : Math.min(subtotal, Number(coupon.discountValue || 0));
-      subtotal = money(Math.max(0, subtotal - discount));
+      couponDiscount = coupon.discountType === "percent"
+        ? subtotalRegular * (Number(coupon.discountValue || 0) / 100)
+        : Math.min(subtotalRegular, Number(coupon.discountValue || 0));
     } else {
       const coupon = SERVER_PROMOTIONS.coupons.find(entry => entry.code === couponCode && isDateWithinRange(entry.startDate, entry.endDate, now));
-      if (!coupon || subtotal < coupon.minSpend) throw new Error("El cupón no es válido para este pedido. Revisa su vigencia y el monto mínimo.");
-      const discount = coupon.type === "percent" ? subtotal * coupon.value / 100 : Math.min(subtotal, coupon.value);
-      subtotal = money(Math.max(0, subtotal - discount));
+      if (!coupon || subtotalRegular < coupon.minSpend) throw new Error("El cupón no es válido para este pedido. Revisa su vigencia y el monto mínimo.");
+      couponDiscount = coupon.type === "percent" ? subtotalRegular * coupon.value / 100 : Math.min(subtotalRegular, coupon.value);
+    }
+
+    // Regla de No Acumulación: solo aplicar cupón si supera el ahorro de promos/combos
+    if (couponDiscount > promoSavings) {
+      subtotal = money(Math.max(0, subtotalRegular - couponDiscount));
+      useRegularAllocation = true;
+      couponApplied = couponCode;
     }
   }
 
   const shipping = SHIPPING[body.shippingId];
   if (!shipping) throw new Error("Selecciona una opción de envío válida.");
   const cardFee = money((subtotal + shipping.price) * 0.0471);
+  const allocationBase = useRegularAllocation ? subtotalRegular : items.reduce((sum, entry) => sum + entry.lineTotal, 0);
   const finalItems = items.map(item => ({
     id: item.id,
     title: item.title,
     quantity: 1,
     currency_id: "PEN",
-    unit_price: money(item.lineTotal * (subtotal / Math.max(0.01, items.reduce((sum, entry) => sum + entry.lineTotal, 0))))
+    unit_price: money((useRegularAllocation ? item.regularLineTotal : item.lineTotal) * (subtotal / Math.max(0.01, allocationBase)))
   }));
   const allocatedProducts = money(finalItems.reduce((sum, item) => sum + item.unit_price, 0));
   if (subtotal > 0 && allocatedProducts !== subtotal) finalItems[0].unit_price = money(finalItems[0].unit_price + subtotal - allocatedProducts);
   if (shipping.price > 0) finalItems.push({ id: `envio-${body.shippingId}`, title: `Envío: ${shipping.name}`, quantity: 1, currency_id: "PEN", unit_price: shipping.price });
   if (cardFee > 0) finalItems.push({ id: "recargo-tarjeta-mp", title: "Comisión pasarela tarjeta (3.99% + IGV)", quantity: 1, currency_id: "PEN", unit_price: cardFee });
 
-  return { items: finalItems, total: money(subtotal + shipping.price + cardFee), externalReference: `BN-${crypto.randomUUID()}` };
+  return {
+    items: finalItems,
+    total: money(subtotal + shipping.price + cardFee),
+    couponApplied,
+    externalReference: `BN-${crypto.randomUUID()}`
+  };
 }
 
 export { SHIPPING };

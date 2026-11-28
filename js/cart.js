@@ -182,12 +182,19 @@ class BionativaCart {
       return false;
     }
 
-    const promoEval = window.BionativaPromotions.evaluateCart(this.items, null);
-    const currentSubtotal = promoEval.finalSubtotal;
-    const result = window.BionativaPromotions.validateCoupon(code, currentSubtotal);
+    const regularEval = window.BionativaPromotions.evaluateCart(this.items, null);
+    const result = window.BionativaPromotions.validateCoupon(code, regularEval.subtotalRegular);
 
     if (!result.valid) {
       if (!silent) this.showToast(result.error, "warning");
+      return false;
+    }
+
+    const promoSavings = regularEval.productDiscountTotal + regularEval.volumeDiscountTotal + (regularEval.comboDiscountTotal || 0);
+    if (promoSavings > 0 && result.discountAmount <= promoSavings) {
+      if (!silent) {
+        this.showToast("Tus promociones/packs activos ya superan este cupón (descuentos no acumulables).", "info");
+      }
       return false;
     }
 
@@ -197,7 +204,10 @@ class BionativaCart {
     } catch (e) {}
 
     if (!silent) {
-      this.showToast(`¡Cupón ${result.code} aplicado con éxito! Ahorras S/ ${result.discountAmount.toFixed(2)}`, "success");
+      const msg = promoSavings > 0
+        ? `¡Cupón ${result.code} aplicado! Reemplazó otras promos por un mayor ahorro de S/ ${result.discountAmount.toFixed(2)}`
+        : `¡Cupón ${result.code} aplicado con éxito! Ahorras S/ ${result.discountAmount.toFixed(2)}`;
+      this.showToast(msg, "success");
     }
     this.updateUI();
     return true;

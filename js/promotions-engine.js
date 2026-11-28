@@ -430,28 +430,69 @@ class BionativaPromotionsEngine {
 
     comboDiscountTotal = Number(comboDiscountTotal.toFixed(2));
     const subtotalAfterCombos = Math.max(0, Number((subtotalAfterVolume - comboDiscountTotal).toFixed(2)));
+    const promoSavings = Number((productDiscountTotal + volumeDiscountTotal + comboDiscountTotal).toFixed(2));
 
-    // Evaluar Cupón
+    // Regla de No Acumulación: entre promociones (producto/volumen/combo) y cupón, aplica el mayor beneficio
     let couponResult = null;
     let couponDiscountTotal = 0;
+    let finalItems = evaluatedItems;
+    let finalProductDiscountTotal = Number(productDiscountTotal.toFixed(2));
+    let finalVolumeDiscountTotal = Number(volumeDiscountTotal.toFixed(2));
+    let finalComboDiscountTotal = comboDiscountTotal;
+    let finalAppliedCombos = appliedCombos;
+    let finalSubtotal = subtotalAfterCombos;
 
     if (appliedCouponCode) {
-      couponResult = this.validateCoupon(appliedCouponCode, subtotalAfterCombos);
+      couponResult = this.validateCoupon(appliedCouponCode, subtotalRegular);
       if (couponResult.valid) {
-        couponDiscountTotal = couponResult.discountAmount;
+        if (couponResult.discountAmount > promoSavings) {
+          // El cupón otorga mayor ahorro: se aplica sobre el precio regular sin acumular otras promos
+          couponDiscountTotal = couponResult.discountAmount;
+          finalProductDiscountTotal = 0;
+          finalVolumeDiscountTotal = 0;
+          finalComboDiscountTotal = 0;
+          finalAppliedCombos = [];
+          finalItems = evaluatedItems.map(item => {
+            const qty = Number(item.quantity) || 1;
+            const regPrice = item.pricing?.regularPrice || Number(item.price) || 0;
+            return {
+              ...item,
+              pricing: {
+                ...(item.pricing || {}),
+                hasDiscount: false,
+                promoPrice: regPrice,
+                discountPercent: 0,
+                savings: 0,
+                badge: null
+              },
+              volumeRule: null,
+              volumeDiscount: 0,
+              lineTotal: Number((regPrice * qty).toFixed(2))
+            };
+          });
+          finalSubtotal = Math.max(0, Number((subtotalRegular - couponDiscountTotal).toFixed(2)));
+        } else {
+          // Las promociones/combos vigentes ya superan o igualan al cupón: no se acumulan
+          couponResult = {
+            ...couponResult,
+            valid: false,
+            nonStackableBlocked: true,
+            discountAmount: 0,
+            error: "Las promociones o packs activos ya te dan un mayor ahorro y no son acumulables con cupones."
+          };
+        }
       }
     }
 
-    const totalSavings = Number((productDiscountTotal + volumeDiscountTotal + comboDiscountTotal + couponDiscountTotal).toFixed(2));
-    const finalSubtotal = Math.max(0, Number((subtotalAfterCombos - couponDiscountTotal).toFixed(2)));
+    const totalSavings = Number((finalProductDiscountTotal + finalVolumeDiscountTotal + finalComboDiscountTotal + couponDiscountTotal).toFixed(2));
 
     return {
-      items: evaluatedItems,
+      items: finalItems,
       subtotalRegular: Number(subtotalRegular.toFixed(2)),
-      productDiscountTotal: Number(productDiscountTotal.toFixed(2)),
-      volumeDiscountTotal: Number(volumeDiscountTotal.toFixed(2)),
-      comboDiscountTotal: comboDiscountTotal,
-      appliedCombos: appliedCombos,
+      productDiscountTotal: finalProductDiscountTotal,
+      volumeDiscountTotal: finalVolumeDiscountTotal,
+      comboDiscountTotal: finalComboDiscountTotal,
+      appliedCombos: finalAppliedCombos,
       couponDiscountTotal: Number(couponDiscountTotal.toFixed(2)),
       couponResult: couponResult,
       totalSavings: totalSavings,

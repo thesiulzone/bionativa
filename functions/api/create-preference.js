@@ -17,6 +17,41 @@ export async function onRequestPost({ request, env }) {
       }
     }
     const checkout = buildCheckout(body, kvConfig);
+
+    // Control anti-abuso de cupones por IP (24h), DNI/RUC y Correo (30 días) en PROMOTIONS_KV
+    const clientIp = (request.headers.get("CF-Connecting-IP") || request.headers.get("X-Forwarded-For") || "").split(",")[0].trim();
+    const payerDoc = String(body.payer?.doc || "").replace(/\s+/g, "").toUpperCase();
+    const payerEmail = String(body.payer?.email || "").trim().toLowerCase();
+    const usedCoupon = checkout.couponApplied;
+    const MAX_IP_COUPON_ATTEMPTS = 2;
+
+    let ipUsageCount = 0;
+    const ipKey = usedCoupon && clientIp ? `promo_usage:ip:${usedCoupon}:${clientIp}` : null;
+    const docKey = usedCoupon && payerDoc.length >= 6 ? `promo_usage:doc:${usedCoupon}:${payerDoc}` : null;
+    const emailKey = usedCoupon && payerEmail && payerEmail !== "cliente@bionativalab.com" ? `promo_usage:email:${usedCoupon}:${payerEmail}` : null;
+
+    if (usedCoupon && env?.PROMOTIONS_KV) {
+      if (docKey) {
+        const docUsed = await env.PROMOTIONS_KV.get(docKey);
+        if (docUsed) {
+          return Response.json({ error: `El documento ingresado ya utilizó el cupón ${usedCoupon}.` }, { status: 400 });
+        }
+      }
+      if (emailKey) {
+        const emailUsed = await env.PROMOTIONS_KV.get(emailKey);
+        if (emailUsed) {
+          return Response.json({ error: `El correo ingresado ya utilizó el cupón ${usedCoupon}.` }, { status: 400 });
+        }
+      }
+      if (ipKey) {
+        const ipData = await env.PROMOTIONS_KV.get(ipKey, "json").catch(() => null);
+        ipUsageCount = Number(ipData?.count || 0);
+        if (ipUsageCount >= MAX_IP_COUPON_ATTEMPTS) {
+          return Response.json({ error: `Se alcanzó el límite de uso del cupón ${usedCoupon} desde tu conexión actual.` }, { status: 429 });
+        }
+      }
+    }
+
     const origin = new URL(request.url).origin;
     const shippingDetails = body.payer?.shippingDetails || {};
     const isProvince = body.shippingId === "provincia-agencia" || shippingDetails.mode === "provincia";
@@ -59,6 +94,17 @@ export async function onRequestPost({ request, env }) {
     });
     const preferenceData = await mpResponse.json();
     if (!mpResponse.ok) return Response.json({ error: "Mercado Pago no pudo crear la preferencia." }, { status: 502 });
+
+    // Registrar uso del cupón en KV solo tras crear la preferencia exitosamente
+    if (usedCoupon && env?.PROMOTIONS_KV) {
+      const writes = [];
+      const nowIso = new Date().toISOString();
+      if (docKey) writes.push(env.PROMOTIONS_KV.put(docKey, nowIso, { expirationTtl: 60 * 60 * 24 * 30 }));
+      if (emailKey) writes.push(env.PROMOTIONS_KV.put(emailKey, nowIso, { expirationTtl: 60 * 60 * 24 * 30 }));
+      if (ipKey) writes.push(env.PROMOTIONS_KV.put(ipKey, JSON.stringify({ count: ipUsageCount + 1, lastAt: nowIso }), { expirationTtl: 60 * 60 * 24 }));
+      await Promise.allSettled(writes);
+    }
+
     return Response.json({ id: preferenceData.id, init_point: preferenceData.init_point, total: checkout.total });
   } catch (error) {
     return Response.json({ error: error.message || "No se pudo validar el pedido." }, { status: 400 });
