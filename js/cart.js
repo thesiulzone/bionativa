@@ -348,7 +348,7 @@ class BionativaCart {
     if (totalEl) totalEl.textContent = `S/ ${this.getTotal().toFixed(2)}`;
 
     // Manejo de desglose de descuentos
-    const promoSavings = promoEval.productDiscountTotal + promoEval.volumeDiscountTotal;
+    const promoSavings = promoEval.productDiscountTotal + promoEval.volumeDiscountTotal + (promoEval.comboDiscountTotal || 0);
     if (regularRowEl && regularSubtotalEl) {
       if (promoEval.totalSavings > 0) {
         regularRowEl.classList.remove("hidden");

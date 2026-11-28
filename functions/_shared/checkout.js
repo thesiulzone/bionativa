@@ -117,10 +117,61 @@ export function buildCheckout(body, promoConfig = null) {
       if (offer) unitPrice = money(unitPrice * (1 - offer.discountPercent / 100));
     }
 
-    return { id: `${product.id}__${variant.id}`, title: `${product.name} — ${variant.name} (x${quantity})`, quantity, lineTotal: money(unitPrice * quantity) };
+    return { id: `${product.id}__${variant.id}`, productId: product.id, variantId: variant.id, title: `${product.name} — ${variant.name} (x${quantity})`, quantity, lineTotal: money(unitPrice * quantity) };
   });
 
   let subtotal = money(items.reduce((sum, item) => sum + item.lineTotal, 0));
+
+  // Evaluar Combos / Packs Sinergia desde PROMOTIONS_KV
+  if (hasKvConfig && Array.isArray(promoConfig.combos) && promoConfig.combos.length > 0) {
+    const activeCombos = promoConfig.combos
+      .filter(c => c && c.enabled !== false && Array.isArray(c.items) && c.items.length > 0 && (Number(c.comboPrice) > 0 || Number(c.savings) > 0))
+      .sort((a, b) => Number(b.savings || 0) - Number(a.savings || 0));
+
+    if (activeCombos.length > 0) {
+      const remainingUnits = items.map(item => ({
+        productId: item.productId,
+        variantId: item.variantId,
+        remaining: item.quantity,
+        effectiveUnitPrice: item.quantity > 0 ? (item.lineTotal / item.quantity) : 0
+      }));
+
+      let comboDiscountTotal = 0;
+      for (const combo of activeCombos) {
+        while (true) {
+          const allocations = [];
+          let canForm = true;
+          for (const req of combo.items) {
+            const match = remainingUnits.find(u =>
+              u.remaining > 0 &&
+              u.productId === req.productId &&
+              (!req.variantId || u.variantId === req.variantId) &&
+              (allocations.filter(a => a === u).length < u.remaining)
+            );
+            if (!match) {
+              canForm = false;
+              break;
+            }
+            allocations.push(match);
+          }
+          if (!canForm) break;
+
+          let matchedCurrentTotal = 0;
+          for (const u of allocations) {
+            u.remaining -= 1;
+            matchedCurrentTotal += u.effectiveUnitPrice;
+          }
+          const targetComboPrice = Number(combo.comboPrice) || 0;
+          const bundleDiscount = targetComboPrice > 0
+            ? Math.max(0, matchedCurrentTotal - targetComboPrice)
+            : Math.min(matchedCurrentTotal, Number(combo.savings) || 0);
+          if (bundleDiscount > 0) comboDiscountTotal += bundleDiscount;
+        }
+      }
+      subtotal = money(Math.max(0, subtotal - comboDiscountTotal));
+    }
+  }
+
   const couponCode = typeof body.couponCode === "string" ? body.couponCode.trim().toUpperCase() : "";
   if (couponCode) {
     if (hasKvConfig) {

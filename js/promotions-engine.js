@@ -366,25 +366,92 @@ class BionativaPromotionsEngine {
     const productDiscountTotal = Math.max(0, subtotalRegular - subtotalWithProductDiscounts);
     const subtotalAfterVolume = Math.max(0, subtotalWithProductDiscounts - volumeDiscountTotal);
 
+    // Evaluar Combos / Packs Sinergia
+    let comboDiscountTotal = 0;
+    const appliedCombos = [];
+    const combos = (this.config.combos || []).filter(c =>
+      c && c.enabled !== false && Array.isArray(c.items) && c.items.length > 0 &&
+      (Number(c.comboPrice) > 0 || Number(c.savings) > 0)
+    );
+
+    if (combos.length > 0 && evaluatedItems.length > 0) {
+      // Pools de unidades disponibles con su precio unitario efectivo tras producto/volumen
+      const remainingUnits = evaluatedItems.map(item => {
+        const qty = Number(item.quantity) || 1;
+        return {
+          productId: item.productId,
+          variantId: item.variantId || null,
+          remaining: qty,
+          effectiveUnitPrice: qty > 0 ? (item.lineTotal / qty) : 0
+        };
+      });
+
+      const sortedCombos = [...combos].sort((a, b) => Number(b.savings || 0) - Number(a.savings || 0));
+
+      sortedCombos.forEach(combo => {
+        while (true) {
+          const allocations = [];
+          let canForm = true;
+
+          for (const req of combo.items) {
+            const match = remainingUnits.find(u =>
+              u.remaining > 0 &&
+              u.productId === req.productId &&
+              (!req.variantId || u.variantId === req.variantId) &&
+              (allocations.filter(a => a === u).length < u.remaining)
+            );
+            if (!match) {
+              canForm = false;
+              break;
+            }
+            allocations.push(match);
+          }
+
+          if (!canForm) break;
+
+          let matchedCurrentTotal = 0;
+          allocations.forEach(u => {
+            u.remaining -= 1;
+            matchedCurrentTotal += u.effectiveUnitPrice;
+          });
+
+          const targetComboPrice = Number(combo.comboPrice) || 0;
+          const bundleDiscount = targetComboPrice > 0
+            ? Math.max(0, matchedCurrentTotal - targetComboPrice)
+            : Math.min(matchedCurrentTotal, Number(combo.savings) || 0);
+
+          if (bundleDiscount > 0) {
+            comboDiscountTotal += bundleDiscount;
+            appliedCombos.push({ id: combo.id, name: combo.name, discount: Number(bundleDiscount.toFixed(2)) });
+          }
+        }
+      });
+    }
+
+    comboDiscountTotal = Number(comboDiscountTotal.toFixed(2));
+    const subtotalAfterCombos = Math.max(0, Number((subtotalAfterVolume - comboDiscountTotal).toFixed(2)));
+
     // Evaluar Cupón
     let couponResult = null;
     let couponDiscountTotal = 0;
 
     if (appliedCouponCode) {
-      couponResult = this.validateCoupon(appliedCouponCode, subtotalAfterVolume);
+      couponResult = this.validateCoupon(appliedCouponCode, subtotalAfterCombos);
       if (couponResult.valid) {
         couponDiscountTotal = couponResult.discountAmount;
       }
     }
 
-    const totalSavings = Number((productDiscountTotal + volumeDiscountTotal + couponDiscountTotal).toFixed(2));
-    const finalSubtotal = Math.max(0, Number((subtotalAfterVolume - couponDiscountTotal).toFixed(2)));
+    const totalSavings = Number((productDiscountTotal + volumeDiscountTotal + comboDiscountTotal + couponDiscountTotal).toFixed(2));
+    const finalSubtotal = Math.max(0, Number((subtotalAfterCombos - couponDiscountTotal).toFixed(2)));
 
     return {
       items: evaluatedItems,
       subtotalRegular: Number(subtotalRegular.toFixed(2)),
       productDiscountTotal: Number(productDiscountTotal.toFixed(2)),
       volumeDiscountTotal: Number(volumeDiscountTotal.toFixed(2)),
+      comboDiscountTotal: comboDiscountTotal,
+      appliedCombos: appliedCombos,
       couponDiscountTotal: Number(couponDiscountTotal.toFixed(2)),
       couponResult: couponResult,
       totalSavings: totalSavings,
