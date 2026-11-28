@@ -25,12 +25,36 @@ export const SERVER_PROMOTIONS = {
 };
 
 const money = value => Math.round((value + Number.EPSILON) * 100) / 100;
-const campaignActive = Date.now() >= Date.parse(SERVER_PROMOTIONS.startDate) && Date.now() <= Date.parse(SERVER_PROMOTIONS.endDate);
 
-export function buildCheckout(body) {
+function isDateWithinRange(startDate, endDate, now = Date.now()) {
+  if (startDate) {
+    const startMs = Date.parse(startDate);
+    if (!Number.isNaN(startMs) && now < startMs) return false;
+  }
+  if (endDate) {
+    const endMs = Date.parse(endDate);
+    if (!Number.isNaN(endMs) && now > endMs) return false;
+  }
+  return true;
+}
+
+function isCampaignActive(promoConfig, now = Date.now()) {
+  if (promoConfig && typeof promoConfig === "object") {
+    const camp = promoConfig.activeCampaign;
+    if (!camp || camp.status === "paused") return false;
+    return isDateWithinRange(camp.startDate, camp.endDate, now);
+  }
+  return isDateWithinRange(SERVER_PROMOTIONS.startDate, SERVER_PROMOTIONS.endDate, now);
+}
+
+export function buildCheckout(body, promoConfig = null) {
   if (!Array.isArray(body?.items) || body.items.length < 1 || body.items.length > 50) {
     throw new Error("El carrito no contiene productos válidos.");
   }
+
+  const now = Date.now();
+  const hasKvConfig = Boolean(promoConfig && typeof promoConfig === "object");
+  const campaignActive = isCampaignActive(promoConfig, now);
 
   const items = body.items.map(item => {
     const product = CATALOG.find(entry => entry.id === item.productId);
@@ -45,23 +69,77 @@ export function buildCheckout(body) {
         throw new Error(`Stock insuficiente para ${product.name} (${variant.name}). Disponible: ${Math.max(0, netStock)}.`);
       }
     }
+
     let unitPrice = Number(variant.price);
     if (campaignActive) {
-      const discount = SERVER_PROMOTIONS.productDiscounts.find(rule => rule.productId === product.id && rule.variantId === variant.id);
-      if (discount) unitPrice = discount.promoPrice;
+      if (hasKvConfig) {
+        const discounts = Array.isArray(promoConfig.productDiscounts) ? promoConfig.productDiscounts : [];
+        let rule = discounts.find(d =>
+          d.enabled !== false &&
+          d.targetType === "product" &&
+          d.targetId === product.id &&
+          (!d.variantId || d.variantId === variant.id)
+        );
+        if (!rule && product.category) {
+          rule = discounts.find(d =>
+            d.enabled !== false &&
+            d.targetType === "category" &&
+            d.targetId === product.category
+          );
+        }
+        if (rule) {
+          if (rule.promoPrice && Number(rule.promoPrice) > 0) {
+            unitPrice = Number(rule.promoPrice);
+          } else if (Number(rule.discountPercent) > 0) {
+            unitPrice = money(Math.max(0, unitPrice * (1 - Number(rule.discountPercent) / 100)));
+          }
+        }
+      } else {
+        const discount = SERVER_PROMOTIONS.productDiscounts.find(rule => rule.productId === product.id && rule.variantId === variant.id);
+        if (discount) unitPrice = discount.promoPrice;
+      }
     }
-    const offer = campaignActive && SERVER_PROMOTIONS.volumeOffers.find(rule => rule.productId === product.id && quantity >= rule.minQuantity);
-    if (offer) unitPrice = money(unitPrice * (1 - offer.discountPercent / 100));
+
+    if (hasKvConfig) {
+      const volumeOffers = (Array.isArray(promoConfig.volumeOffers) ? promoConfig.volumeOffers : [])
+        .filter(o => o.enabled !== false && o.productId === product.id && quantity >= Number(o.minQuantity || 0))
+        .sort((a, b) => Number(b.minQuantity) - Number(a.minQuantity));
+      const offer = volumeOffers[0];
+      if (offer) {
+        if (offer.discountType === "fixed_amount") {
+          unitPrice = money(Math.max(0, unitPrice - Number(offer.discountValue || 0)));
+        } else {
+          unitPrice = money(Math.max(0, unitPrice * (1 - Number(offer.discountValue || 0) / 100)));
+        }
+      }
+    } else {
+      const offer = campaignActive && SERVER_PROMOTIONS.volumeOffers.find(rule => rule.productId === product.id && quantity >= rule.minQuantity);
+      if (offer) unitPrice = money(unitPrice * (1 - offer.discountPercent / 100));
+    }
+
     return { id: `${product.id}__${variant.id}`, title: `${product.name} — ${variant.name} (x${quantity})`, quantity, lineTotal: money(unitPrice * quantity) };
   });
 
   let subtotal = money(items.reduce((sum, item) => sum + item.lineTotal, 0));
   const couponCode = typeof body.couponCode === "string" ? body.couponCode.trim().toUpperCase() : "";
   if (couponCode) {
-    const coupon = SERVER_PROMOTIONS.coupons.find(entry => entry.code === couponCode && Date.now() >= Date.parse(entry.startDate) && Date.now() <= Date.parse(entry.endDate));
-    if (!coupon || subtotal < coupon.minSpend) throw new Error("El cupón no es válido para este pedido. Revisa su vigencia y el monto mínimo.");
-    const discount = coupon.type === "percent" ? subtotal * coupon.value / 100 : Math.min(subtotal, coupon.value);
-    subtotal = money(Math.max(0, subtotal - discount));
+    if (hasKvConfig) {
+      const coupons = Array.isArray(promoConfig.coupons) ? promoConfig.coupons : [];
+      const coupon = coupons.find(entry => String(entry.code || "").trim().toUpperCase() === couponCode);
+      const validUses = !coupon?.maxUses || Number(coupon.usedCount || 0) < Number(coupon.maxUses);
+      if (!coupon || coupon.enabled === false || !isDateWithinRange(coupon.startDate, coupon.endDate, now) || !validUses || subtotal < Number(coupon.minSpend || 0)) {
+        throw new Error("El cupón no es válido para este pedido. Revisa su vigencia y el monto mínimo.");
+      }
+      const discount = coupon.discountType === "percent"
+        ? subtotal * (Number(coupon.discountValue || 0) / 100)
+        : Math.min(subtotal, Number(coupon.discountValue || 0));
+      subtotal = money(Math.max(0, subtotal - discount));
+    } else {
+      const coupon = SERVER_PROMOTIONS.coupons.find(entry => entry.code === couponCode && isDateWithinRange(entry.startDate, entry.endDate, now));
+      if (!coupon || subtotal < coupon.minSpend) throw new Error("El cupón no es válido para este pedido. Revisa su vigencia y el monto mínimo.");
+      const discount = coupon.type === "percent" ? subtotal * coupon.value / 100 : Math.min(subtotal, coupon.value);
+      subtotal = money(Math.max(0, subtotal - discount));
+    }
   }
 
   const shipping = SHIPPING[body.shippingId];

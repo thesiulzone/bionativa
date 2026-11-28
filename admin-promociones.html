@@ -744,6 +744,10 @@
             <select id="hero-slide-product-select" class="hidden w-full bg-slate-900 border border-slate-700 rounded-xl px-3 py-2 text-white focus:border-emerald-500 focus:outline-none"></select>
             <input type="text" id="hero-slide-url-input" placeholder="Ej: tienda?cat=fuerza-deporte" class="hidden w-full bg-slate-900 border border-slate-700 rounded-xl px-3 py-2 text-white focus:border-emerald-500 focus:outline-none" />
           </div>
+          <div>
+            <label class="block font-semibold text-slate-300 mb-1">Cupón automático al hacer clic <span class="text-slate-400 font-normal">(opcional)</span></label>
+            <input type="text" id="hero-slide-coupon" placeholder="Ej: SEMANABIONATIVA" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3 py-2 text-white font-mono uppercase focus:border-emerald-500 focus:outline-none" />
+          </div>
         </div>
 
         <!-- CARGA DE IMÁGENES DEL SLIDER + INDICACIÓN DE PÍXELES -->
@@ -1800,6 +1804,7 @@
         bundleSel.selectedIndex = 0;
       }
       document.getElementById("hero-slide-url-input").value = "";
+      document.getElementById("hero-slide-coupon").value = "";
       document.getElementById("hero-slide-img").value = "img/products/creatina-monohidratada-bolsa-1kg.jpg";
       document.getElementById("hero-slide-img2").value = "";
       document.getElementById("hero-img1-meta").textContent = "";
@@ -1833,6 +1838,7 @@
         document.getElementById("hero-slide-url-input").value = s.actionValue || "";
       }
 
+      document.getElementById("hero-slide-coupon").value = s.couponCode || "";
       document.getElementById("hero-slide-img").value = s.image || "";
       document.getElementById("hero-slide-img2").value = s.secondaryImage || "";
       document.getElementById("hero-img1-meta").textContent = "";
@@ -1986,6 +1992,7 @@
         buttonText: document.getElementById("hero-slide-btn-text").value.trim() || "Comprar pack",
         actionType,
         actionValue,
+        couponCode: (document.getElementById("hero-slide-coupon").value || "").trim().toUpperCase(),
         variantId: "bolsa-1kg",
         image: document.getElementById("hero-slide-img").value.trim(),
         imageAlt: document.getElementById("hero-slide-title").value.trim(),

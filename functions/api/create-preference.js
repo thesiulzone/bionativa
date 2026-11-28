@@ -8,7 +8,15 @@ export async function onRequestPost({ request, env }) {
 
   try {
     const body = await request.json();
-    const checkout = buildCheckout(body);
+    let kvConfig = null;
+    if (env?.PROMOTIONS_KV) {
+      try {
+        kvConfig = await env.PROMOTIONS_KV.get("bionativa_promotions_config_v1", "json");
+      } catch (e) {
+        kvConfig = null;
+      }
+    }
+    const checkout = buildCheckout(body, kvConfig);
     const origin = new URL(request.url).origin;
     const shippingDetails = body.payer?.shippingDetails || {};
     const isProvince = body.shippingId === "provincia-agencia" || shippingDetails.mode === "provincia";
