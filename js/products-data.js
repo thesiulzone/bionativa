@@ -17,7 +17,7 @@ const BIONATIVA_PRODUCTS = [
     "badge": "Más Vendido",
     "rating": 4.9,
     "reviewsCount": 148,
-    "image": "img/products/creatina-monohidratada-pote-1kg.jpg",
+    "image": "img/products/creatina-monohidratada-bolsa-1kg.jpg",
     "hasVariants": true,
     "defaultVariant": "bolsa-1kg",
     "variants": [
@@ -31,19 +31,6 @@ const BIONATIVA_PRODUCTS = [
         "packagingType": "bolsa",
         "sku": "BIO-CRE-BOL-1K",
         "image": "img/products/creatina-monohidratada-bolsa-1kg.jpg",
-        "weightGrams": 1000,
-        "stockStatus": "in_stock",
-        "activeLotId": "BN-CRE-2026-01"
-      },
-      {
-        "id": "pote-1kg",
-        "name": "Pote Plastificado 1 kg",
-        "price": 109.9,
-        "weight": "1 kg",
-        "format": "Pote HDPE Blanco Boticario con Precinto",
-        "packagingType": "pote",
-        "sku": "BIO-CRE-POT-1K",
-        "image": "img/products/creatina-monohidratada-pote-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
         "activeLotId": "BN-CRE-2026-01"
@@ -149,7 +136,7 @@ const BIONATIVA_PRODUCTS = [
     "badge": "Grado Americano",
     "rating": 4.8,
     "reviewsCount": 112,
-    "image": "img/products/proteina-suero-leche-80-pote-1kg.jpg",
+    "image": "img/products/proteina-suero-leche-80-bolsa-1kg.jpg",
     "hasVariants": true,
     "defaultVariant": "bolsa-1kg",
     "variants": [
@@ -163,19 +150,6 @@ const BIONATIVA_PRODUCTS = [
         "packagingType": "bolsa",
         "sku": "BIO-WPC-BOL-1K",
         "image": "img/products/proteina-suero-leche-80-bolsa-1kg.jpg",
-        "weightGrams": 1000,
-        "stockStatus": "in_stock",
-        "activeLotId": "BN-WPC-2026-01"
-      },
-      {
-        "id": "pote-1kg",
-        "name": "Pote Plastificado 1 kg",
-        "price": 155.1,
-        "weight": "1 kg",
-        "format": "Pote HDPE Blanco Boticario con Precinto",
-        "packagingType": "pote",
-        "sku": "BIO-WPC-POT-1K",
-        "image": "img/products/proteina-suero-leche-80-pote-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
         "activeLotId": "BN-WPC-2026-01"
@@ -277,7 +251,7 @@ const BIONATIVA_PRODUCTS = [
     "badge": "Salud Intestinal & Músculo",
     "rating": 4.8,
     "reviewsCount": 76,
-    "image": "img/products/glutamina-pura-pote-1kg.jpg",
+    "image": "img/products/glutamina-pura-bolsa-1kg.jpg",
     "hasVariants": true,
     "defaultVariant": "bolsa-1kg",
     "variants": [
@@ -291,19 +265,6 @@ const BIONATIVA_PRODUCTS = [
         "packagingType": "bolsa",
         "sku": "BIO-GLU-BOL-1K",
         "image": "img/products/glutamina-pura-bolsa-1kg.jpg",
-        "weightGrams": 1000,
-        "stockStatus": "in_stock",
-        "activeLotId": null
-      },
-      {
-        "id": "pote-1kg",
-        "name": "Pote Plastificado 1 kg",
-        "price": 104.9,
-        "weight": "1 kg",
-        "format": "Pote HDPE Blanco Boticario con Precinto",
-        "packagingType": "pote",
-        "sku": "BIO-GLU-POT-1K",
-        "image": "img/products/glutamina-pura-pote-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
         "activeLotId": null
@@ -394,7 +355,7 @@ const BIONATIVA_PRODUCTS = [
     "badge": "Óxido Nítrico & Circulación",
     "rating": 4.7,
     "reviewsCount": 64,
-    "image": "img/products/arginina-pura-pote-1kg.jpg",
+    "image": "img/products/arginina-pura-bolsa-1kg.jpg",
     "hasVariants": true,
     "defaultVariant": "bolsa-1kg",
     "variants": [
@@ -408,19 +369,6 @@ const BIONATIVA_PRODUCTS = [
         "packagingType": "bolsa",
         "sku": "BIO-ARG-BOL-1K",
         "image": "img/products/arginina-pura-bolsa-1kg.jpg",
-        "weightGrams": 1000,
-        "stockStatus": "in_stock",
-        "activeLotId": null
-      },
-      {
-        "id": "pote-1kg",
-        "name": "Pote Plastificado 1 kg",
-        "price": 109.9,
-        "weight": "1 kg",
-        "format": "Pote HDPE Blanco Boticario con Precinto",
-        "packagingType": "pote",
-        "sku": "BIO-ARG-POT-1K",
-        "image": "img/products/arginina-pura-pote-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
         "activeLotId": null
@@ -511,7 +459,7 @@ const BIONATIVA_PRODUCTS = [
     "badge": "100% Vegano",
     "rating": 4.7,
     "reviewsCount": 89,
-    "image": "img/products/proteina-soya-vegetal-pote-1kg.jpg",
+    "image": "img/products/proteina-soya-vegetal-bolsa-1kg.jpg",
     "hasVariants": true,
     "defaultVariant": "bolsa-1kg",
     "variants": [
@@ -525,19 +473,6 @@ const BIONATIVA_PRODUCTS = [
         "packagingType": "bolsa",
         "sku": "BIO-SOY-BOL-1K",
         "image": "img/products/proteina-soya-vegetal-bolsa-1kg.jpg",
-        "weightGrams": 1000,
-        "stockStatus": "in_stock",
-        "activeLotId": "BN-SOY-2026-01"
-      },
-      {
-        "id": "pote-1kg",
-        "name": "Pote Plastificado 1 kg",
-        "price": 47.9,
-        "weight": "1 kg",
-        "format": "Pote HDPE Blanco Boticario con Precinto",
-        "packagingType": "pote",
-        "sku": "BIO-SOY-POT-1K",
-        "image": "img/products/proteina-soya-vegetal-pote-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
         "activeLotId": "BN-SOY-2026-01"
@@ -657,19 +592,6 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-COL-2026-01"
       },
       {
-        "id": "pote-1kg",
-        "name": "Pote Plastificado 1 kg",
-        "price": 79.9,
-        "weight": "1 kg",
-        "format": "Pote HDPE Blanco Boticario con Precinto",
-        "packagingType": "pote",
-        "sku": "BIO-COL-POT-1K",
-        "image": "img/products/colageno-hidrolizado-pote-1kg.jpg",
-        "weightGrams": 1000,
-        "stockStatus": "in_stock",
-        "activeLotId": "BN-COL-2026-01"
-      },
-      {
         "id": "saco-20kg",
         "name": "Saco Industrial 20 kg (Mayorista / Granel)",
         "price": 1050,
@@ -765,7 +687,7 @@ const BIONATIVA_PRODUCTS = [
     "badge": "Articulaciones & Cartílago",
     "rating": 4.8,
     "reviewsCount": 94,
-    "image": "img/products/glucosamina-sulfato-pote-1kg.jpg",
+    "image": "img/products/glucosamina-sulfato-bolsa-1kg.jpg",
     "hasVariants": true,
     "defaultVariant": "bolsa-1kg",
     "variants": [
@@ -779,19 +701,6 @@ const BIONATIVA_PRODUCTS = [
         "packagingType": "bolsa",
         "sku": "BIO-GLS-BOL-1K",
         "image": "img/products/glucosamina-sulfato-bolsa-1kg.jpg",
-        "weightGrams": 1000,
-        "stockStatus": "in_stock",
-        "activeLotId": "BN-GLS-2026-01"
-      },
-      {
-        "id": "pote-1kg",
-        "name": "Pote Plastificado 1 kg",
-        "price": 92.9,
-        "weight": "1 kg",
-        "format": "Pote HDPE Blanco Boticario con Precinto",
-        "packagingType": "pote",
-        "sku": "BIO-GLS-POT-1K",
-        "image": "img/products/glucosamina-sulfato-pote-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
         "activeLotId": "BN-GLS-2026-01"
@@ -892,7 +801,7 @@ const BIONATIVA_PRODUCTS = [
     "badge": "Vitamina C Alcalina",
     "rating": 4.9,
     "reviewsCount": 132,
-    "image": "img/products/ascorbato-de-sodio-pote-1kg.jpg",
+    "image": "img/products/ascorbato-de-sodio-bolsa-1kg.jpg",
     "hasVariants": true,
     "defaultVariant": "bolsa-1kg",
     "variants": [
@@ -906,19 +815,6 @@ const BIONATIVA_PRODUCTS = [
         "packagingType": "bolsa",
         "sku": "BIO-ASC-BOL-1K",
         "image": "img/products/ascorbato-de-sodio-bolsa-1kg.jpg",
-        "weightGrams": 1000,
-        "stockStatus": "in_stock",
-        "activeLotId": null
-      },
-      {
-        "id": "pote-1kg",
-        "name": "Pote Plastificado 1 kg",
-        "price": 149.9,
-        "weight": "1 kg",
-        "format": "Pote HDPE Blanco Boticario con Precinto",
-        "packagingType": "pote",
-        "sku": "BIO-ASC-POT-1K",
-        "image": "img/products/ascorbato-de-sodio-pote-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
         "activeLotId": null
@@ -1024,19 +920,6 @@ const BIONATIVA_PRODUCTS = [
         "packagingType": "bolsa",
         "sku": "BIO-ESP-BOL-1K",
         "image": "img/products/espirulina-pura-bolsa-1kg.jpg",
-        "weightGrams": 1000,
-        "stockStatus": "in_stock",
-        "activeLotId": "BN-ESP-2026-01"
-      },
-      {
-        "id": "pote-1kg",
-        "name": "Pote Plastificado 1 kg",
-        "price": 107.25,
-        "weight": "1 kg",
-        "format": "Pote HDPE Blanco Boticario con Precinto",
-        "packagingType": "pote",
-        "sku": "BIO-ESP-POT-1K",
-        "image": "img/products/espirulina-pura-pote-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
         "activeLotId": "BN-ESP-2026-01"
@@ -1155,19 +1038,6 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": null
       },
       {
-        "id": "pote-1kg",
-        "name": "Pote Plastificado 1 kg",
-        "price": 229.35,
-        "weight": "1 kg",
-        "format": "Pote HDPE Blanco Boticario con Precinto",
-        "packagingType": "pote",
-        "sku": "BIO-TEV-POT-1K",
-        "image": "img/products/te-verde-extracto-pote-1kg.jpg",
-        "weightGrams": 1000,
-        "stockStatus": "in_stock",
-        "activeLotId": null
-      },
-      {
         "id": "tambor-25kg",
         "name": "Tambor Industrial 25 kg (Mayorista / Granel)",
         "price": 4100,
@@ -1251,7 +1121,7 @@ const BIONATIVA_PRODUCTS = [
     "badge": "Estrella Digestiva & Músculo",
     "rating": 4.9,
     "reviewsCount": 220,
-    "image": "img/products/citrato-de-magnesio-pote-1kg.jpg",
+    "image": "img/products/citrato-de-magnesio-bolsa-1kg.jpg",
     "hasVariants": true,
     "defaultVariant": "bolsa-1kg",
     "variants": [
@@ -1265,19 +1135,6 @@ const BIONATIVA_PRODUCTS = [
         "packagingType": "bolsa",
         "sku": "BIO-CMG-BOL-1K",
         "image": "img/products/citrato-de-magnesio-bolsa-1kg.jpg",
-        "weightGrams": 1000,
-        "stockStatus": "in_stock",
-        "activeLotId": "BN-CMG-2026-01"
-      },
-      {
-        "id": "pote-1kg",
-        "name": "Pote Plastificado 1 kg",
-        "price": 49.9,
-        "weight": "1 kg",
-        "format": "Pote HDPE Blanco Boticario con Precinto",
-        "packagingType": "pote",
-        "sku": "BIO-CMG-POT-1K",
-        "image": "img/products/citrato-de-magnesio-pote-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
         "activeLotId": "BN-CMG-2026-01"
@@ -1382,7 +1239,7 @@ const BIONATIVA_PRODUCTS = [
     "badge": "Sueño Profundo & Cero Laxante",
     "rating": 5,
     "reviewsCount": 198,
-    "image": "img/products/glicinato-de-magnesio-pote-1kg.jpg",
+    "image": "img/products/glicinato-de-magnesio-bolsa-1kg.jpg",
     "hasVariants": true,
     "defaultVariant": "bolsa-1kg",
     "variants": [
@@ -1396,19 +1253,6 @@ const BIONATIVA_PRODUCTS = [
         "packagingType": "bolsa",
         "sku": "BIO-GMG-BOL-1K",
         "image": "img/products/glicinato-de-magnesio-bolsa-1kg.jpg",
-        "weightGrams": 1000,
-        "stockStatus": "in_stock",
-        "activeLotId": "BN-GMG-2026-01"
-      },
-      {
-        "id": "pote-1kg",
-        "name": "Pote Plastificado 1 kg",
-        "price": 89.9,
-        "weight": "1 kg",
-        "format": "Pote HDPE Blanco Boticario con Precinto",
-        "packagingType": "pote",
-        "sku": "BIO-GMG-POT-1K",
-        "image": "img/products/glicinato-de-magnesio-pote-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
         "activeLotId": "BN-GMG-2026-01"
@@ -1509,7 +1353,7 @@ const BIONATIVA_PRODUCTS = [
     "badge": "Huesos & Purificación",
     "rating": 4.8,
     "reviewsCount": 140,
-    "image": "img/products/cloruro-de-magnesio-pote-1kg.jpg",
+    "image": "img/products/cloruro-de-magnesio-bolsa-1kg.jpg",
     "hasVariants": true,
     "defaultVariant": "bolsa-1kg",
     "variants": [
@@ -1523,19 +1367,6 @@ const BIONATIVA_PRODUCTS = [
         "packagingType": "bolsa",
         "sku": "BIO-CLMG-BOL-1K",
         "image": "img/products/cloruro-de-magnesio-bolsa-1kg.jpg",
-        "weightGrams": 1000,
-        "stockStatus": "in_stock",
-        "activeLotId": null
-      },
-      {
-        "id": "pote-1kg",
-        "name": "Pote Plastificado 1 kg",
-        "price": 39.9,
-        "weight": "1 kg",
-        "format": "Pote HDPE Blanco Boticario con Precinto",
-        "packagingType": "pote",
-        "sku": "BIO-CLMG-POT-1K",
-        "image": "img/products/cloruro-de-magnesio-pote-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
         "activeLotId": null
@@ -1627,7 +1458,7 @@ const BIONATIVA_PRODUCTS = [
     "badge": "Equilibrio Renal & Presión",
     "rating": 4.9,
     "reviewsCount": 110,
-    "image": "img/products/citrato-de-potasio-pote-1kg.jpg",
+    "image": "img/products/citrato-de-potasio-bolsa-1kg.jpg",
     "hasVariants": true,
     "defaultVariant": "bolsa-1kg",
     "variants": [
@@ -1641,19 +1472,6 @@ const BIONATIVA_PRODUCTS = [
         "packagingType": "bolsa",
         "sku": "BIO-CPOT-BOL-1K",
         "image": "img/products/citrato-de-potasio-bolsa-1kg.jpg",
-        "weightGrams": 1000,
-        "stockStatus": "in_stock",
-        "activeLotId": null
-      },
-      {
-        "id": "pote-1kg",
-        "name": "Pote Plastificado 1 kg",
-        "price": 59.9,
-        "weight": "1 kg",
-        "format": "Pote HDPE Blanco Boticario con Precinto",
-        "packagingType": "pote",
-        "sku": "BIO-CPOT-POT-1K",
-        "image": "img/products/citrato-de-potasio-pote-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
         "activeLotId": null
@@ -1744,7 +1562,7 @@ const BIONATIVA_PRODUCTS = [
     "badge": "Baños Terapéuticos & Detox",
     "rating": 4.9,
     "reviewsCount": 175,
-    "image": "img/products/sal-de-epsom-pote-1kg.jpg",
+    "image": "img/products/sal-de-epsom-bolsa-1kg.jpg",
     "hasVariants": true,
     "defaultVariant": "bolsa-1kg",
     "variants": [
@@ -1758,19 +1576,6 @@ const BIONATIVA_PRODUCTS = [
         "packagingType": "bolsa",
         "sku": "BIO-EPS-BOL-1K",
         "image": "img/products/sal-de-epsom-bolsa-1kg.jpg",
-        "weightGrams": 1000,
-        "stockStatus": "in_stock",
-        "activeLotId": null
-      },
-      {
-        "id": "pote-1kg",
-        "name": "Pote Plastificado 1 kg",
-        "price": 29.9,
-        "weight": "1 kg",
-        "format": "Pote HDPE Blanco Boticario con Precinto",
-        "packagingType": "pote",
-        "sku": "BIO-EPS-POT-1K",
-        "image": "img/products/sal-de-epsom-pote-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
         "activeLotId": null
@@ -1861,7 +1666,7 @@ const BIONATIVA_PRODUCTS = [
     "badge": "Adaptógeno Anti-Estrés",
     "rating": 4.9,
     "reviewsCount": 153,
-    "image": "img/products/ashwagandha-pura-pote-1kg.jpg",
+    "image": "img/products/ashwagandha-pura-bolsa-1kg.jpg",
     "hasVariants": true,
     "defaultVariant": "bolsa-1kg",
     "variants": [
@@ -1875,19 +1680,6 @@ const BIONATIVA_PRODUCTS = [
         "packagingType": "bolsa",
         "sku": "BIO-ASH-BOL-1K",
         "image": "img/products/ashwagandha-pura-bolsa-1kg.jpg",
-        "weightGrams": 1000,
-        "stockStatus": "in_stock",
-        "activeLotId": null
-      },
-      {
-        "id": "pote-1kg",
-        "name": "Pote Plastificado 1 kg",
-        "price": 219,
-        "weight": "1 kg",
-        "format": "Pote HDPE Blanco Boticario con Precinto",
-        "packagingType": "pote",
-        "sku": "BIO-ASH-POT-1K",
-        "image": "img/products/ashwagandha-pura-pote-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
         "activeLotId": null
@@ -1978,7 +1770,7 @@ const BIONATIVA_PRODUCTS = [
     "badge": "Regenerador Articular",
     "rating": 4.8,
     "reviewsCount": 52,
-    "image": "img/products/sulfato-de-condroitina-pote-1kg.jpg",
+    "image": "img/products/sulfato-de-condroitina-bolsa-1kg.jpg",
     "hasVariants": true,
     "defaultVariant": "bolsa-1kg",
     "variants": [
@@ -1992,19 +1784,6 @@ const BIONATIVA_PRODUCTS = [
         "packagingType": "bolsa",
         "sku": "BIO-CON-BOL-1K",
         "image": "img/products/sulfato-de-condroitina-bolsa-1kg.jpg",
-        "weightGrams": 1000,
-        "stockStatus": "in_stock",
-        "activeLotId": null
-      },
-      {
-        "id": "pote-1kg",
-        "name": "Pote Plastificado 1 kg",
-        "price": 279,
-        "weight": "1 kg",
-        "format": "Pote HDPE Blanco Boticario con Precinto",
-        "packagingType": "pote",
-        "sku": "BIO-CON-POT-1K",
-        "image": "img/products/sulfato-de-condroitina-pote-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
         "activeLotId": null
@@ -2095,7 +1874,7 @@ const BIONATIVA_PRODUCTS = [
     "badge": "Metabolismo & Energía",
     "rating": 4.8,
     "reviewsCount": 68,
-    "image": "img/products/l-carnitina-base-pote-1kg.jpg",
+    "image": "img/products/l-carnitina-base-bolsa-1kg.jpg",
     "hasVariants": true,
     "defaultVariant": "bolsa-1kg",
     "variants": [
@@ -2109,19 +1888,6 @@ const BIONATIVA_PRODUCTS = [
         "packagingType": "bolsa",
         "sku": "BIO-CAR-BOL-1K",
         "image": "img/products/l-carnitina-base-bolsa-1kg.jpg",
-        "weightGrams": 1000,
-        "stockStatus": "in_stock",
-        "activeLotId": null
-      },
-      {
-        "id": "pote-1kg",
-        "name": "Pote Plastificado 1 kg",
-        "price": 149.9,
-        "weight": "1 kg",
-        "format": "Pote HDPE Blanco Boticario con Precinto",
-        "packagingType": "pote",
-        "sku": "BIO-CAR-POT-1K",
-        "image": "img/products/l-carnitina-base-pote-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
         "activeLotId": null
@@ -2212,7 +1978,7 @@ const BIONATIVA_PRODUCTS = [
     "badge": "Cero Azúcar & Kcal",
     "rating": 4.9,
     "reviewsCount": 84,
-    "image": "img/products/stevia-pura-pote-1kg.jpg",
+    "image": "img/products/stevia-pura-bolsa-1kg.jpg",
     "hasVariants": true,
     "defaultVariant": "bolsa-1kg",
     "variants": [
@@ -2225,19 +1991,6 @@ const BIONATIVA_PRODUCTS = [
         "packagingType": "bolsa",
         "sku": "BIO-STE-BOL-1K",
         "image": "img/products/stevia-pura-bolsa-1kg.jpg",
-        "weightGrams": 1000,
-        "stockStatus": "in_stock",
-        "activeLotId": null
-      },
-      {
-        "id": "pote-1kg",
-        "name": "Pote Plastificado 1 kg",
-        "price": 188.57,
-        "weight": "1 kg",
-        "format": "Pote HDPE Blanco Boticario con Precinto",
-        "packagingType": "pote",
-        "sku": "BIO-STE-POT-1K",
-        "image": "img/products/stevia-pura-pote-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
         "activeLotId": null
