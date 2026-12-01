@@ -2,6 +2,53 @@ import { SEO_CATALOG } from "./seo-catalog.js";
 
 const BASE_URL = "https://bionativalab.com";
 
+const PRODUCT_GUIDE_LINKS = {
+  "citrato-de-potasio": {
+    href: "/articulo-magnesio",
+    title: "Guía Clínica de Magnesio y Sinergia Electrolítica con Citrato de Potasio"
+  },
+  "citrato-de-magnesio": {
+    href: "/articulo-magnesio",
+    title: "Citrato vs. Glicinato vs. Cloruro de Magnesio: ¿Cuál elegir?"
+  },
+  "glicinato-de-magnesio": {
+    href: "/articulo-magnesio",
+    title: "Citrato vs. Glicinato vs. Cloruro de Magnesio: ¿Cuál elegir?"
+  },
+  "cloruro-de-magnesio": {
+    href: "/articulo-magnesio",
+    title: "Citrato vs. Glicinato vs. Cloruro de Magnesio: ¿Cuál elegir?"
+  },
+  "ashwagandha-pura": {
+    href: "/articulo-ashwagandha",
+    title: "Ashwagandha en Perú: Para Qué Sirve, Cortisol, Dosis y Cómo Tomarla"
+  },
+  "creatina-monohidratada": {
+    href: "/articulo-creatina",
+    title: "Creatina Monohidratada en Perú: Dosis, Mitos y Pureza COA"
+  },
+  "colageno-hidrolizado": {
+    href: "/articulo-colageno",
+    title: "Colágeno Hidrolizado: Tipos, Beneficios y Sinergia con Vitamina C"
+  },
+  "espirulina-pura": {
+    href: "/articulo-espirulina",
+    title: "Espirulina Pura en Polvo en Perú: Beneficios, Dosis y Control COA"
+  },
+  "proteina-suero-whey": {
+    href: "/articulo-proteinas",
+    title: "Whey Protein 80% vs. Proteína de Soya 90%: Comparativa Técnica"
+  },
+  "proteina-soya-vegetal": {
+    href: "/articulo-proteinas",
+    title: "Whey Protein 80% vs. Proteína de Soya 90%: Comparativa Técnica"
+  },
+  "omega-3-epa-dha": {
+    href: "/articulo-omega-3",
+    title: "Omega 3 EPA y DHA: Beneficios Cardiovasculares y Pureza"
+  }
+};
+
 /**
  * Escapa caracteres especiales HTML para evitar inyección en atributos o texto SSR.
  */
@@ -15,12 +62,59 @@ function escapeHtml(value) {
 }
 
 /**
- * Construye los metadatos SEO y Open Graph específicos de un producto.
+ * Recorta un texto en límites de palabra para respetar el máximo de caracteres SEO.
+ */
+function truncateWords(text, maxLen, suffix = "") {
+  const clean = String(text ?? "").replace(/\s+/g, " ").trim();
+  if (clean.length <= maxLen) return clean;
+  const limit = maxLen - suffix.length;
+  if (limit <= 0) return clean.slice(0, maxLen);
+  const sliced = clean.slice(0, limit);
+  const lastSpace = sliced.lastIndexOf(" ");
+  let base = (lastSpace > limit * 0.4 ? sliced.slice(0, lastSpace) : sliced)
+    .replace(/[,:;.\-—(\/\s]+$/, "");
+  // Evita dejar paréntesis abiertos sin cerrar tras el recorte
+  const openIdx = base.lastIndexOf("(");
+  if (openIdx !== -1 && base.indexOf(")", openIdx) === -1) {
+    base = base.slice(0, openIdx).replace(/[,:;.\-—\s]+$/, "");
+  }
+  return `${base}${suffix}`;
+}
+
+/**
+ * Construye los metadatos SEO y Open Graph específicos de un producto (<=60 y <=160 chars).
  */
 export function buildProductMeta(product) {
-  const title = `${product.name} | BioNativa LAB Perú`;
-  const rawDesc = `${product.shortName}: ${(product.description || "").substring(0, 155)}`;
-  const description = rawDesc.trim();
+  const brandSuffixes = [" | BioNativa LAB Perú", " | BioNativa LAB", " | BioNativa"];
+  const nameCandidates = [product.name, product.shortName].filter(Boolean);
+  let title = "";
+  for (const suffix of brandSuffixes) {
+    for (const candidate of nameCandidates) {
+      const candidateTitle = `${candidate}${suffix}`;
+      if (candidateTitle.length <= 60) {
+        title = candidateTitle;
+        break;
+      }
+    }
+    if (title) break;
+  }
+  if (!title) {
+    const baseName = product.shortName && product.shortName.length < (product.name || "").length
+      ? product.shortName
+      : product.name;
+    const brand = " | BioNativa LAB";
+    title = `${truncateWords(baseName, 60 - brand.length)}${brand}`;
+  }
+
+  const rawDesc = String(product.description || "").replace(/\s+/g, " ").trim();
+  const prefixedDesc = product.shortName ? `${product.shortName}: ${rawDesc}` : rawDesc;
+  let description = prefixedDesc;
+  if (description.length > 160) {
+    description = rawDesc.length <= 160 && rawDesc.length >= 70
+      ? rawDesc
+      : truncateWords(prefixedDesc, 160, "…");
+  }
+
   const canonicalUrl = `${BASE_URL}/producto?id=${encodeURIComponent(product.id)}`;
   const primaryImage = `${BASE_URL}/${product.image}`;
 
@@ -116,6 +210,18 @@ export function buildProductSsrHtml(product) {
     product.dosage?.timingText ? `<p class="text-xs text-stone-600"><strong>Momento óptimo:</strong> ${escapeHtml(product.dosage.timingText)}</p>` : ""
   ].filter(Boolean).join("");
 
+  const guide = PRODUCT_GUIDE_LINKS[product.id];
+  const guideHtml = guide
+    ? `
+      <section aria-labelledby="ssr-guide-heading" class="bg-[#FAF6F0] p-4 rounded-2xl border border-[#E8E2D8] space-y-1">
+        <h2 id="ssr-guide-heading" class="font-bold text-xs uppercase tracking-wider text-[#B67A52]">Guía Técnica Relacionada</h2>
+        <p class="text-sm font-bold text-[#1E3B2B]">
+          <a href="${escapeHtml(guide.href)}" class="underline hover:text-[#B67A52]">${escapeHtml(guide.title)}</a>
+        </p>
+      </section>
+    `
+    : "";
+
   return `
     <article id="ssr-product-content" class="lg:col-span-12 space-y-6 bg-white p-6 sm:p-8 rounded-3xl border border-[#E8E2D8]">
       <header class="space-y-2">
@@ -137,6 +243,7 @@ export function buildProductSsrHtml(product) {
           ${dosageLines}
         </section>
       ` : ""}
+      ${guideHtml}
     </article>
   `.trim();
 }

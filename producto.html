@@ -1015,6 +1015,75 @@
       updateDoseCalculator();
     }
 
+    const PRODUCT_GUIDE_MAP = {
+      "citrato-de-potasio": {
+        href: "articulo-magnesio",
+        label: "Guía Clínica de Minerales",
+        title: "Sinergia Electrolítica: Citrato de Potasio y Magnesio",
+        desc: "Descubre cómo el potasio y el magnesio trabajan juntos en la bomba sodio-potasio para hidratación celular y prevención de calambres."
+      },
+      "citrato-de-magnesio": {
+        href: "articulo-magnesio",
+        label: "Guía Clínica de Minerales",
+        title: "Citrato vs. Glicinato vs. Cloruro de Magnesio",
+        desc: "Compara absorción, efecto digestivo y cómo combinarlo con Citrato de Potasio."
+      },
+      "glicinato-de-magnesio": {
+        href: "articulo-magnesio",
+        label: "Guía Clínica de Minerales",
+        title: "Citrato vs. Glicinato vs. Cloruro de Magnesio",
+        desc: "Por qué el Bisglicinato no tiene efecto laxante y favorece el descanso nocturno."
+      },
+      "cloruro-de-magnesio": {
+        href: "articulo-magnesio",
+        label: "Guía Clínica de Minerales",
+        title: "Citrato vs. Glicinato vs. Cloruro de Magnesio",
+        desc: "Diferencias clínicas entre las tres formas de magnesio y su uso diario."
+      },
+      "ashwagandha-pura": {
+        href: "articulo-ashwagandha",
+        label: "Salud Hormonal & Sueño",
+        title: "Ashwagandha en Perú: Para Qué Sirve, Cortisol y Dosis",
+        desc: "Aprende cómo modula el eje suprarrenal, la receta Moon Milk y su sinergia con Magnesio."
+      },
+      "creatina-monohidratada": {
+        href: "articulo-creatina",
+        label: "Rendimiento Físico",
+        title: "Todo sobre la Creatina Monohidratada: Dosis y Mitos",
+        desc: "Guía técnica sobre dosis diaria de 5 g, saturación muscular y pureza COA."
+      },
+      "colageno-hidrolizado": {
+        href: "articulo-colageno",
+        label: "Tejidos & Articulaciones",
+        title: "Colágeno Hidrolizado: Tipos, Dosis y Vitamina C",
+        desc: "Cómo optimizar la síntesis de colágeno en piel, tendones y articulaciones."
+      },
+      "espirulina-pura": {
+        href: "articulo-espirulina",
+        label: "Guía Técnica & COA",
+        title: "Espirulina Pura en Polvo: Beneficios, Dosis y Control COA",
+        desc: "Diferencias entre polvo 120 Mesh y tabletas comerciales, hierro vegetal y metales pesados."
+      },
+      "proteina-suero-whey": {
+        href: "articulo-proteinas",
+        label: "Nutrición Proteica",
+        title: "Whey Protein 80% vs. Proteína de Soya 90%",
+        desc: "Comparativa de perfil de aminoácidos, digestibilidad y rendimiento por scoop."
+      },
+      "proteina-soya-vegetal": {
+        href: "articulo-proteinas",
+        label: "Nutrición Proteica",
+        title: "Whey Protein 80% vs. Proteína de Soya 90%",
+        desc: "Comparativa de perfil de aminoácidos, digestibilidad y rendimiento por scoop."
+      },
+      "omega-3-epa-dha": {
+        href: "articulo-omega-3",
+        label: "Salud Cardiovascular",
+        title: "Omega 3 EPA y DHA: Pureza y Dosificación",
+        desc: "Guía práctica sobre ácidos grasos esenciales y control de oxidación."
+      }
+    };
+
     // 12. PRODUCTOS COMPLEMENTARIOS (Cross-selling / Sinergias Biológicas)
     function renderComplementaryProducts() {
       const compSection = document.getElementById("complementary-products-section");
@@ -1029,12 +1098,27 @@
         complementaryList.push(...fallback);
       }
 
-      if (complementaryList.length === 0) {
+      const guideInfo = PRODUCT_GUIDE_MAP[currentProduct.id];
+      const guideBannerHtml = guideInfo ? `
+        <div class="bg-[#FAF6F0] p-5 rounded-3xl border border-[#E8E2D8] flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
+          <div class="space-y-1">
+            <span class="text-[10px] font-bold text-[#B67A52] uppercase tracking-wider block">${guideInfo.label}</span>
+            <h3 class="text-base sm:text-lg font-extrabold text-[#1E3B2B]">${guideInfo.title}</h3>
+            <p class="text-xs text-stone-600">${guideInfo.desc}</p>
+          </div>
+          <a href="${guideInfo.href}" class="flex-shrink-0 inline-flex items-center justify-center bg-[#1E3B2B] hover:bg-[#284f3a] text-white text-xs font-bold px-5 py-3 rounded-full transition shadow-sm">
+            <span>Leer Guía Completa →</span>
+          </a>
+        </div>
+      ` : '';
+
+      if (complementaryList.length === 0 && !guideBannerHtml) {
         compSection.innerHTML = '';
         return;
       }
 
       compSection.innerHTML = `
+        ${guideBannerHtml}
         <div class="space-y-6">
           <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
             <div>
