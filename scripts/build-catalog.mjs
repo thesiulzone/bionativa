@@ -144,6 +144,45 @@ if (typeof window !== "undefined") {
   const serverContent = `// Generado automáticamente desde data/catalog.master.json + data/inventory.master.json\nexport const CATALOG = ${JSON.stringify(serverCatalog)};\n`;
   fs.writeFileSync(path.join(rootDir, "functions/_shared/catalog.js"), serverContent, "utf8");
 
+  // 3. Generar módulo SEO/SSR para Cloudflare Worker (functions/_shared/seo-catalog.js)
+  const seoCatalog = {};
+  for (const product of catalog) {
+    const activeVariants = product.variants.filter(v => v.active !== false);
+    const defaultVar = activeVariants.find(v => v.id === product.defaultVariant) || activeVariants[0];
+    const defaultInv = inventory[defaultVar.sku];
+    const variantImages = activeVariants
+      .map(v => v.image || product.image)
+      .filter(Boolean);
+    const allImages = Array.from(new Set([product.image, ...variantImages].filter(Boolean)));
+
+    seoCatalog[product.id] = {
+      id: product.id,
+      name: product.name,
+      shortName: product.shortName || product.name,
+      brand: product.brand || "bionativa-lab",
+      category: product.category,
+      categoryName: product.categoryName || "",
+      origin: product.origin || "",
+      image: product.image,
+      images: allImages,
+      price: defaultVar.pricing.webPrice,
+      inStock: computeStockStatus(defaultInv) !== "out_of_stock",
+      rating: product.rating ?? 4.9,
+      reviewsCount: product.reviewsCount ?? 1,
+      description: product.description || "",
+      benefits: Array.isArray(product.benefits) ? product.benefits : [],
+      howToUse: product.howToUse || "",
+      dosage: product.dosage ? {
+        scoopEquivalent: product.dosage.scoopEquivalent || "",
+        timingText: product.dosage.timingText || "",
+        frequencyText: product.dosage.frequencyText || ""
+      } : null
+    };
+  }
+
+  const seoContent = `// Generado automáticamente desde data/catalog.master.json + data/inventory.master.json\nexport const SEO_CATALOG = ${JSON.stringify(seoCatalog)};\n`;
+  fs.writeFileSync(path.join(rootDir, "functions/_shared/seo-catalog.js"), seoContent, "utf8");
+
   return summary;
 }
 

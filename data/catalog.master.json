@@ -6404,49 +6404,55 @@
     "coaRequired": false,
     "coaCertified": false,
     "coaPurity": "Distribuidor Autorizado Profit Pharma",
-    "description": "Ayuda a mantener la salud cardiovascular, la función cerebral y la visión.",
+    "description": "Suplemento de aceite de pescado concentrado (3000 mg por porción) con alta concentración de ácidos grasos esenciales: 1050 mg de EPA (Ácido Eicosapentaenoico) y 750 mg de DHA (Ácido Docosahexaenoico) —1800 mg de Omega 3 activos totales— enriquecido con 15.09 mg de Vitamina E antioxidante. Formulado para respaldar la salud cardiovascular, la función cerebral y cognitiva, el cuidado de la visión y el equilibrio inflamatorio. Presentación oficial Profit Pharma en frasco sellado x 60 cápsulas blandas.",
     "benefits": [
-      "Línea Cápsulas Profit Pharma — Distribuidor Autorizado.",
-      "Principio activo: Ác. Eicosapentaenoico 1050mg, Ác. Docosahexaenoico 750mg, Vitamina E 15.09mg, Aceite de pescado 3000mg.",
-      "Presentación disponible: Frasco x 60 cápsulas."
+      "Alta concentración activa: aporta 1050 mg de EPA y 750 mg de DHA (1800 mg de Omega 3 totales) en una base de 3000 mg de aceite de pescado.",
+      "Respalda la salud cardiovascular, la circulación y el mantenimiento de niveles saludables de lípidos en sangre.",
+      "Contribuye al funcionamiento normal del cerebro, la memoria, la concentración y el cuidado de la visión gracias a su aporte de DHA.",
+      "Enriquecido con 15.09 mg de Vitamina E para proteger los ácidos grasos frente a la oxidación y brindar soporte antioxidante celular."
     ],
-    "howToUse": "Consumir según la porción recomendada en el envase, acompañado de agua o bebida de preferencia.",
-    "composition": "Ác. Eicosapentaenoico 1050mg, Ác. Docosahexaenoico 750mg, Vitamina E 15.09mg, Aceite de pescado 3000mg",
+    "howToUse": "Tomar la porción recomendada en el envase (1 a 3 cápsulas blandas al día según requerimiento nutricional o protocolo profesional), acompañadas de un vaso de agua y preferiblemente junto con las comidas principales (almuerzo o cena) para optimizar la absorción liposoluble y evitar regusto.",
+    "composition": "Ác. Eicosapentaenoico (EPA) 1050 mg, Ác. Docosahexaenoico (DHA) 750 mg, Vitamina E 15.09 mg, Aceite de pescado 3000 mg",
     "faqs": [
       {
-        "q": "¿El producto OMEGA 3 es original de Profit Pharma?",
-        "a": "Sí. BioNativa LAB opera como distribuidor autorizado de la línea oficial Profit Pharma Catálogo 2026, entregando envases sellados de fábrica."
+        "q": "¿Cuál es la concentración exacta de EPA y DHA de OMEGA 3 Profit Pharma?",
+        "a": "La fórmula aporta 3000 mg de aceite de pescado con una concentración combinada de 1800 mg de ácidos grasos Omega 3 activos: 1050 mg de EPA (Ácido Eicosapentaenoico) y 750 mg de DHA (Ácido Docosahexaenoico), además de 15.09 mg de Vitamina E como antioxidante."
       },
       {
-        "q": "¿Qué presentaciones están disponibles?",
-        "a": "Disponible en: Frasco x 60 cápsulas."
+        "q": "¿Cómo y en qué momento del día se recomienda tomarlo?",
+        "a": "Se recomienda consumir 1 a 3 cápsulas blandas al día (según la porción indicada en el envase o indicación profesional), siempre acompañadas de agua y junto con una comida principal que contenga grasas saludables para maximizar su biodisponibilidad y evitar molestias gástricas."
+      },
+      {
+        "q": "¿El producto es original y dónde puedo verificar su Certificado COA o lote?",
+        "a": "Sí. BioNativa LAB es Distribuidor Autorizado de Profit Pharma (Catálogo Oficial 2026) y entrega frascos sellados de fábrica con lote y fecha de vencimiento estampados. Puedes revisar la sección de trazabilidad en la pestaña Certificado COA (https://bionativalab.com/producto?id=profit-omega-3#tab-coa) o solicitar la verificación del Certificado COA de tu lote puntual por WhatsApp: https://wa.me/51981278458?text=Hola%20BioNativa%20LAB,%20deseo%20verificar%20el%20Certificado%20COA%20del%20lote%20actual%20del%20producto:%20OMEGA%203%20%E2%80%94%20Profit%20Pharma"
       }
     ],
     "technicalSpecs": {
-      "chemicalForm": "Ác. Eicosapentaenoico 1050mg, Ác. Docosahexaenoico 750mg, Vitamina E 15.09mg, Aceite de pescado 3000mg",
-      "composition": "Ác. Eicosapentaenoico 1050mg, Ác. Docosahexaenoico 750mg, Vitamina E 15.09mg, Aceite de pescado 3000mg",
+      "chemicalForm": "Ác. Eicosapentaenoico (EPA) 1050 mg, Ác. Docosahexaenoico (DHA) 750 mg, Vitamina E 15.09 mg, Aceite de pescado 3000 mg",
+      "composition": "Ác. Eicosapentaenoico (EPA) 1050 mg, Ác. Docosahexaenoico (DHA) 750 mg, Vitamina E 15.09 mg, Aceite de pescado 3000 mg",
       "grade": "Estándar Farmacéutico Profit Pharma",
-      "appearance": "Polvo fino homogéneo",
-      "solubility": "Soluble en líquidos a temperatura ambiente",
-      "meshOrConcentration": "Ác. Eicosapentaenoico 1050mg, Ác. Docosahexaenoico 750mg, Vitamina E 15.09mg, Aceite de pescado 3000mg",
+      "appearance": "Cápsulas blandas (softgels) de aceite de pescado",
+      "solubility": "Liposoluble (absorción optimizada junto a comidas con grasas)",
+      "meshOrConcentration": "3000 mg Aceite de pescado (1050 mg EPA + 750 mg DHA) + 15.09 mg Vitamina E",
       "casNumber": null,
       "allergens": [
-        "Uso profesional / revisar excipientes de fórmula"
+        "Contiene derivados de pescado. Revisar excipientes de la cápsula blanda."
       ]
     },
     "dosage": {
       "administrationRoute": "oral",
-      "recommendedAmount": 1,
-      "unit": "g",
-      "frequencyText": "Según protocolo profesional",
-      "scoopEquivalent": "1 cucharadita dosificadora",
-      "timingText": "Bajo evaluación y protocolo médico"
+      "recommendedAmount": 3,
+      "unit": "cápsulas",
+      "frequencyText": "1 a 3 cápsulas blandas al día según porción del envase o protocolo profesional",
+      "scoopEquivalent": "Porción en cápsulas blandas (softgels)",
+      "timingText": "Junto con las comidas principales (almuerzo o cena) para máxima absorción lipídica"
     },
     "responsibleUse": {
-      "instructions": "Consumir según la porción recomendada en el envase, acompañado de agua o bebida de preferencia.",
+      "instructions": "Consumir la porción recomendada en el envase (1 a 3 cápsulas blandas al día) acompañada de agua, preferiblemente junto con las comidas principales.",
       "warnings": [
         "No superar la dosis diaria recomendada.",
-        "Complemento nutricional; no sustituye una alimentación equilibrada.",
+        "Contiene derivados de pescado; no consumir en caso de alergia al pescado o mariscos.",
+        "Complemento nutricional; no sustituye una alimentación equilibrada. Consultar al médico si toma anticoagulantes.",
         "Conservar en lugar fresco y seco con el envase bien cerrado."
       ],
       "storage": "Mantener en lugar fresco (< 25°C), seco y protegido de la luz solar directa.",

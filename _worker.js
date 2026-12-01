@@ -1,6 +1,7 @@
 import { onRequestPost as createPreference } from "./functions/api/create-preference.js";
 import { onRequestGet as getPaymentStatus } from "./functions/api/payment-status.js";
 import { onRequestGet as getPromotions, onRequestPost as savePromotions } from "./functions/api/promotions.js";
+import { rewriteProductResponse } from "./functions/_shared/product-seo.js";
 
 var __defProp = Object.defineProperty;
 var __name = (target, value) => __defProp(target, "name", { value, configurable: true });
@@ -495,16 +496,11 @@ var pages_template_worker_default = {
         return cloneResponse(response);
       } else if ("ASSETS") {
         const response = await env["ASSETS"].fetch(request);
-        if (typeof HTMLRewriter !== "undefined" && originalUrl.pathname === "/producto" && originalUrl.searchParams.get("id")) {
-          const prodId = originalUrl.searchParams.get("id");
-          const canonicalHref = `https://bionativalab.com/producto?id=${encodeURIComponent(prodId)}`;
-          return new HTMLRewriter()
-            .on("link#canonical-url", {
-              element(e) {
-                e.setAttribute("href", canonicalHref);
-              }
-            })
-            .transform(cloneResponse(response));
+        if (
+          typeof HTMLRewriter !== "undefined" &&
+          (originalUrl.pathname === "/producto" || originalUrl.pathname === "/producto.html")
+        ) {
+          return rewriteProductResponse(cloneResponse(response), originalUrl.searchParams.get("id"));
         }
         return cloneResponse(response);
       } else {
