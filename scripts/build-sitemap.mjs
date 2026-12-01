@@ -35,6 +35,7 @@ export function buildSitemap(rootDir = process.cwd()) {
     { loc: "/blog", changefreq: "weekly", priority: "0.8" },
     { loc: "/articulo-magnesio", changefreq: "monthly", priority: "0.85" },
     { loc: "/articulo-creatina", changefreq: "monthly", priority: "0.85" },
+    { loc: "/articulo-colageno", changefreq: "monthly", priority: "0.85" },
     { loc: "/envios-y-cobertura", changefreq: "monthly", priority: "0.7" },
     { loc: "/contacto", changefreq: "monthly", priority: "0.6" },
     { loc: "/reclamaciones", changefreq: "monthly", priority: "0.4" },
