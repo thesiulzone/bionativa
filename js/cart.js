@@ -25,12 +25,20 @@ class BionativaCart {
     this.selectedShipping = "lima-express";
     this.selectedPayment = "yape";
     this.appliedCoupon = null;
+    this.pendingUrlCoupon = null;
     try {
       this.appliedCoupon = localStorage.getItem("bionativa_applied_coupon") || null;
     } catch (e) {}
     this.init();
     if (typeof window !== "undefined") {
-      window.addEventListener("bionativa:promotions_updated", () => this.updateUI());
+      window.addEventListener("bionativa:promotions_updated", () => {
+        if (this.pendingUrlCoupon) {
+          const pending = this.pendingUrlCoupon;
+          this.pendingUrlCoupon = null;
+          this.applyCouponCode(pending, { silent: false });
+        }
+        this.updateUI();
+      });
     }
   }
 
@@ -57,6 +65,7 @@ class BionativaCart {
     const setup = () => {
       this.injectCartDrawer();
       this.bindEvents();
+      this.processUrlPreload();
       this.updateUI();
     };
 
@@ -67,7 +76,95 @@ class BionativaCart {
     }
   }
 
-  addItem(productId, variantId = null, quantity = 1) {
+  /**
+   * Lee parámetros de la URL (?items=id:variante:cantidad,...&cupon=CODIGO)
+   * para pre-cargar pedidos cotizados directamente por WhatsApp.
+   */
+  processUrlPreload() {
+    if (typeof window === "undefined" || !window.location || !window.location.search) return;
+
+    const params = new URLSearchParams(window.location.search);
+    const rawItems = params.get("items");
+    const rawCoupon = params.get("cupon") || params.get("coupon") || params.get("promo");
+
+    if (!rawItems && !rawCoupon) return;
+
+    const mode = (params.get("modo") || "reemplazar").toLowerCase();
+    const shouldOpen = params.get("abrir") !== "0";
+    let loadedItemsCount = 0;
+
+    if (rawItems && Array.isArray(window.BIONATIVA_PRODUCTS)) {
+      const parsedItems = rawItems
+        .split(",")
+        .map(token => token.trim())
+        .filter(Boolean)
+        .map(token => {
+          const [productId, variantId, qtyStr] = token.split(":");
+          const quantity = Math.max(1, parseInt(qtyStr, 10) || 1);
+          const product = window.BIONATIVA_PRODUCTS.find(p => p.id === (productId || "").trim());
+          if (!product) return null;
+          return {
+            productId: product.id,
+            variantId: (variantId || "").trim() || null,
+            quantity
+          };
+        })
+        .filter(Boolean);
+
+      if (parsedItems.length > 0) {
+        // Por defecto reemplaza el carrito anterior para reflejar exactamente la cotización de WhatsApp
+        if (mode !== "sumar") {
+          this.items = [];
+          this.appliedCoupon = null;
+          try {
+            localStorage.removeItem("bionativa_applied_coupon");
+          } catch (e) {}
+        }
+
+        parsedItems.forEach(entry => {
+          this.addItem(entry.productId, entry.variantId, entry.quantity, { silent: true, skipOpen: true });
+        });
+        loadedItemsCount = parsedItems.length;
+      }
+    }
+
+    let couponApplied = false;
+    if (rawCoupon) {
+      const cleanCode = rawCoupon.trim().toUpperCase();
+      if (cleanCode) {
+        couponApplied = this.applyCouponCode(cleanCode, { silent: true });
+        if (!couponApplied) {
+          // Reintentar si las promociones de la nube terminan de sincronizar después
+          this.pendingUrlCoupon = cleanCode;
+        }
+      }
+    }
+
+    // Limpiar parámetros de carga de la URL sin recargar la página
+    try {
+      const cleanParams = new URLSearchParams(window.location.search);
+      ["items", "cupon", "coupon", "promo", "modo", "abrir"].forEach(k => cleanParams.delete(k));
+      const nextSearch = cleanParams.toString();
+      const nextUrl = window.location.pathname + (nextSearch ? `?${nextSearch}` : "") + window.location.hash;
+      window.history.replaceState({}, document.title, nextUrl);
+    } catch (e) {}
+
+    if (loadedItemsCount > 0 || couponApplied) {
+      if (loadedItemsCount > 0 && couponApplied) {
+        this.showToast(`¡Pedido cargado con cupón ${this.appliedCoupon} aplicado!`, "success");
+      } else if (loadedItemsCount > 0) {
+        this.showToast("¡Tu pedido cotizado por WhatsApp ya está cargado en tu bolsa!", "success");
+      } else if (couponApplied) {
+        this.showToast(`¡Cupón ${this.appliedCoupon} aplicado a tu bolsa!`, "success");
+      }
+
+      if (shouldOpen) {
+        this.openDrawer();
+      }
+    }
+  }
+
+  addItem(productId, variantId = null, quantity = 1, options = {}) {
     if (!window.BIONATIVA_PRODUCTS || !Array.isArray(window.BIONATIVA_PRODUCTS)) {
       console.error("BIONATIVA_PRODUCTS no está cargado.");
       return;
@@ -120,8 +217,12 @@ class BionativaCart {
     }
 
     this.saveCart();
-    this.showToast(`¡Añadido a tu bolsa: ${product.shortName || product.name} (${variantName})!`);
-    this.openDrawer();
+    if (!options.silent) {
+      this.showToast(`¡Añadido a tu bolsa: ${product.shortName || product.name} (${variantName})!`);
+    }
+    if (!options.skipOpen) {
+      this.openDrawer();
+    }
   }
 
   updateQuantity(cartItemId, delta) {

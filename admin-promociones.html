@@ -230,6 +230,11 @@
           <span>🖼️ Slider Principal (Hero)</span>
           <span id="tab-count-hero" class="bg-slate-800 text-slate-300 text-[10px] px-1.5 py-0.5 rounded-full">0</span>
         </button>
+
+        <button onclick="switchTab('tab-whatsapp-links')" id="tab-btn-whatsapp-links" class="tab-btn px-3.5 py-2 rounded-xl bg-slate-900/60 hover:bg-slate-800 text-slate-400 hover:text-white border border-transparent transition flex items-center gap-2 whitespace-nowrap">
+          <span>🔗 Links WhatsApp</span>
+          <span id="tab-count-wa" class="bg-emerald-500/20 text-emerald-400 text-[10px] px-1.5 py-0.5 rounded-full">0</span>
+        </button>
       </nav>
     </div>
 
@@ -383,6 +388,153 @@
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" id="hero-slides-grid">
         <!-- Tarjetas dinámicas de slides -->
+      </div>
+    </div>
+
+    <!-- PESTAÑA 6: GENERADOR DE LINKS DE CARRITO PARA WHATSAPP -->
+    <div id="tab-whatsapp-links" class="tab-content hidden space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+        <div>
+          <h2 class="text-base font-bold text-white">Generador de Links con Carrito Pre-cargado (WhatsApp)</h2>
+          <p class="text-xs text-slate-400">Arma un enlace directo con los productos y cupón que pidió tu cliente para que al abrirlo ya vea todo listo para pagar.</p>
+        </div>
+        <button type="button" onclick="resetWaBuilder()" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold text-xs border border-slate-700 transition self-start">
+          Limpiar Pedido
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <!-- Columna Izquierda: Selector de Productos y Cupón -->
+        <div class="lg:col-span-7 space-y-4">
+          <div class="glass-card rounded-2xl p-5 space-y-4">
+            <h3 class="text-sm font-bold text-white flex items-center gap-2">
+              <span class="w-6 h-6 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xs">1</span>
+              <span>Agregar Productos al Enlace</span>
+            </h3>
+
+            <div class="space-y-3">
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1">Buscar producto</label>
+                <input type="text" id="wa-product-search" oninput="filterWaProducts()" placeholder="Ej: creatina, magnesio, colágeno..." class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white focus:border-emerald-500 focus:outline-none" />
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 items-end">
+                <div class="sm:col-span-6">
+                  <label class="block text-xs font-semibold text-slate-300 mb-1">Producto</label>
+                  <select id="wa-product-select" onchange="onWaProductChange()" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white focus:border-emerald-500 focus:outline-none"></select>
+                </div>
+                <div class="sm:col-span-4">
+                  <label class="block text-xs font-semibold text-slate-300 mb-1">Presentación</label>
+                  <select id="wa-variant-select" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white focus:border-emerald-500 focus:outline-none"></select>
+                </div>
+                <div class="sm:col-span-2">
+                  <label class="block text-xs font-semibold text-slate-300 mb-1">Cant.</label>
+                  <input type="number" id="wa-qty-input" min="1" value="1" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white text-center focus:border-emerald-500 focus:outline-none" />
+                </div>
+              </div>
+
+              <button type="button" onclick="addWaDraftItem()" class="w-full sm:w-auto px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs shadow transition flex items-center justify-center gap-1.5">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+                <span>Agregar al Enlace</span>
+              </button>
+            </div>
+
+            <!-- Lista de productos agregados -->
+            <div class="pt-3 border-t border-slate-800 space-y-2">
+              <div class="flex items-center justify-between text-xs text-slate-400">
+                <span class="font-semibold">Productos en este enlace</span>
+                <span id="wa-items-count-label">0 productos</span>
+              </div>
+              <div id="wa-selected-items-list" class="space-y-2">
+                <p class="text-xs text-slate-500 italic py-4 text-center">Aún no has agregado productos.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card rounded-2xl p-5 space-y-4">
+            <h3 class="text-sm font-bold text-white flex items-center gap-2">
+              <span class="w-6 h-6 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xs">2</span>
+              <span>Código Promocional y Comportamiento</span>
+            </h3>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1">Cupón de descuento (opcional)</label>
+                <select id="wa-coupon-select" onchange="updateWaLinkPreview()" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white focus:border-emerald-500 focus:outline-none">
+                  <option value="">-- Sin cupón adicional --</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1">Nombre del cliente (opcional, para el saludo)</label>
+                <input type="text" id="wa-customer-name" oninput="updateWaLinkPreview()" placeholder="Ej: Carlos" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white focus:border-emerald-500 focus:outline-none" />
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-4 pt-1 text-xs text-slate-300">
+              <label class="flex items-center gap-2 cursor-pointer">
+                <input type="checkbox" id="wa-append-mode" onchange="updateWaLinkPreview()" class="rounded bg-slate-950 border-slate-700 text-emerald-500 focus:ring-0" />
+                <span>Sumar al carrito existente (si no se marca, reemplaza para mostrar la cotización exacta)</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Resumen y Enlace Generado -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="glass-card rounded-2xl p-5 space-y-4 border border-emerald-500/20">
+            <h3 class="text-sm font-bold text-white flex items-center gap-2">
+              <span class="w-6 h-6 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xs">3</span>
+              <span>Resumen y Enlace Listo</span>
+            </h3>
+
+            <!-- Simulación del cálculo real -->
+            <div id="wa-price-summary" class="rounded-xl bg-slate-950/80 border border-slate-800 p-3.5 space-y-1.5 text-xs">
+              <div class="flex justify-between text-slate-400">
+                <span>Subtotal regular:</span>
+                <span id="wa-sum-regular">S/ 0.00</span>
+              </div>
+              <div id="wa-sum-promo-row" class="hidden flex justify-between text-emerald-400">
+                <span>Descuentos / Packs:</span>
+                <span id="wa-sum-promo">- S/ 0.00</span>
+              </div>
+              <div id="wa-sum-coupon-row" class="hidden flex justify-between text-emerald-400 font-semibold">
+                <span id="wa-sum-coupon-label">Cupón:</span>
+                <span id="wa-sum-coupon">- S/ 0.00</span>
+              </div>
+              <div class="flex justify-between text-white font-bold text-sm pt-2 border-t border-slate-800">
+                <span>Total estimado (sin envío):</span>
+                <span id="wa-sum-final" class="text-emerald-400">S/ 0.00</span>
+              </div>
+            </div>
+
+            <div id="wa-coupon-warning" class="hidden rounded-xl bg-amber-950/40 border border-amber-500/30 p-3 text-xs text-amber-300"></div>
+
+            <div class="space-y-2">
+              <label class="block text-xs font-semibold text-slate-300">Link directo para el cliente</label>
+              <div class="flex gap-2">
+                <input type="text" id="wa-generated-url" readonly class="flex-1 bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-[11px] text-emerald-300 font-mono focus:outline-none" value="" placeholder="Agrega productos para generar el link..." />
+                <button type="button" onclick="copyWaField('wa-generated-url', 'Enlace copiado al portapapeles.')" class="px-3 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs transition whitespace-nowrap">
+                  Copiar Link
+                </button>
+              </div>
+              <div class="flex justify-end">
+                <a id="wa-preview-link-btn" href="tienda.html" target="_blank" class="text-[11px] text-slate-400 hover:text-emerald-400 underline transition">
+                  Probar link en nueva pestaña →
+                </a>
+              </div>
+            </div>
+
+            <div class="space-y-2 pt-2 border-t border-slate-800">
+              <div class="flex items-center justify-between">
+                <label class="block text-xs font-semibold text-slate-300">Mensaje sugerido para WhatsApp</label>
+                <button type="button" onclick="copyWaField('wa-generated-message', 'Mensaje completo copiado para WhatsApp.')" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-white font-bold text-[11px] border border-slate-700 transition">
+                  Copiar Mensaje
+                </button>
+              </div>
+              <textarea id="wa-generated-message" rows="6" readonly class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-xs text-slate-200 leading-relaxed focus:outline-none"></textarea>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -825,6 +977,7 @@
       loadAndRenderAll();
       initRealtimeTimers();
       populateProductSelects();
+      initWaLinkBuilder();
       window.addEventListener("bionativa:promotions_updated", () => {
         currentConfig = window.BionativaPromotions.config;
         syncCatalogPricesInConfig(currentConfig);
@@ -835,6 +988,8 @@
         renderCouponsTable();
         renderHeroSlidesGrid();
         populateHeroBundleSelect();
+        populateWaCouponSelect();
+        updateWaLinkPreview();
         updateTabBadges();
       });
     });
@@ -2089,6 +2244,326 @@
       currentConfig = window.BionativaPromotions.resetToDefaults();
       loadAndRenderAll();
       showToast("Valores de fábrica restablecidos.");
+    }
+
+    // =========================================================================
+    // GENERADOR DE LINKS DE CARRITO PARA WHATSAPP
+    // =========================================================================
+    let waDraftItems = [];
+
+    function initWaLinkBuilder() {
+      filterWaProducts();
+      populateWaCouponSelect();
+      renderWaDraftItems();
+      updateWaLinkPreview();
+    }
+
+    function filterWaProducts() {
+      const searchEl = document.getElementById("wa-product-search");
+      const selectEl = document.getElementById("wa-product-select");
+      if (!selectEl || !Array.isArray(window.BIONATIVA_PRODUCTS)) return;
+
+      const query = (searchEl ? searchEl.value : "").trim().toLowerCase();
+      const filtered = window.BIONATIVA_PRODUCTS.filter(p => {
+        if (!query) return true;
+        return (
+          (p.name || "").toLowerCase().includes(query) ||
+          (p.shortName || "").toLowerCase().includes(query) ||
+          (p.id || "").toLowerCase().includes(query)
+        );
+      });
+
+      const prevValue = selectEl.value;
+      if (filtered.length === 0) {
+        selectEl.innerHTML = `<option value="">Sin coincidencias</option>`;
+      } else {
+        selectEl.innerHTML = filtered
+          .map(p => `<option value="${p.id}">${p.shortName || p.name} (S/ ${Number(p.price || 0).toFixed(2)})</option>`)
+          .join("");
+        if (filtered.some(p => p.id === prevValue)) {
+          selectEl.value = prevValue;
+        }
+      }
+      onWaProductChange();
+    }
+
+    function onWaProductChange() {
+      const productSelect = document.getElementById("wa-product-select");
+      const variantSelect = document.getElementById("wa-variant-select");
+      if (!productSelect || !variantSelect || !Array.isArray(window.BIONATIVA_PRODUCTS)) return;
+
+      const product = window.BIONATIVA_PRODUCTS.find(p => p.id === productSelect.value);
+      if (!product) {
+        variantSelect.innerHTML = `<option value="">--</option>`;
+        return;
+      }
+
+      if (Array.isArray(product.variants) && product.variants.length > 0) {
+        variantSelect.innerHTML = product.variants
+          .map(v => `<option value="${v.id}">${v.name} — S/ ${Number(v.price || 0).toFixed(2)}</option>`)
+          .join("");
+        if (product.defaultVariant) {
+          variantSelect.value = product.defaultVariant;
+        }
+      } else {
+        variantSelect.innerHTML = `<option value="">${product.unit || "Estándar"} — S/ ${Number(product.price || 0).toFixed(2)}</option>`;
+      }
+    }
+
+    function addWaDraftItem() {
+      const productSelect = document.getElementById("wa-product-select");
+      const variantSelect = document.getElementById("wa-variant-select");
+      const qtyInput = document.getElementById("wa-qty-input");
+      if (!productSelect || !productSelect.value || !Array.isArray(window.BIONATIVA_PRODUCTS)) return;
+
+      const product = window.BIONATIVA_PRODUCTS.find(p => p.id === productSelect.value);
+      if (!product) return;
+
+      const variantId = variantSelect && variantSelect.value ? variantSelect.value : null;
+      const variant = (product.variants || []).find(v => v.id === variantId) || null;
+      const qty = Math.max(1, parseInt(qtyInput ? qtyInput.value : "1", 10) || 1);
+      const price = Number(variant ? variant.price : product.price) || 0;
+      const variantName = variant ? variant.name : (product.unit || "Estándar");
+      const key = variantId ? `${product.id}__${variantId}` : product.id;
+
+      const existing = waDraftItems.find(item => item.key === key);
+      if (existing) {
+        existing.quantity += qty;
+      } else {
+        waDraftItems.push({
+          key,
+          productId: product.id,
+          variantId,
+          name: product.shortName || product.name,
+          variantName,
+          price,
+          quantity: qty
+        });
+      }
+
+      if (qtyInput) qtyInput.value = 1;
+      renderWaDraftItems();
+      updateWaLinkPreview();
+    }
+
+    function updateWaDraftQty(index, delta) {
+      const item = waDraftItems[index];
+      if (!item) return;
+      item.quantity += delta;
+      if (item.quantity <= 0) {
+        waDraftItems.splice(index, 1);
+      }
+      renderWaDraftItems();
+      updateWaLinkPreview();
+    }
+
+    function removeWaDraftItem(index) {
+      waDraftItems.splice(index, 1);
+      renderWaDraftItems();
+      updateWaLinkPreview();
+    }
+
+    function resetWaBuilder() {
+      waDraftItems = [];
+      const couponSelect = document.getElementById("wa-coupon-select");
+      const customerInput = document.getElementById("wa-customer-name");
+      const appendCheckbox = document.getElementById("wa-append-mode");
+      if (couponSelect) couponSelect.value = "";
+      if (customerInput) customerInput.value = "";
+      if (appendCheckbox) appendCheckbox.checked = false;
+      renderWaDraftItems();
+      updateWaLinkPreview();
+    }
+
+    function renderWaDraftItems() {
+      const listEl = document.getElementById("wa-selected-items-list");
+      const countLabel = document.getElementById("wa-items-count-label");
+      const tabBadge = document.getElementById("tab-count-wa");
+      const totalUnits = waDraftItems.reduce((acc, it) => acc + it.quantity, 0);
+
+      if (countLabel) {
+        countLabel.textContent = `${totalUnits} ${totalUnits === 1 ? "unidad" : "unidades"}`;
+      }
+      if (tabBadge) {
+        tabBadge.textContent = String(totalUnits);
+      }
+      if (!listEl) return;
+
+      if (waDraftItems.length === 0) {
+        listEl.innerHTML = `<p class="text-xs text-slate-500 italic py-4 text-center">Aún no has agregado productos.</p>`;
+        return;
+      }
+
+      listEl.innerHTML = waDraftItems
+        .map((item, idx) => `
+          <div class="flex items-center justify-between gap-3 bg-slate-950/70 border border-slate-800 rounded-xl px-3 py-2.5 text-xs">
+            <div class="min-w-0 flex-1">
+              <p class="font-bold text-white truncate">${item.name}</p>
+              <p class="text-[11px] text-slate-400">${item.variantName} · S/ ${item.price.toFixed(2)} c/u</p>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <button type="button" onclick="updateWaDraftQty(${idx}, -1)" class="w-6 h-6 rounded-lg bg-slate-800 hover:bg-slate-700 text-white font-bold flex items-center justify-center">-</button>
+              <span class="w-6 text-center font-bold text-white">${item.quantity}</span>
+              <button type="button" onclick="updateWaDraftQty(${idx}, 1)" class="w-6 h-6 rounded-lg bg-slate-800 hover:bg-slate-700 text-white font-bold flex items-center justify-center">+</button>
+              <button type="button" onclick="removeWaDraftItem(${idx})" class="ml-1 text-red-400 hover:text-red-300 font-bold px-1.5" title="Quitar">✕</button>
+            </div>
+          </div>
+        `)
+        .join("");
+    }
+
+    function populateWaCouponSelect() {
+      const selectEl = document.getElementById("wa-coupon-select");
+      if (!selectEl || !currentConfig) return;
+
+      const prevValue = selectEl.value;
+      const coupons = (currentConfig.coupons || []).filter(c => c.enabled);
+      selectEl.innerHTML = `<option value="">-- Sin cupón adicional --</option>` + coupons
+        .map(c => {
+          const desc = c.discountType === "percent" ? `${c.discountValue}% OFF` : `S/ ${Number(c.discountValue).toFixed(2)} OFF`;
+          const minText = c.minSpend ? ` (Mín. S/ ${Number(c.minSpend).toFixed(0)})` : "";
+          return `<option value="${c.code}">${c.code} — ${desc}${minText}</option>`;
+        })
+        .join("");
+
+      if (prevValue && coupons.some(c => c.code === prevValue)) {
+        selectEl.value = prevValue;
+      }
+    }
+
+    function updateWaLinkPreview() {
+      const urlInput = document.getElementById("wa-generated-url");
+      const msgArea = document.getElementById("wa-generated-message");
+      const previewBtn = document.getElementById("wa-preview-link-btn");
+      const couponSelect = document.getElementById("wa-coupon-select");
+      const customerInput = document.getElementById("wa-customer-name");
+      const appendCheckbox = document.getElementById("wa-append-mode");
+
+      const sumRegularEl = document.getElementById("wa-sum-regular");
+      const promoRowEl = document.getElementById("wa-sum-promo-row");
+      const promoEl = document.getElementById("wa-sum-promo");
+      const couponRowEl = document.getElementById("wa-sum-coupon-row");
+      const couponLabelEl = document.getElementById("wa-sum-coupon-label");
+      const couponAmountEl = document.getElementById("wa-sum-coupon");
+      const sumFinalEl = document.getElementById("wa-sum-final");
+      const warningEl = document.getElementById("wa-coupon-warning");
+
+      const selectedCoupon = couponSelect ? couponSelect.value.trim().toUpperCase() : "";
+      const customerName = customerInput ? customerInput.value.trim() : "";
+      const appendMode = Boolean(appendCheckbox && appendCheckbox.checked);
+
+      // Evaluar precios reales con el motor de promociones
+      let evalData = {
+        subtotalRegular: 0,
+        productDiscountTotal: 0,
+        volumeDiscountTotal: 0,
+        comboDiscountTotal: 0,
+        couponDiscountTotal: 0,
+        couponResult: null,
+        finalSubtotal: 0
+      };
+
+      if (waDraftItems.length > 0 && window.BionativaPromotions) {
+        evalData = window.BionativaPromotions.evaluateCart(waDraftItems, selectedCoupon || null);
+      }
+
+      const promoSavings = Number((evalData.productDiscountTotal + evalData.volumeDiscountTotal + (evalData.comboDiscountTotal || 0)).toFixed(2));
+      if (sumRegularEl) sumRegularEl.textContent = `S/ ${evalData.subtotalRegular.toFixed(2)}`;
+      if (sumFinalEl) sumFinalEl.textContent = `S/ ${evalData.finalSubtotal.toFixed(2)}`;
+
+      if (promoRowEl && promoEl) {
+        if (promoSavings > 0) {
+          promoRowEl.classList.remove("hidden");
+          promoEl.textContent = `- S/ ${promoSavings.toFixed(2)}`;
+        } else {
+          promoRowEl.classList.add("hidden");
+        }
+      }
+
+      if (couponRowEl && couponLabelEl && couponAmountEl) {
+        if (evalData.couponDiscountTotal > 0 && evalData.couponResult && evalData.couponResult.valid) {
+          couponRowEl.classList.remove("hidden");
+          couponLabelEl.textContent = `Cupón ${evalData.couponResult.code}:`;
+          couponAmountEl.textContent = `- S/ ${evalData.couponDiscountTotal.toFixed(2)}`;
+        } else {
+          couponRowEl.classList.add("hidden");
+        }
+      }
+
+      if (warningEl) {
+        if (selectedCoupon && waDraftItems.length > 0 && evalData.couponResult && (!evalData.couponResult.valid || evalData.couponDiscountTotal === 0)) {
+          warningEl.textContent = evalData.couponResult.error || "Este cupón no aplica para el pedido actual.";
+          warningEl.classList.remove("hidden");
+        } else {
+          warningEl.classList.add("hidden");
+        }
+      }
+
+      if (waDraftItems.length === 0 && !selectedCoupon) {
+        if (urlInput) urlInput.value = "";
+        if (msgArea) msgArea.value = "";
+        if (previewBtn) previewBtn.href = "tienda.html";
+        return;
+      }
+
+      const params = new URLSearchParams();
+      if (waDraftItems.length > 0) {
+        const encodedItems = waDraftItems
+          .map(it => (it.variantId ? `${it.productId}:${it.variantId}:${it.quantity}` : `${it.productId}::${it.quantity}`))
+          .join(",");
+        params.set("items", encodedItems);
+      }
+      if (selectedCoupon) {
+        params.set("cupon", selectedCoupon);
+      }
+      if (appendMode) {
+        params.set("modo", "sumar");
+      }
+
+      const queryStr = params.toString();
+      const baseOrigin = window.location.protocol.startsWith("http")
+        ? window.location.origin
+        : "https://bionativalab.com";
+      const fullUrl = `${baseOrigin}/tienda.html?${queryStr}`;
+      const relativeUrl = `tienda.html?${queryStr}`;
+
+      if (urlInput) urlInput.value = fullUrl;
+      if (previewBtn) previewBtn.href = relativeUrl;
+
+      if (msgArea) {
+        const greeting = customerName ? `¡Hola ${customerName}!` : "¡Hola!";
+        const itemLines = waDraftItems
+          .map(it => `• ${it.quantity}x ${it.name} (${it.variantName})`)
+          .join("\n");
+        const couponLine = selectedCoupon && evalData.couponDiscountTotal > 0
+          ? `\n🎟️ Código promocional *${selectedCoupon}* ya aplicado (-S/ ${evalData.couponDiscountTotal.toFixed(2)})`
+          : "";
+        const totalLine = waDraftItems.length > 0
+          ? `\nTotal estimado (sin envío): *S/ ${evalData.finalSubtotal.toFixed(2)}*`
+          : "";
+
+        msgArea.value =
+          `${greeting} Te preparé este enlace directo con tu pedido ya cargado en nuestra tienda:\n\n` +
+          (itemLines ? `${itemLines}\n` : "") +
+          couponLine +
+          totalLine +
+          `\n\n👉 Ábrelo aquí para elegir tu envío y pagar (Yape/Plin, transferencia o tarjeta):\n${fullUrl}`;
+      }
+    }
+
+    function copyWaField(elementId, successMessage) {
+      const el = document.getElementById(elementId);
+      if (!el || !el.value) {
+        showToast("Primero agrega al menos un producto o cupón.");
+        return;
+      }
+      navigator.clipboard.writeText(el.value).then(() => {
+        showToast(successMessage || "Copiado al portapapeles.");
+      }).catch(() => {
+        el.select();
+        document.execCommand("copy");
+        showToast(successMessage || "Copiado al portapapeles.");
+      });
     }
 
     // Feedback Toast
