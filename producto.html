@@ -331,9 +331,42 @@
             "url": `https://bionativalab.com/producto?id=${currentProduct.id}`,
             "priceCurrency": "PEN",
             "price": getActivePrice(),
+            "validFrom": "2026-01-01",
             "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
             "itemCondition": "https://schema.org/NewCondition",
+            "shippingDetails": {
+              "@type": "OfferShippingDetails",
+              "shippingRate": {
+                "@type": "MonetaryAmount",
+                "value": "14.00",
+                "currency": "PEN"
+              },
+              "shippingDestination": {
+                "@type": "DefinedRegion",
+                "addressCountry": "PE"
+              },
+              "deliveryTime": {
+                "@type": "ShippingDeliveryTime",
+                "handlingTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 0,
+                  "maxValue": 1,
+                  "unitCode": "DAY"
+                },
+                "transitTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 1,
+                  "maxValue": 4,
+                  "unitCode": "DAY"
+                }
+              }
+            },
+            "hasMerchantReturnPolicy": {
+              "@type": "MerchantReturnPolicy",
+              "applicableCountry": "PE",
+              "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+            },
             "seller": {
               "@type": "Organization",
               "name": "BioNativa LAB"
