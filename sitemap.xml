@@ -1,182 +1,657 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Core Clean Pages -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <!-- Core Pages & Blog Pillar Articles -->
   <url>
     <loc>https://bionativalab.com/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://bionativalab.com/tienda</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://bionativalab.com/nosotros</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://bionativalab.com/blog</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bionativalab.com/envios-y-cobertura</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://bionativalab.com/contacto</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://bionativalab.com/terminos-y-privacidad</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://bionativalab.com/reclamaciones</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
-  </url>
-
-  <!-- Blog Pillar Articles -->
-  <url>
     <loc>https://bionativalab.com/articulo-magnesio</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://bionativalab.com/articulo-creatina</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
+  <url>
+    <loc>https://bionativalab.com/envios-y-cobertura</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/contacto</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/reclamaciones</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/terminos-y-privacidad</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
 
-  <!-- Complete 19 BioNativa LAB Certified Products Catalog -->
+  <!-- Complete Catalog (59 Products: BioNativa LAB & Profit Pharma) -->
   <url>
     <loc>https://bionativalab.com/producto?id=creatina-monohidratada</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://bionativalab.com/producto?id=citrato-de-magnesio</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://bionativalab.com/producto?id=glicinato-de-magnesio</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://bionativalab.com/producto?id=cloruro-de-magnesio</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://bionativalab.com/producto?id=citrato-de-potasio</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://bionativalab.com/producto?id=sal-de-epsom</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/creatina-monohidratada-bolsa-1kg.jpg</image:loc>
+      <image:title>Creatina Monohidratada 100% Pura</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://bionativalab.com/producto?id=proteina-suero-leche-80</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://bionativalab.com/producto?id=proteina-soya-vegetal</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/proteina-suero-leche-80-bolsa-1kg.jpg</image:loc>
+      <image:title>Proteína de Suero de Leche 80% (Whey Protein WPC80)</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://bionativalab.com/producto?id=glutamina-pura</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/glutamina-pura-bolsa-1kg.jpg</image:loc>
+      <image:title>L-Glutamina Pura Micronizada</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://bionativalab.com/producto?id=arginina-pura</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/arginina-pura-bolsa-1kg.jpg</image:loc>
+      <image:title>L-Arginina Pura Grado USP</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=proteina-soya-vegetal</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/proteina-soya-vegetal-bolsa-1kg.jpg</image:loc>
+      <image:title>Aislado de Proteína de Soya 90% No-GMO</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://bionativalab.com/producto?id=colageno-hidrolizado</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/colageno-hidrolizado-bolsa-1kg.jpg</image:loc>
+      <image:title>Péptidos Bioactivos de Colágeno Hidrolizado Puro (Tipo I &amp; III)</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://bionativalab.com/producto?id=glucosamina-sulfato</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/glucosamina-sulfato-bolsa-1kg.jpg</image:loc>
+      <image:title>Sulfato de Glucosamina Grado Farmacéutico</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://bionativalab.com/producto?id=ascorbato-de-sodio</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://bionativalab.com/producto?id=ashwagandha-pura</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/ascorbato-de-sodio-bolsa-1kg.jpg</image:loc>
+      <image:title>Ascorbato de Sodio Grado Farmacéutico (Vitamina C No Ácida)</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://bionativalab.com/producto?id=espirulina-pura</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/espirulina-pura-bolsa-1kg.jpg</image:loc>
+      <image:title>Espirulina Azul-Verde Orgánica en Polvo</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://bionativalab.com/producto?id=te-verde-extracto</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/te-verde-extracto-bolsa-1kg.jpg</image:loc>
+      <image:title>Té Verde Puro en Polvo Grado EGCG</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=citrato-de-magnesio</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/citrato-de-magnesio-bolsa-1kg.jpg</image:loc>
+      <image:title>Citrato de Magnesio Puro Grado USP (Alta Biodisponibilidad)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=glicinato-de-magnesio</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/glicinato-de-magnesio-bolsa-1kg.jpg</image:loc>
+      <image:title>Bisglicinato / Glicinato de Magnesio Quelado de Máxima Asimilación</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=cloruro-de-magnesio</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/cloruro-de-magnesio-bolsa-1kg.jpg</image:loc>
+      <image:title>Cloruro de Magnesio Hexahidratado Grado USP Cristalino</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=citrato-de-potasio</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/citrato-de-potasio-bolsa-1kg.jpg</image:loc>
+      <image:title>Citrato de Potasio Puro Grado USP</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=sal-de-epsom</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/sal-de-epsom-bolsa-1kg.jpg</image:loc>
+      <image:title>Sal de Epsom (Sulfato de Magnesio Grado USP Puro)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=ashwagandha-pura</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/ashwagandha-pura-bolsa-1kg.jpg</image:loc>
+      <image:title>Ashwagandha KSM / Withania Somnifera Pura Estandarizada</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://bionativalab.com/producto?id=sulfato-de-condroitina</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/sulfato-de-condroitina-bolsa-1kg.jpg</image:loc>
+      <image:title>Sulfato de Condroitina 100% Puro Grado Farmacéutico</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://bionativalab.com/producto?id=l-carnitina-base</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/l-carnitina-base-bolsa-1kg.jpg</image:loc>
+      <image:title>L-Carnitina Base Pura Grado USP (Metabolismo y Definición)</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://bionativalab.com/producto?id=stevia-pura</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/stevia-pura-bolsa-1kg.jpg</image:loc>
+      <image:title>Extracto de Stevia Pura Rebaudiana (Glucósidos de Esteviol)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-cocktail-energix</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/01_ORTO_Cocktail_Energix.png</image:loc>
+      <image:title>COCKTAIL ENERGIX — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-cocktail-energix-pro</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/02_ORTO_Cocktail_Energix_Pro.png</image:loc>
+      <image:title>COCKTAIL ENERGIX PRO — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-cocktail-nadmax</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/03_ORTO_Cocktail_Nadmax.png</image:loc>
+      <image:title>COCKTAIL NADMAX — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-cocktail-vitamax</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/04_ORTO_Cocktail_Vitamax.png</image:loc>
+      <image:title>COCKTAIL VITAMAX — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-cocktail-multimax</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/05_ORTO_Cocktail_Multimax.png</image:loc>
+      <image:title>COCKTAIL MULTIMAX — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-for-men</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/06_ORTO_For_Men.png</image:loc>
+      <image:title>FOR MEN — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-glutamax</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/07_ORTO_Glutamax.png</image:loc>
+      <image:title>GLUTAMAX — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-profit-c-ala</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/08_ORTO_Profit_C_ALA.png</image:loc>
+      <image:title>PROFIT C + ALA — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-profit-c</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/09_ORTO_Profit_C.png</image:loc>
+      <image:title>PROFIT C — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-cocktail-lipomax</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/10_ORTO_Cocktail_Lipomax.png</image:loc>
+      <image:title>COCKTAIL LIPOMAX — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-dolomax</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/11_ORTO_Dolomax.png</image:loc>
+      <image:title>DOLOMAX — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-ultra-b12</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/12_ORTO_Ultra_B12.png</image:loc>
+      <image:title>ULTRA B12 — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-cocktail-max-b</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/13_ORTO_Cocktail_Max_B.png</image:loc>
+      <image:title>COCKTAIL MAX B — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-enzifit-individual</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/14_MESO_Enzifit_Individuales.png</image:loc>
+      <image:title>ENZIFIT (Individual: Lipasa / Hialuronidasa / Colagenasa) — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-cocktail-enzifit</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/15_MESO_Cocktail_Enzifit.png</image:loc>
+      <image:title>COCKTAIL ENZIFIT — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-tricarnifit</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/16_MESO_Tricarnifit.png</image:loc>
+      <image:title>TRICARNIFIT — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-dicarnetin</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/17_MESO_Dicarnetin.png</image:loc>
+      <image:title>DICARNETIN — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-adipox</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/18_MESO_Adipox.png</image:loc>
+      <image:title>ADIPOX — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-silifit</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/19_MESO_Silifit.png</image:loc>
+      <image:title>SILIFIT — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-lipofit</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/20_MESO_Lipofit.png</image:loc>
+      <image:title>LIPOFIT — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-creatina</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/21_SUP_Creatina.png</image:loc>
+      <image:title>CREATINA — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-queen-protein</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/22_SUP_Queen_Protein.png</image:loc>
+      <image:title>QUEEN PROTEIN — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-whey-protein</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/23_SUP_Whey_Protein.png</image:loc>
+      <image:title>WHEY PROTEIN — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-vegan-protein</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/24_SUP_Vegan_Protein.png</image:loc>
+      <image:title>VEGAN PROTEIN — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-lipolageno</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/25_SUP_Lipolageno.png</image:loc>
+      <image:title>LIPOLÁGENO — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-colagemax</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/26_SUP_Colagemax.png</image:loc>
+      <image:title>COLAGEMAX — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-colagen-pro</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/27_SUP_Colagen_Pro.png</image:loc>
+      <image:title>COLAGEN PRO — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-pack-profit-flex</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/28_SUP_Pack_Profit_Flex.png</image:loc>
+      <image:title>PACK PROFIT FLEX — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-pack-profit-pro</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/29_SUP_Pack_Profit_Pro.png</image:loc>
+      <image:title>PACK PROFIT PRO — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-pack-profit-green</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/30_SUP_Pack_Profit_Green.png</image:loc>
+      <image:title>PACK PROFIT GREEN — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-alfamax</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/31_CAPS_Alfamax.png</image:loc>
+      <image:title>ALFAMAX — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-citrato-de-magnesio</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/32_CAPS_Citrato_Magnesio.png</image:loc>
+      <image:title>CITRATO DE MAGNESIO — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-omega-3</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/33_CAPS_Omega_3.png</image:loc>
+      <image:title>OMEGA 3 — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-vigormax</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/34_CAPS_Vigormax.png</image:loc>
+      <image:title>VIGORMAX — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-clembuterolmax-drops</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/35_ANAB_Clembuterolmax_Drops.png</image:loc>
+      <image:title>CLEMBUTEROLMAX DROPS — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-cardarinemax-drops</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/36_ANAB_Cardarinemax_Drops.png</image:loc>
+      <image:title>CARDARINEMAX DROPS — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-ostarinemax-drops</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/37_ANAB_Ostarinemax_Drops.png</image:loc>
+      <image:title>OSTARINEMAX DROPS — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-stanabolmax-drops</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/38_ANAB_Stanabolmax_Drops.png</image:loc>
+      <image:title>STANABOLMAX DROPS — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-musclemax-drops</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/39_ANAB_Musclemax_Drops.png</image:loc>
+      <image:title>MUSCLEMAX DROPS — Profit Pharma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bionativalab.com/producto?id=profit-oxandrolonomax-drops</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://bionativalab.com/img/products/profit-pharma/40_ANAB_Oxandrolonomax_Drops.png</image:loc>
+      <image:title>OXANDROLONOMAX DROPS — Profit Pharma</image:title>
+    </image:image>
   </url>
 </urlset>

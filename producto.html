@@ -6,18 +6,37 @@
   <title id="page-title">Ficha de Producto | BioNativa LAB</title>
   
   <meta id="meta-description" name="description" content="Suplemento puro certificado con COA en Perú. Conoce sus beneficios, modo de uso y composición." />
+  <meta name="robots" id="meta-robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <link rel="canonical" id="canonical-url" href="https://bionativalab.com/producto" />
+
+  <!-- Open Graph / Twitter Card (actualizados dinámicamente por producto) -->
+  <meta property="og:type" content="product" />
+  <meta property="og:locale" content="es_PE" />
+  <meta property="og:url" id="og-url" content="https://bionativalab.com/producto" />
+  <meta property="og:title" id="og-title" content="Ficha de Producto | BioNativa LAB" />
+  <meta property="og:description" id="og-description" content="Suplemento puro certificado con COA en Perú. Conoce sus beneficios, modo de uso y composición." />
+  <meta property="og:image" id="og-image" content="https://bionativalab.com/img/brand-logo-card.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" id="twitter-title" content="Ficha de Producto | BioNativa LAB" />
+  <meta name="twitter:description" id="twitter-description" content="Suplemento puro certificado con COA en Perú." />
+  <meta name="twitter:image" id="twitter-image" content="https://bionativalab.com/img/brand-logo-card.jpg" />
+
   <script>
     (function() {
       try {
         var params = new URLSearchParams(window.location.search);
         var id = params.get('id');
         var canonical = document.getElementById('canonical-url');
+        var ogUrl = document.getElementById('og-url');
+        var metaRobots = document.getElementById('meta-robots');
         if (canonical) {
           if (id) {
-            canonical.href = 'https://bionativalab.com/producto?id=' + encodeURIComponent(id);
+            var fullUrl = 'https://bionativalab.com/producto?id=' + encodeURIComponent(id);
+            canonical.href = fullUrl;
+            if (ogUrl) ogUrl.content = fullUrl;
           } else {
             canonical.href = 'https://bionativalab.com/tienda';
+            if (metaRobots) metaRobots.content = 'noindex, follow';
           }
         }
       } catch (e) {}
@@ -291,12 +310,33 @@
 
     function updatePageMeta() {
       if (!currentProduct) return;
-      document.title = `${currentProduct.name} | BioNativa LAB Perú`;
+      const pageTitle = `${currentProduct.name} | BioNativa LAB Perú`;
+      const pageDesc = `${currentProduct.shortName}: ${currentProduct.description.substring(0, 155)}`;
+      const pageUrl = `https://bionativalab.com/producto?id=${encodeURIComponent(currentProduct.id)}`;
+      const primaryImg = `https://bionativalab.com/${currentProduct.image}`;
+
+      document.title = pageTitle;
       const metaDesc = document.getElementById("meta-description");
-      if (metaDesc) metaDesc.content = `${currentProduct.shortName}: ${currentProduct.description.substring(0, 155)}`;
+      if (metaDesc) metaDesc.content = pageDesc;
 
       const canonical = document.getElementById("canonical-url");
-      if (canonical) canonical.href = `https://bionativalab.com/producto?id=${currentProduct.id}`;
+      if (canonical) canonical.href = pageUrl;
+
+      const ogUrl = document.getElementById("og-url");
+      if (ogUrl) ogUrl.content = pageUrl;
+      const ogTitle = document.getElementById("og-title");
+      if (ogTitle) ogTitle.content = pageTitle;
+      const ogDesc = document.getElementById("og-description");
+      if (ogDesc) ogDesc.content = pageDesc;
+      const ogImg = document.getElementById("og-image");
+      if (ogImg) ogImg.content = primaryImg;
+
+      const twTitle = document.getElementById("twitter-title");
+      if (twTitle) twTitle.content = pageTitle;
+      const twDesc = document.getElementById("twitter-description");
+      if (twDesc) twDesc.content = pageDesc;
+      const twImg = document.getElementById("twitter-image");
+      if (twImg) twImg.content = primaryImg;
 
       const breadcrumbCat = document.getElementById("breadcrumb-category");
       if (breadcrumbCat) {
@@ -315,6 +355,9 @@
           ? currentProduct.variants.map(v => `https://bionativalab.com/${v.image || currentProduct.image}`)
           : [];
         const allImages = Array.from(new Set([ `https://bionativalab.com/${currentProduct.image}`, ...variantImages ]));
+        const brandName = currentProduct.brand === "profit-pharma" ? "Profit Pharma" : "BioNativa LAB";
+        const activeVar = getActiveVariant();
+        const isOutOfStock = activeVar && activeVar.stockStatus === "out_of_stock";
         const schemaData = {
           "@context": "https://schema.org/",
           "@type": "Product",
@@ -324,16 +367,16 @@
           "sku": currentProduct.id,
           "brand": {
             "@type": "Brand",
-            "name": "BioNativa LAB"
+            "name": brandName
           },
           "offers": {
             "@type": "Offer",
-            "url": `https://bionativalab.com/producto?id=${currentProduct.id}`,
+            "url": pageUrl,
             "priceCurrency": "PEN",
             "price": getActivePrice(),
             "validFrom": "2026-01-01",
             "priceValidUntil": "2027-12-31",
-            "availability": "https://schema.org/InStock",
+            "availability": isOutOfStock ? "https://schema.org/OutOfStock" : "https://schema.org/InStock",
             "itemCondition": "https://schema.org/NewCondition",
             "shippingDetails": {
               "@type": "OfferShippingDetails",

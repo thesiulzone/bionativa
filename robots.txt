@@ -3,6 +3,11 @@
 
 User-agent: *
 Allow: /
+Disallow: /admin-promociones
+Disallow: /admin-promociones.html
+Disallow: /pago-resultado
+Disallow: /pago-resultado.html
+Disallow: /api/
 
 # Directivas para crawlers de Inteligencia Artificial (AEO / GEO)
 User-agent: Google-Extended
