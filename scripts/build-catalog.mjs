@@ -56,6 +56,8 @@ export function buildCatalogFiles(rootDir = process.cwd()) {
       brand: product.brand,
       name: product.name,
       shortName: product.shortName,
+      ...(product.seoTitle ? { seoTitle: product.seoTitle } : {}),
+      ...(product.seoDescription ? { seoDescription: product.seoDescription } : {}),
       category: product.category,
       categoryName: product.categoryName,
       ...(product.subCategory ? { subCategory: product.subCategory } : {}),
@@ -89,6 +91,9 @@ export function buildCatalogFiles(rootDir = process.cwd()) {
       ...(product.regularPrice ? { regularPrice: product.regularPrice } : {}),
       ...(product.discountBadge ? { discountBadge: product.discountBadge } : {}),
       ...(product.highlightBadge ? { highlightBadge: product.highlightBadge } : {}),
+      ...(product.seoTitle ? { seoTitle: product.seoTitle } : {}),
+      ...(product.seoDescription ? { seoDescription: product.seoDescription } : {}),
+      ...(Array.isArray(product.seoSections) ? { seoSections: product.seoSections } : {}),
       description: product.description,
       benefits: product.benefits,
       howToUse: product.howToUse,
@@ -150,6 +155,7 @@ if (typeof window !== "undefined") {
     const activeVariants = product.variants.filter(v => v.active !== false);
     const defaultVar = activeVariants.find(v => v.id === product.defaultVariant) || activeVariants[0];
     const defaultInv = inventory[defaultVar.sku];
+    const primaryLot = defaultInv?.activeLotId ? lotsById.get(defaultInv.activeLotId) : null;
     const variantImages = activeVariants
       .map(v => v.image || product.image)
       .filter(Boolean);
@@ -159,6 +165,8 @@ if (typeof window !== "undefined") {
       id: product.id,
       name: product.name,
       shortName: product.shortName || product.name,
+      ...(product.seoTitle ? { seoTitle: product.seoTitle } : {}),
+      ...(product.seoDescription ? { seoDescription: product.seoDescription } : {}),
       brand: product.brand || "bionativa-lab",
       category: product.category,
       categoryName: product.categoryName || "",
@@ -166,11 +174,28 @@ if (typeof window !== "undefined") {
       image: product.image,
       images: allImages,
       price: defaultVar.pricing.webPrice,
+      ...(defaultVar.pricing.regularPrice ? { regularPrice: defaultVar.pricing.regularPrice } : (product.regularPrice ? { regularPrice: product.regularPrice } : {})),
       inStock: computeStockStatus(defaultInv) !== "out_of_stock",
       rating: product.rating ?? 4.9,
       reviewsCount: product.reviewsCount ?? 1,
+      coaCertified: product.coaCertified !== false,
+      coaPurity: product.coaPurity || "",
+      ...(primaryLot ? {
+        activeLot: {
+          lotId: primaryLot.lotId,
+          expiryDate: primaryLot.expiryDate,
+          analysisDate: primaryLot.analysisDate,
+          purityResult: primaryLot.purityResult,
+          assayMethod: primaryLot.assayMethod,
+          coaPdf: primaryLot.coaPdf
+        }
+      } : {}),
       description: product.description || "",
+      ...(Array.isArray(product.seoSections) ? { seoSections: product.seoSections } : {}),
+      composition: product.composition || "",
       benefits: Array.isArray(product.benefits) ? product.benefits : [],
+      faqs: Array.isArray(product.faqs) ? product.faqs : [],
+      technicalSpecs: product.technicalSpecs || null,
       howToUse: product.howToUse || "",
       dosage: product.dosage ? {
         scoopEquivalent: product.dosage.scoopEquivalent || "",
