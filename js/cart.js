@@ -9,7 +9,7 @@ window.BIONATIVA_CONFIG = window.BIONATIVA_CONFIG || {
   officialPhone: "+51 981 278 458",
   email: "ventas@bionativalab.com",
   domain: "bionativalab.com",
-  companyName: "Ecopride del Perú S.R.L.",
+  companyName: "ECOPRIDE PERU S.R.L.",
   brandName: "BioNativa LAB",
   shippingOptions: [
     { id: "lima-express", name: "Envío Lima Metropolitana Urbano", price: 12 },
