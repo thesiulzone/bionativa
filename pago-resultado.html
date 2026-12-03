@@ -83,6 +83,58 @@
       }
     };
 
+    function computeFallbackDeliveryDate(shippingMode) {
+      const daysToAdd = shippingMode === 'provincia' ? 4 : 2;
+      const peruNowMs = Date.now() - 5 * 60 * 60 * 1000;
+      return new Date(peruNowMs + daysToAdd * 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
+    }
+
+    function renderGoogleCustomerReviewsOptIn(data) {
+      let cachedCustomer = null;
+      try {
+        const raw = localStorage.getItem('bionativa_last_checkout_customer');
+        if (raw) cachedCustomer = JSON.parse(raw);
+        localStorage.removeItem('bionativa_last_checkout_customer');
+      } catch (e) {}
+
+      const apiEmail = typeof data.email === 'string' ? data.email.trim() : '';
+      const cachedEmail = typeof cachedCustomer?.email === 'string' ? cachedCustomer.email.trim() : '';
+      const isPlaceholderEmail = (val) => !val || val.toLowerCase() === 'cliente@bionativalab.com';
+      const customerEmail = !isPlaceholderEmail(apiEmail) ? apiEmail : (!isPlaceholderEmail(cachedEmail) ? cachedEmail : '');
+
+      const orderId = String(data.orderId || paymentId || '').trim();
+      const deliveryCountry = String(data.deliveryCountry || 'PE').trim().toUpperCase();
+      const shippingMode = data.shippingMode || cachedCustomer?.shippingMode || 'lima';
+      const estimatedDeliveryDate = /^\d{4}-\d{2}-\d{2}$/.test(String(data.estimatedDeliveryDate || ''))
+        ? data.estimatedDeliveryDate
+        : computeFallbackDeliveryDate(shippingMode);
+
+      // Google Customer Reviews requiere order_id, email válido, país y fecha estimada de entrega
+      if (!orderId || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(customerEmail)) return;
+      if (document.getElementById('google-customer-reviews-platform')) return;
+
+      window.renderOptIn = function() {
+        if (!window.gapi || typeof window.gapi.load !== 'function') return;
+        window.gapi.load('surveyoptin', function() {
+          window.gapi.surveyoptin.render({
+            // CAMPOS OBLIGATORIOS
+            "merchant_id": 5923250019,
+            "order_id": orderId,
+            "email": customerEmail,
+            "delivery_country": deliveryCountry,
+            "estimated_delivery_date": estimatedDeliveryDate
+          });
+        });
+      };
+
+      const gapiScript = document.createElement('script');
+      gapiScript.id = 'google-customer-reviews-platform';
+      gapiScript.src = 'https://apis.google.com/js/platform.js?onload=renderOptIn';
+      gapiScript.async = true;
+      gapiScript.defer = true;
+      document.head.appendChild(gapiScript);
+    }
+
     async function verifyPayment() {
       if (!/^\d{1,30}$/.test(paymentId)) {
         showStatus('unknown', 'Aún no podemos confirmar tu pago', 'No encontramos un identificador de pago válido. Conserva tu carrito y vuelve a la tienda para consultar o reintentar.');
@@ -99,6 +151,7 @@
             localStorage.removeItem('bionativa_cart');
           } catch (error) {}
           showStatus('approved', '¡Gracias por tu compra!', 'Mercado Pago confirmó tu pago. BioNativa LAB ya puede preparar tu pedido.', true);
+          renderGoogleCustomerReviewsOptIn(data);
         } else if (data.status === 'pending' || data.status === 'in_process') {
           showStatus('pending', 'Estamos validando tu pago', 'Mercado Pago aún muestra la transacción pendiente. El carrito se conserva mientras se confirma.');
         } else {

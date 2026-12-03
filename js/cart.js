@@ -810,9 +810,15 @@ class BionativaCart {
               </div>
             </div>
 
-            <div>
-              <label for="cust-phone" class="block font-semibold text-stone-700 mb-1">Teléfono Móvil / WhatsApp *</label>
-              <input type="tel" id="cust-phone" required placeholder="Ej: 987654321" class="w-full border border-stone-300 rounded-lg p-2.5 text-sm focus:border-[#1E3B2B] focus:ring-1 focus:ring-[#1E3B2B]" />
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label for="cust-phone" class="block font-semibold text-stone-700 mb-1">Teléfono Móvil / WhatsApp *</label>
+                <input type="tel" id="cust-phone" required placeholder="Ej: 987654321" class="w-full border border-stone-300 rounded-lg p-2.5 text-sm focus:border-[#1E3B2B] focus:ring-1 focus:ring-[#1E3B2B]" />
+              </div>
+              <div>
+                <label for="cust-email" class="block font-semibold text-stone-700 mb-1">Correo Electrónico *</label>
+                <input type="email" id="cust-email" required placeholder="Ej: cliente@correo.com" class="w-full border border-stone-300 rounded-lg p-2.5 text-sm focus:border-[#1E3B2B] focus:ring-1 focus:ring-[#1E3B2B]" />
+              </div>
             </div>
           </div>
 
@@ -1065,6 +1071,7 @@ class BionativaCart {
     const name = document.getElementById("cust-name").value.trim();
     const doc = document.getElementById("cust-doc").value.trim();
     const phone = document.getElementById("cust-phone").value.trim();
+    const email = document.getElementById("cust-email")?.value.trim() || "";
     const isProvince = this.isProvinceShipping();
 
     let city = "";
@@ -1158,6 +1165,7 @@ class BionativaCart {
         `• *Nombre:* ${name}\n` +
         `• *DNI/RUC:* ${doc}\n` +
         `• *Teléfono:* ${phone}\n` +
+        (email ? `• *Correo:* ${email}\n` : "") +
         shippingBlockText +
         `• *Forma de Pago:* Yape / Transferencia\n` +
         `-----------------------------------------\n` +
@@ -1170,7 +1178,7 @@ class BionativaCart {
       this.renderBankTransferDetails(total, whatsappURL);
       return;
     } else if (payMethod === "card") {
-      this.currentCustomerData = { name, doc, phone, city, address, shippingDetails };
+      this.currentCustomerData = { name, doc, phone, email, city, address, shippingDetails };
       const cfg = window.PAYMENT_CONFIG?.mercadopago || {};
       const feePercent = (cfg.cardFeeEnabled ? cfg.cardFeePercentage : 0) || 0;
       const baseNum = Number(total);
@@ -1402,6 +1410,14 @@ class BionativaCart {
           throw new Error("El total de tu carrito cambió al validarlo. Actualiza la página para revisar los precios y vuelve a intentarlo.");
         }
         if (data.init_point) {
+          // Respaldar correo y modalidad de envío para Google Customer Reviews al volver de Mercado Pago
+          try {
+            localStorage.setItem("bionativa_last_checkout_customer", JSON.stringify({
+              email: this.currentCustomerData?.email || "",
+              shippingMode: this.isProvinceShipping() ? "provincia" : "lima",
+              savedAt: Date.now()
+            }));
+          } catch (e) {}
           window.location.href = data.init_point;
           return;
         }
