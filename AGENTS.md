@@ -38,3 +38,9 @@ See `.agent/workflows/code-generation.md` for complete rules.
 ## Price List & SSOT Rule
 
 Whenever any product price or cost changes in `data/catalog.master.json`, ALWAYS run `node scripts/build-catalog.mjs` so that `js/products-data.js`, `functions/_shared/catalog.js`, and `LISTA DE PRECIOS/LISTA_PRECIOS_BIONATIVA_LAB_2026.xlsx` are automatically regenerated together.
+
+## Google Merchant Center Sync Rule
+
+Whenever pushing updates to GitHub (or updating `data/catalog.master.json` / `data/inventory.master.json`), ALWAYS regenerate the Merchant API feed and sync products to Google Merchant Center:
+1. Run `npm run build:merchant` (`node scripts/build-merchant-feed.mjs`) to update `data/merchant-api-products.json`.
+2. Run `npm run upload:merchant` (`node scripts/upload-merchant-api.mjs`) with `MERCHANT_ACCOUNT_ID=5923250019`, `MERCHANT_DATA_SOURCE_ID=10801910054`, and the local `GOOGLE_APPLICATION_CREDENTIALS` service account JSON (never commit private key JSON files to Git).

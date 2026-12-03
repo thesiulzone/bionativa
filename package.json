@@ -8,6 +8,8 @@
     "watch:css": "tailwindcss -i ./css/tailwind.input.css -o ./css/tailwind.css --watch",
     "build:catalog": "node scripts/build-catalog.mjs",
     "build:sitemap": "node scripts/build-sitemap.mjs",
+    "build:merchant": "node scripts/build-merchant-feed.mjs",
+    "upload:merchant": "node scripts/upload-merchant-api.mjs",
     "export:prices": "python scripts/export-price-list.py"
   },
   "devDependencies": {

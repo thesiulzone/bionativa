@@ -142,5 +142,149 @@
     "purityResult": "Bisglicinato 100% quelado grado terapéutico",
     "coaPdf": "docs/coa/coa-bisglicinato-magnesio.pdf",
     "status": "active"
+  },
+  {
+    "lotId": "BN-GLU-2026-01",
+    "productId": "glutamina-pura",
+    "variantIds": [
+      "bolsa-1kg",
+      "pote-1kg",
+      "caja-25kg"
+    ],
+    "supplierLot": "20260112",
+    "manufacturer": "Shanghai Bakechem Co., Ltd.",
+    "manufactureDate": "2026-01-12",
+    "expiryDate": "2028-01-11",
+    "analysisDate": "2026-01-12",
+    "assayMethod": "HPLC / USP",
+    "purityResult": "99.6% L-Glutamina Pura",
+    "coaPdf": "docs/coa/coa-l-glutamina.pdf",
+    "status": "active"
+  },
+  {
+    "lotId": "BN-ARG-2026-01",
+    "productId": "arginina-pura",
+    "variantIds": [
+      "bolsa-1kg",
+      "pote-1kg",
+      "tambor-25kg"
+    ],
+    "supplierLot": "25071611",
+    "manufacturer": "Dongxiao Biotechnology Co., Ltd.",
+    "manufactureDate": "2025-07-16",
+    "expiryDate": "2027-07-16",
+    "analysisDate": "2025-07-22",
+    "assayMethod": "Titulación / Control Interno",
+    "purityResult": "99.0% L-Arginina Base (base seca)",
+    "coaPdf": "docs/coa/coa-l-arginina.pdf",
+    "status": "active"
+  },
+  {
+    "lotId": "BN-TEV-2026-01",
+    "productId": "te-verde-extracto",
+    "variantIds": [
+      "bolsa-1kg",
+      "pote-1kg",
+      "tambor-25kg"
+    ],
+    "supplierLot": "LC260526",
+    "manufacturer": "Hunan Sunnycare Inc.",
+    "manufactureDate": "2026-05-26",
+    "expiryDate": "2029-05-25",
+    "analysisDate": "2026-05-26",
+    "assayMethod": "UV / USP",
+    "purityResult": "53.1% Polifenoles (Estandarizado ≥40%)",
+    "coaPdf": "docs/coa/coa-te-verde-extracto.pdf",
+    "status": "active"
+  },
+  {
+    "lotId": "BN-CLMG-2026-01",
+    "productId": "cloruro-de-magnesio",
+    "variantIds": [
+      "bolsa-1kg",
+      "pote-1kg",
+      "caja-25kg"
+    ],
+    "supplierLot": "M5186",
+    "manufacturer": "Macco Organiques, s.r.o. (República Checa)",
+    "manufactureDate": "2026-07-20",
+    "expiryDate": "2029-07-20",
+    "analysisDate": "2026-07-20",
+    "assayMethod": "BP / USPNF / FCC",
+    "purityResult": "100.5% Grado Farmacéutico BP/USPNF/FCC",
+    "coaPdf": "docs/coa/coa-cloruro-magnesio.pdf",
+    "status": "active"
+  },
+  {
+    "lotId": "BN-CPOT-2026-01",
+    "productId": "citrato-de-potasio",
+    "variantIds": [
+      "bolsa-1kg",
+      "pote-1kg",
+      "caja-25kg"
+    ],
+    "supplierLot": "20260120",
+    "manufacturer": "Ruichfood Chemical Limited",
+    "manufactureDate": "2026-01-20",
+    "expiryDate": "2028-01-19",
+    "analysisDate": "2026-01-20",
+    "assayMethod": "FCC",
+    "purityResult": "99.4% Citrato de Potasio (36% Potasio)",
+    "coaPdf": "docs/coa/coa-citrato-potasio.pdf",
+    "status": "active"
+  },
+  {
+    "lotId": "BN-EPS-2026-01",
+    "productId": "sal-de-epsom",
+    "variantIds": [
+      "bolsa-1kg",
+      "pote-1kg",
+      "caja-25kg"
+    ],
+    "supplierLot": "20260705",
+    "manufacturer": "Ruichfood Chemical Limited",
+    "manufactureDate": "2026-07-05",
+    "expiryDate": "2028-07-04",
+    "analysisDate": "2026-07-05",
+    "assayMethod": "USP",
+    "purityResult": "99.97% Sulfato de Magnesio Heptahidratado (2-4 mm)",
+    "coaPdf": "docs/coa/coa-sal-de-epsom.pdf",
+    "status": "active"
+  },
+  {
+    "lotId": "BN-EPS-2026-02",
+    "productId": "sal-de-epsom",
+    "variantIds": [
+      "bolsa-1kg",
+      "pote-1kg",
+      "caja-25kg"
+    ],
+    "supplierLot": "26060201",
+    "manufacturer": "Ruichfood Chemical Limited",
+    "manufactureDate": "2026-06-02",
+    "expiryDate": "2028-06-01",
+    "analysisDate": "2026-06-02",
+    "assayMethod": "USP",
+    "purityResult": "100.14% Sulfato de Magnesio Heptahidratado (8-60 Mesh)",
+    "coaPdf": "docs/coa/coa-sal-de-epsom-8-60mesh.pdf",
+    "status": "active"
+  },
+  {
+    "lotId": "BN-ASH-2026-01",
+    "productId": "ashwagandha-pura",
+    "variantIds": [
+      "bolsa-1kg",
+      "pote-1kg",
+      "tambor-25kg"
+    ],
+    "supplierLot": "ZQ260303",
+    "manufacturer": "Hunan Sunnycare Inc.",
+    "manufactureDate": "2026-03-03",
+    "expiryDate": "2028-03-02",
+    "analysisDate": "2026-03-03",
+    "assayMethod": "USP - HPLC",
+    "purityResult": "1.55% Withanólidos (Estandarizado ≥1.5%)",
+    "coaPdf": "docs/coa/coa-ashwagandha.pdf",
+    "status": "active"
   }
 ]

@@ -1,0 +1,4236 @@
+[
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-CRE-BOL-1K",
+    "productAttributes": {
+      "title": "Creatina Monohidratada 100% Pura - Bolsa de Polietileno 1 kg",
+      "description": "Creatina monohidratada micronizada 200 mesh de máxima solubilidad y pureza (99.8% HPLC con COA). Sin maltodextrina, sin saborizantes ni aditivos químicos. Optimiza la producción de ATP celular para incrementar la fuerza explosiva, potencia y regeneración muscular. Ideal si buscas creatina monohidratada peru con respaldo de laboratorio: nuestra bolsa sellada de 1 kg rinde el equivalente a dos envases de creatina monohidratada 500 gr a menor costo por dosis.",
+      "link": "https://bionativalab.com/producto?id=creatina-monohidratada",
+      "imageLink": "https://bionativalab.com/img/products/creatina-monohidratada-bolsa-1kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-CRE-BOL-1K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "109900000",
+        "currencyCode": "PEN"
+      },
+      "salePrice": {
+        "amountMicros": "94900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-CRE",
+      "size": "1 kg",
+      "productTypes": [
+        "Fuerza y Rendimiento Deportivo"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-CRE-IND-25K",
+    "productAttributes": {
+      "title": "Creatina Monohidratada 100% Pura - Caja Industrial 25 kg (Por Mayor / Granel)",
+      "description": "Creatina monohidratada micronizada 200 mesh de máxima solubilidad y pureza (99.8% HPLC con COA). Sin maltodextrina, sin saborizantes ni aditivos químicos. Optimiza la producción de ATP celular para incrementar la fuerza explosiva, potencia y regeneración muscular. Ideal si buscas creatina monohidratada peru con respaldo de laboratorio: nuestra bolsa sellada de 1 kg rinde el equivalente a dos envases de creatina monohidratada 500 gr a menor costo por dosis.",
+      "link": "https://bionativalab.com/producto?id=creatina-monohidratada",
+      "imageLink": "https://bionativalab.com/img/products/industrial/creatina-monohidratada-25kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-CRE-IND-25K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "1749900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-CRE",
+      "size": "25 kg",
+      "productTypes": [
+        "Fuerza y Rendimiento Deportivo"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-WPC-BOL-1K",
+    "productAttributes": {
+      "title": "Proteína de Suero de Leche 80% (Whey Protein WPC80) - Bolsa de Polietileno 1 kg",
+      "description": "Concentrado de proteína de suero de leche (WPC 80) obtenido por ultrafiltración a baja temperatura. Conserva todas las fracciones bioactivas (inmunoglobulinas, lactoferrina) con un perfil completo de aminoácidos esenciales y BCAAs naturales.",
+      "link": "https://bionativalab.com/producto?id=proteina-suero-leche-80",
+      "imageLink": "https://bionativalab.com/img/products/proteina-suero-leche-80-bolsa-1kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-WPC-BOL-1K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "149000000",
+        "currencyCode": "PEN"
+      },
+      "salePrice": {
+        "amountMicros": "131600000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-WPC",
+      "size": "1 kg",
+      "productTypes": [
+        "Fuerza y Rendimiento Deportivo"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-WPC-IND-20K",
+    "productAttributes": {
+      "title": "Proteína de Suero de Leche 80% (Whey Protein WPC80) - Saco Industrial 20 kg (Mayorista / Granel)",
+      "description": "Concentrado de proteína de suero de leche (WPC 80) obtenido por ultrafiltración a baja temperatura. Conserva todas las fracciones bioactivas (inmunoglobulinas, lactoferrina) con un perfil completo de aminoácidos esenciales y BCAAs naturales.",
+      "link": "https://bionativalab.com/producto?id=proteina-suero-leche-80",
+      "imageLink": "https://bionativalab.com/img/products/industrial/proteina-suero-leche-80-20kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-WPC-IND-20K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "2240000000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-WPC",
+      "size": "20 kg",
+      "productTypes": [
+        "Fuerza y Rendimiento Deportivo"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-GLU-BOL-1K",
+    "productAttributes": {
+      "title": "L-Glutamina Pura Micronizada - Bolsa de Polietileno 1 kg",
+      "description": "L-Glutamina pura de origen vegetal por fermentación natural. El aminoácido más abundante en el músculo y el combustible primordial de los enterocitos (células del intestino) y el sistema inmune.",
+      "link": "https://bionativalab.com/producto?id=glutamina-pura",
+      "imageLink": "https://bionativalab.com/img/products/glutamina-pura-bolsa-1kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-GLU-BOL-1K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "109900000",
+        "currencyCode": "PEN"
+      },
+      "salePrice": {
+        "amountMicros": "89900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-GLU",
+      "size": "1 kg",
+      "productTypes": [
+        "Fuerza y Rendimiento Deportivo"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-GLU-IND-25K",
+    "productAttributes": {
+      "title": "L-Glutamina Pura Micronizada - Caja Industrial 25 kg (Mayorista / Granel)",
+      "description": "L-Glutamina pura de origen vegetal por fermentación natural. El aminoácido más abundante en el músculo y el combustible primordial de los enterocitos (células del intestino) y el sistema inmune.",
+      "link": "https://bionativalab.com/producto?id=glutamina-pura",
+      "imageLink": "https://bionativalab.com/img/products/industrial/glutamina-pura-25kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-GLU-IND-25K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "1450000000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-GLU",
+      "size": "25 kg",
+      "productTypes": [
+        "Fuerza y Rendimiento Deportivo"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-ARG-BOL-1K",
+    "productAttributes": {
+      "title": "L-Arginina Pura Grado USP - Bolsa de Polietileno 1 kg",
+      "description": "Precursor natural directo del óxido nítrico (NO). Dilata los vasos sanguíneos, optimiza la llegada de nutrientes y oxígeno al tejido muscular y apoya la salud cardiovascular.",
+      "link": "https://bionativalab.com/producto?id=arginina-pura",
+      "imageLink": "https://bionativalab.com/img/products/arginina-pura-bolsa-1kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-ARG-BOL-1K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "114900000",
+        "currencyCode": "PEN"
+      },
+      "salePrice": {
+        "amountMicros": "94900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-ARG",
+      "size": "1 kg",
+      "productTypes": [
+        "Fuerza y Rendimiento Deportivo"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-ARG-IND-25K",
+    "productAttributes": {
+      "title": "L-Arginina Pura Grado USP - Tambor Industrial 25 kg (Mayorista / Granel)",
+      "description": "Precursor natural directo del óxido nítrico (NO). Dilata los vasos sanguíneos, optimiza la llegada de nutrientes y oxígeno al tejido muscular y apoya la salud cardiovascular.",
+      "link": "https://bionativalab.com/producto?id=arginina-pura",
+      "imageLink": "https://bionativalab.com/img/products/industrial/arginina-pura-25kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-ARG-IND-25K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "1220000000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-ARG",
+      "size": "25 kg",
+      "productTypes": [
+        "Fuerza y Rendimiento Deportivo"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-SOY-BOL-1K",
+    "productAttributes": {
+      "title": "Aislado de Proteína de Soya 90% No-GMO - Bolsa de Polietileno 1 kg",
+      "description": "Proteína vegetal pura extraída de soya no transgénica. Contiene todos los 9 aminoácidos esenciales, con altísimo contenido de glutamina y arginina natural. Textura suave ideal para batidos y repostería fitness.",
+      "link": "https://bionativalab.com/producto?id=proteina-soya-vegetal",
+      "imageLink": "https://bionativalab.com/img/products/proteina-soya-vegetal-bolsa-1kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-SOY-BOL-1K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "47900000",
+        "currencyCode": "PEN"
+      },
+      "salePrice": {
+        "amountMicros": "39900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-SOY",
+      "size": "1 kg",
+      "productTypes": [
+        "Fuerza y Rendimiento Deportivo"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-SOY-IND-25K",
+    "productAttributes": {
+      "title": "Aislado de Proteína de Soya 90% No-GMO - Saco Industrial 25 kg (Mayorista / Granel)",
+      "description": "Proteína vegetal pura extraída de soya no transgénica. Contiene todos los 9 aminoácidos esenciales, con altísimo contenido de glutamina y arginina natural. Textura suave ideal para batidos y repostería fitness.",
+      "link": "https://bionativalab.com/producto?id=proteina-soya-vegetal",
+      "imageLink": "https://bionativalab.com/img/products/industrial/proteina-soya-vegetal-20kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-SOY-IND-25K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "900000000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-SOY",
+      "size": "25 kg",
+      "productTypes": [
+        "Fuerza y Rendimiento Deportivo"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-COL-BOL-1K",
+    "productAttributes": {
+      "title": "Péptidos Bioactivos de Colágeno Hidrolizado Puro (Tipo I & III) - Bolsa de Polietileno 1 kg",
+      "description": "Péptidos de colágeno bioactivos hidrolizados enzimáticamente. Al tener un peso molecular ultrabajo, se absorbe en más del 90% en el tracto digestivo estimulando la producción natural de colágeno en piel, cartílagos y ligamentos.",
+      "link": "https://bionativalab.com/producto?id=colageno-hidrolizado",
+      "imageLink": "https://bionativalab.com/img/products/colageno-hidrolizado-bolsa-1kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-COL-BOL-1K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "84900000",
+        "currencyCode": "PEN"
+      },
+      "salePrice": {
+        "amountMicros": "69900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-COL",
+      "size": "1 kg",
+      "productTypes": [
+        "Salud Articular, Belleza y Vitalidad"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-COL-IND-20K",
+    "productAttributes": {
+      "title": "Péptidos Bioactivos de Colágeno Hidrolizado Puro (Tipo I & III) - Saco Industrial 20 kg (Mayorista / Granel)",
+      "description": "Péptidos de colágeno bioactivos hidrolizados enzimáticamente. Al tener un peso molecular ultrabajo, se absorbe en más del 90% en el tracto digestivo estimulando la producción natural de colágeno en piel, cartílagos y ligamentos.",
+      "link": "https://bionativalab.com/producto?id=colageno-hidrolizado",
+      "imageLink": "https://bionativalab.com/img/products/industrial/colageno-hidrolizado-20kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-COL-IND-20K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "1050000000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-COL",
+      "size": "20 kg",
+      "productTypes": [
+        "Salud Articular, Belleza y Vitalidad"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-GLS-BOL-1K",
+    "productAttributes": {
+      "title": "Sulfato de Glucosamina Grado Farmacéutico - Bolsa de Polietileno 1 kg",
+      "description": "Componente esencial de los glucosaminoglicanos y proteoglicanos del cartílago articular y líquido sinovial. Ideal para deportistas con alto impacto articular y personas con osteoartritis o rigidez matutina.",
+      "link": "https://bionativalab.com/producto?id=glucosamina-sulfato",
+      "imageLink": "https://bionativalab.com/img/products/glucosamina-sulfato-bolsa-1kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-GLS-BOL-1K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "95900000",
+        "currencyCode": "PEN"
+      },
+      "salePrice": {
+        "amountMicros": "79900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-GLS",
+      "size": "1 kg",
+      "productTypes": [
+        "Salud Articular, Belleza y Vitalidad"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-GLS-IND-25K",
+    "productAttributes": {
+      "title": "Sulfato de Glucosamina Grado Farmacéutico - Caja Industrial 25 kg (Mayorista / Granel)",
+      "description": "Componente esencial de los glucosaminoglicanos y proteoglicanos del cartílago articular y líquido sinovial. Ideal para deportistas con alto impacto articular y personas con osteoartritis o rigidez matutina.",
+      "link": "https://bionativalab.com/producto?id=glucosamina-sulfato",
+      "imageLink": "https://bionativalab.com/img/products/industrial/glucosamina-sulfato-25kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-GLS-IND-25K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "1280000000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-GLS",
+      "size": "25 kg",
+      "productTypes": [
+        "Salud Articular, Belleza y Vitalidad"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-ASC-BOL-1K",
+    "productAttributes": {
+      "title": "Ascorbato de Sodio Grado Farmacéutico (Vitamina C No Ácida) - Bolsa de Polietileno 1 kg",
+      "description": "Forma amortiguada (tamponada) y no ácida de la Vitamina C. Con un pH neutro entre 7.0 y 8.0, permite megadosis de antioxidantes sin irritar el estómago, acidez gástrica ni reflujo.",
+      "link": "https://bionativalab.com/producto?id=ascorbato-de-sodio",
+      "imageLink": "https://bionativalab.com/img/products/ascorbato-de-sodio-bolsa-1kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-ASC-BOL-1K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "155900000",
+        "currencyCode": "PEN"
+      },
+      "salePrice": {
+        "amountMicros": "129900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-ASC",
+      "size": "1 kg",
+      "productTypes": [
+        "Salud Articular, Belleza y Vitalidad"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-ASC-IND-25K",
+    "productAttributes": {
+      "title": "Ascorbato de Sodio Grado Farmacéutico (Vitamina C No Ácida) - Caja Industrial 25 kg (Mayorista / Granel)",
+      "description": "Forma amortiguada (tamponada) y no ácida de la Vitamina C. Con un pH neutro entre 7.0 y 8.0, permite megadosis de antioxidantes sin irritar el estómago, acidez gástrica ni reflujo.",
+      "link": "https://bionativalab.com/producto?id=ascorbato-de-sodio",
+      "imageLink": "https://bionativalab.com/img/products/industrial/ascorbato-de-sodio-25kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-ASC-IND-25K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "2050000000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-ASC",
+      "size": "25 kg",
+      "productTypes": [
+        "Salud Articular, Belleza y Vitalidad"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-ESP-BOL-1K",
+    "productAttributes": {
+      "title": "Espirulina Azul-Verde Orgánica en Polvo - Bolsa de Polietileno 1 kg",
+      "description": "Microalga catalogada como uno de los alimentos más densos en nutrientes del planeta por la OMS y la NASA. Fuente excepcional de ficocianina, hierro de fácil asimilación, clorofila y aminoácidos.",
+      "link": "https://bionativalab.com/producto?id=espirulina-pura",
+      "imageLink": "https://bionativalab.com/img/products/espirulina-pura-bolsa-1kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-ESP-BOL-1K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "105000000",
+        "currencyCode": "PEN"
+      },
+      "salePrice": {
+        "amountMicros": "91000000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-ESP",
+      "size": "1 kg",
+      "productTypes": [
+        "Salud Articular, Belleza y Vitalidad"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-ESP-IND-25K",
+    "productAttributes": {
+      "title": "Espirulina Azul-Verde Orgánica en Polvo - Tambor Industrial 25 kg (Mayorista / Granel)",
+      "description": "Microalga catalogada como uno de los alimentos más densos en nutrientes del planeta por la OMS y la NASA. Fuente excepcional de ficocianina, hierro de fácil asimilación, clorofila y aminoácidos.",
+      "link": "https://bionativalab.com/producto?id=espirulina-pura",
+      "imageLink": "https://bionativalab.com/img/products/industrial/espirulina-pura-25kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-ESP-IND-25K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "2000000000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-ESP",
+      "size": "25 kg",
+      "productTypes": [
+        "Salud Articular, Belleza y Vitalidad"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-TEV-BOL-1K",
+    "productAttributes": {
+      "title": "Té Verde Puro en Polvo Grado EGCG - Bolsa de Polietileno 1 kg",
+      "description": "Extracto concentrado de Camellia sinensis con altísima concentración de catequinas y antioxidantes celulares. Estimula la termogénesis natural y protege las células contra el daño oxidativo y el envejecimiento prematuro.",
+      "link": "https://bionativalab.com/producto?id=te-verde-extracto",
+      "imageLink": "https://bionativalab.com/img/products/te-verde-extracto-bolsa-1kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-TEV-BOL-1K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "194600000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-TEV",
+      "size": "1 kg",
+      "productTypes": [
+        "Salud Articular, Belleza y Vitalidad"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-TEV-IND-25K",
+    "productAttributes": {
+      "title": "Té Verde Puro en Polvo Grado EGCG - Tambor Industrial 25 kg (Mayorista / Granel)",
+      "description": "Extracto concentrado de Camellia sinensis con altísima concentración de catequinas y antioxidantes celulares. Estimula la termogénesis natural y protege las células contra el daño oxidativo y el envejecimiento prematuro.",
+      "link": "https://bionativalab.com/producto?id=te-verde-extracto",
+      "imageLink": "https://bionativalab.com/img/products/industrial/te-verde-extracto-25kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-TEV-IND-25K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "4100000000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-TEV",
+      "size": "25 kg",
+      "productTypes": [
+        "Salud Articular, Belleza y Vitalidad"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-CMG-BOL-1K",
+    "productAttributes": {
+      "title": "Citrato de Magnesio Puro Grado USP en Polvo - Bolsa de Polietileno 1 kg",
+      "description": "Citrato de magnesio en polvo 100% puro grado farmacéutico USP, sin rellenos ni excipientes. Ideal para regular el tránsito intestinal, relajar los músculos y combatir calambres nocturnos. Al buscar citrato de magnesio puro, compara nuestro citrato de magnesio precio Perú directo de laboratorio (desde S/ 39.90 por 1 kg) y aprovecha la opción de citrato de magnesio comprar online con Certificado de Análisis (COA) por lote y envío a todo el país.",
+      "link": "https://bionativalab.com/producto?id=citrato-de-magnesio",
+      "imageLink": "https://bionativalab.com/img/products/citrato-de-magnesio-bolsa-1kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-CMG-BOL-1K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "49900000",
+        "currencyCode": "PEN"
+      },
+      "salePrice": {
+        "amountMicros": "39900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-CMG",
+      "size": "1 kg",
+      "productTypes": [
+        "Manejo del Estrés, Descanso y Minerales"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-CMG-IND-25K",
+    "productAttributes": {
+      "title": "Citrato de Magnesio Puro Grado USP en Polvo - Caja Industrial 25 kg (Mayorista / Granel)",
+      "description": "Citrato de magnesio en polvo 100% puro grado farmacéutico USP, sin rellenos ni excipientes. Ideal para regular el tránsito intestinal, relajar los músculos y combatir calambres nocturnos. Al buscar citrato de magnesio puro, compara nuestro citrato de magnesio precio Perú directo de laboratorio (desde S/ 39.90 por 1 kg) y aprovecha la opción de citrato de magnesio comprar online con Certificado de Análisis (COA) por lote y envío a todo el país.",
+      "link": "https://bionativalab.com/producto?id=citrato-de-magnesio",
+      "imageLink": "https://bionativalab.com/img/products/industrial/citrato-de-magnesio-25kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-CMG-IND-25K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "470000000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-CMG",
+      "size": "25 kg",
+      "productTypes": [
+        "Manejo del Estrés, Descanso y Minerales"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-GMG-BOL-1K",
+    "productAttributes": {
+      "title": "Bisglicinato / Glicinato de Magnesio Quelado de Máxima Asimilación - Bolsa de Polietileno 1 kg",
+      "description": "La forma más avanzada y delicada de magnesio. Al estar unido a dos moléculas de glicina, no causa efecto laxante ni malestar gástrico. Cruza con facilidad hacia el sistema nervioso central promoviendo relajación cerebral profunda y sueño REM.",
+      "link": "https://bionativalab.com/producto?id=glicinato-de-magnesio",
+      "imageLink": "https://bionativalab.com/img/products/glicinato-de-magnesio-bolsa-1kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-GMG-BOL-1K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "95900000",
+        "currencyCode": "PEN"
+      },
+      "salePrice": {
+        "amountMicros": "79900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-GMG",
+      "size": "1 kg",
+      "productTypes": [
+        "Manejo del Estrés, Descanso y Minerales"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-GMG-IND-25K",
+    "productAttributes": {
+      "title": "Bisglicinato / Glicinato de Magnesio Quelado de Máxima Asimilación - Caja Industrial 25 kg (Mayorista / Granel)",
+      "description": "La forma más avanzada y delicada de magnesio. Al estar unido a dos moléculas de glicina, no causa efecto laxante ni malestar gástrico. Cruza con facilidad hacia el sistema nervioso central promoviendo relajación cerebral profunda y sueño REM.",
+      "link": "https://bionativalab.com/producto?id=glicinato-de-magnesio",
+      "imageLink": "https://bionativalab.com/img/products/industrial/glicinato-de-magnesio-25kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-GMG-IND-25K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "1190000000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-GMG",
+      "size": "25 kg",
+      "productTypes": [
+        "Manejo del Estrés, Descanso y Minerales"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-CLMG-BOL-1K",
+    "productAttributes": {
+      "title": "Cloruro de Magnesio Hexahidratado Grado USP Cristalino - Bolsa de Polietileno 1 kg",
+      "description": "La sal clásica de magnesio más tradicional en Perú. Altamente biodisponible y desintoxicante. Aporta iones de cloro y magnesio esenciales para el equilibrio electrolítico, la fijación de calcio en huesos y el alivio articular.",
+      "link": "https://bionativalab.com/producto?id=cloruro-de-magnesio",
+      "imageLink": "https://bionativalab.com/img/products/cloruro-de-magnesio-bolsa-1kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-CLMG-BOL-1K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "39900000",
+        "currencyCode": "PEN"
+      },
+      "salePrice": {
+        "amountMicros": "32900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-CLMG",
+      "size": "1 kg",
+      "productTypes": [
+        "Manejo del Estrés, Descanso y Minerales"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-CLMG-IND-25K",
+    "productAttributes": {
+      "title": "Cloruro de Magnesio Hexahidratado Grado USP Cristalino - Caja Industrial 25 kg (Mayorista / Granel)",
+      "description": "La sal clásica de magnesio más tradicional en Perú. Altamente biodisponible y desintoxicante. Aporta iones de cloro y magnesio esenciales para el equilibrio electrolítico, la fijación de calcio en huesos y el alivio articular.",
+      "link": "https://bionativalab.com/producto?id=cloruro-de-magnesio",
+      "imageLink": "https://bionativalab.com/img/products/industrial/cloruro-de-magnesio-25kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-CLMG-IND-25K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "425000000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-CLMG",
+      "size": "25 kg",
+      "productTypes": [
+        "Manejo del Estrés, Descanso y Minerales"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-CPOT-BOL-1K",
+    "productAttributes": {
+      "title": "Citrato de Potasio Puro Grado USP - Bolsa de Polietileno 1 kg",
+      "description": "Sal potásica que alcaliniza la orina y equilibra el exceso de sodio en la dieta moderna. Mineral electrolítico indispensable para la regulación de la tensión arterial y la prevención de la formación de cristales renales.",
+      "link": "https://bionativalab.com/producto?id=citrato-de-potasio",
+      "imageLink": "https://bionativalab.com/img/products/citrato-de-potasio-bolsa-1kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-CPOT-BOL-1K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "59900000",
+        "currencyCode": "PEN"
+      },
+      "salePrice": {
+        "amountMicros": "49900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-CPOT",
+      "size": "1 kg",
+      "productTypes": [
+        "Manejo del Estrés, Descanso y Minerales"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-CPOT-IND-25K",
+    "productAttributes": {
+      "title": "Citrato de Potasio Puro Grado USP - Caja Industrial 25 kg (Mayorista / Granel)",
+      "description": "Sal potásica que alcaliniza la orina y equilibra el exceso de sodio en la dieta moderna. Mineral electrolítico indispensable para la regulación de la tensión arterial y la prevención de la formación de cristales renales.",
+      "link": "https://bionativalab.com/producto?id=citrato-de-potasio",
+      "imageLink": "https://bionativalab.com/img/products/industrial/citrato-de-potasio-25kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-CPOT-IND-25K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "440000000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-CPOT",
+      "size": "25 kg",
+      "productTypes": [
+        "Manejo del Estrés, Descanso y Minerales"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-EPS-BOL-1K",
+    "productAttributes": {
+      "title": "Sal de Epsom (Sulfato de Magnesio Grado USP Puro) - Bolsa de Polietileno 1 kg",
+      "description": "Sulfato de magnesio puro para baños de inmersión relajantes, pediluvios y desintoxicación corporal. El magnesio se absorbe de forma transdérmica relajando los músculos sobrecargados y aliviando el estrés acumulado.",
+      "link": "https://bionativalab.com/producto?id=sal-de-epsom",
+      "imageLink": "https://bionativalab.com/img/products/sal-de-epsom-bolsa-1kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-EPS-BOL-1K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "29900000",
+        "currencyCode": "PEN"
+      },
+      "salePrice": {
+        "amountMicros": "24900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-EPS",
+      "size": "1 kg",
+      "productTypes": [
+        "Manejo del Estrés, Descanso y Minerales"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-EPS-IND-25K",
+    "productAttributes": {
+      "title": "Sal de Epsom (Sulfato de Magnesio Grado USP Puro) - Caja Industrial 25 kg (Mayorista / Granel)",
+      "description": "Sulfato de magnesio puro para baños de inmersión relajantes, pediluvios y desintoxicación corporal. El magnesio se absorbe de forma transdérmica relajando los músculos sobrecargados y aliviando el estrés acumulado.",
+      "link": "https://bionativalab.com/producto?id=sal-de-epsom",
+      "imageLink": "https://bionativalab.com/img/products/industrial/sal-de-epsom-25kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-EPS-IND-25K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "260000000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-EPS",
+      "size": "25 kg",
+      "productTypes": [
+        "Manejo del Estrés, Descanso y Minerales"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-ASH-BOL-1K",
+    "productAttributes": {
+      "title": "Ashwagandha KSM / Withania Somnifera Pura Estandarizada - Bolsa de Polietileno 1 kg",
+      "description": "El adaptógeno ayurvédico rey para regular el eje hipotálamo-hipófisis-adrenal (HHA). Disminuye los niveles de cortisol circulante, modula la respuesta ante situaciones de tensión, mejora la claridad mental y el sueño profundo.",
+      "link": "https://bionativalab.com/producto?id=ashwagandha-pura",
+      "imageLink": "https://bionativalab.com/img/products/ashwagandha-pura-bolsa-1kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-ASH-BOL-1K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "229000000",
+        "currencyCode": "PEN"
+      },
+      "salePrice": {
+        "amountMicros": "189000000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-ASH",
+      "size": "1 kg",
+      "productTypes": [
+        "Manejo del Estrés, Descanso y Minerales"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-ASH-IND-25K",
+    "productAttributes": {
+      "title": "Ashwagandha KSM / Withania Somnifera Pura Estandarizada - Tambor Industrial 25 kg (Mayorista / Granel)",
+      "description": "El adaptógeno ayurvédico rey para regular el eje hipotálamo-hipófisis-adrenal (HHA). Disminuye los niveles de cortisol circulante, modula la respuesta ante situaciones de tensión, mejora la claridad mental y el sueño profundo.",
+      "link": "https://bionativalab.com/producto?id=ashwagandha-pura",
+      "imageLink": "https://bionativalab.com/img/products/industrial/ashwagandha-pura-25kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-ASH-IND-25K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "2750000000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-ASH",
+      "size": "25 kg",
+      "productTypes": [
+        "Manejo del Estrés, Descanso y Minerales"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-CON-BOL-1K",
+    "productAttributes": {
+      "title": "Sulfato de Condroitina 100% Puro Grado Farmacéutico - Bolsa de Polietileno 1 kg",
+      "description": "Componente estructural clave de la matriz extracelular del cartílago. Aporta elasticidad, retiene agua en el tejido conectivo y actúa en sinergia con la glucosamina para frenar el desgaste articular y mejorar la movilidad.",
+      "link": "https://bionativalab.com/producto?id=sulfato-de-condroitina",
+      "imageLink": "https://bionativalab.com/img/products/sulfato-de-condroitina-bolsa-1kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-CON-BOL-1K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "299000000",
+        "currencyCode": "PEN"
+      },
+      "salePrice": {
+        "amountMicros": "249000000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-CON",
+      "size": "1 kg",
+      "productTypes": [
+        "Salud Articular, Belleza y Vitalidad"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-CON-IND-25K",
+    "productAttributes": {
+      "title": "Sulfato de Condroitina 100% Puro Grado Farmacéutico - Tambor Industrial 25 kg (Mayorista / Granel)",
+      "description": "Componente estructural clave de la matriz extracelular del cartílago. Aporta elasticidad, retiene agua en el tejido conectivo y actúa en sinergia con la glucosamina para frenar el desgaste articular y mejorar la movilidad.",
+      "link": "https://bionativalab.com/producto?id=sulfato-de-condroitina",
+      "imageLink": "https://bionativalab.com/img/products/industrial/sulfato-de-condroitina-25kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-CON-IND-25K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "3100000000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-CON",
+      "size": "25 kg",
+      "productTypes": [
+        "Salud Articular, Belleza y Vitalidad"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-CAR-BOL-1K",
+    "productAttributes": {
+      "title": "L-Carnitina Base Pura Grado USP (Metabolismo y Definición) - Bolsa de Polietileno 1 kg",
+      "description": "Aminoácido transportador fundamental que moviliza los ácidos grasos de cadena larga hacia el interior de las mitocondrias celulares, donde son oxidados para transformarse en ATP y energía biológica.",
+      "link": "https://bionativalab.com/producto?id=l-carnitina-base",
+      "imageLink": "https://bionativalab.com/img/products/l-carnitina-base-bolsa-1kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-CAR-BOL-1K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "155900000",
+        "currencyCode": "PEN"
+      },
+      "salePrice": {
+        "amountMicros": "129900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-CAR",
+      "size": "1 kg",
+      "productTypes": [
+        "Fuerza y Rendimiento Deportivo"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-CAR-IND-25K",
+    "productAttributes": {
+      "title": "L-Carnitina Base Pura Grado USP (Metabolismo y Definición) - Tambor Industrial 25 kg (Mayorista / Granel)",
+      "description": "Aminoácido transportador fundamental que moviliza los ácidos grasos de cadena larga hacia el interior de las mitocondrias celulares, donde son oxidados para transformarse en ATP y energía biológica.",
+      "link": "https://bionativalab.com/producto?id=l-carnitina-base",
+      "imageLink": "https://bionativalab.com/img/products/industrial/l-carnitina-base-25kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-CAR-IND-25K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "1650000000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-CAR",
+      "size": "25 kg",
+      "productTypes": [
+        "Fuerza y Rendimiento Deportivo"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-STE-BOL-1K",
+    "productAttributes": {
+      "title": "Extracto de Stevia Pura Rebaudiana (Glucósidos de Esteviol) - Bolsa de Polietileno 1 kg",
+      "description": "Edulcorante natural de altísima potencia extraído de hojas de Stevia Rebaudiana. Con un poder endulzante hasta 300 veces superior a la sacarosa tradicional, sin calorías, sin impacto en el índice glucémico ni sabor residual amargo.",
+      "link": "https://bionativalab.com/producto?id=stevia-pura",
+      "imageLink": "https://bionativalab.com/img/products/stevia-pura-bolsa-1kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-STE-BOL-1K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "160000000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-STE",
+      "size": "1 kg",
+      "productTypes": [
+        "Salud Articular, Belleza y Vitalidad"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-STE-IND-25K",
+    "productAttributes": {
+      "title": "Extracto de Stevia Pura Rebaudiana (Glucósidos de Esteviol) - Tambor Industrial 25 kg (Mayorista / Granel)",
+      "description": "Edulcorante natural de altísima potencia extraído de hojas de Stevia Rebaudiana. Con un poder endulzante hasta 300 veces superior a la sacarosa tradicional, sin calorías, sin impacto en el índice glucémico ni sabor residual amargo.",
+      "link": "https://bionativalab.com/producto?id=stevia-pura",
+      "imageLink": "https://bionativalab.com/img/products/industrial/stevia-pura-25kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-STE-IND-25K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "3400000000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-STE",
+      "size": "25 kg",
+      "productTypes": [
+        "Salud Articular, Belleza y Vitalidad"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-01-01",
+    "productAttributes": {
+      "title": "COCKTAIL ENERGIX — Profit Pharma",
+      "description": "Integra la coenzima NAD+ para la restauración del ADN, con los antioxidantes Glutatión, Ácido Alfa Lipoico y Vitamina C.",
+      "link": "https://bionativalab.com/producto?id=profit-cocktail-energix",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/01_ORTO_Cocktail_Energix.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-01-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "93500000",
+        "currencyCode": "PEN"
+      },
+      "size": "Solución inyectable - Vial x 50ml",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-02-01",
+    "productAttributes": {
+      "title": "COCKTAIL ENERGIX PRO — Profit Pharma",
+      "description": "Integra la coenzima NAD+ para la restauración del ADN, con los antioxidantes Glutatión, Ácido Alfa Lipoico y Vitamina C de 25g.",
+      "link": "https://bionativalab.com/producto?id=profit-cocktail-energix-pro",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/02_ORTO_Cocktail_Energix_Pro.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-02-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "120500000",
+        "currencyCode": "PEN"
+      },
+      "size": "Solución inyectable - Vial x 50ml",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-03-01",
+    "productAttributes": {
+      "title": "COCKTAIL NADMAX — Profit Pharma",
+      "description": "Solución parenteral de NAD+ en alta concentración, diseñada para la reprogramación metabólica y la reparación integral del ADN.",
+      "link": "https://bionativalab.com/producto?id=profit-cocktail-nadmax",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/03_ORTO_Cocktail_Nadmax.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-03-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "47500000",
+        "currencyCode": "PEN"
+      },
+      "size": "Solución inyectable - Vial x 10ml",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-04-01",
+    "productAttributes": {
+      "title": "COCKTAIL VITAMAX — Profit Pharma",
+      "description": "Orientado a favorecer la vitalidad y el metabolismo energético, proporcionando soporte antioxidante y contribuyendo al mantenimiento saludable de la piel y el cabello.",
+      "link": "https://bionativalab.com/producto?id=profit-cocktail-vitamax",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/04_ORTO_Cocktail_Vitamax.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-04-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "93500000",
+        "currencyCode": "PEN"
+      },
+      "size": "Solución inyectable - Vial x 50ml",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-05-01",
+    "productAttributes": {
+      "title": "COCKTAIL MULTIMAX — Profit Pharma",
+      "description": "Diseñado para complementar las necesidades nutricionales del organismo y contribuir al mantenimiento de las funciones metabólicas, físicas y fisiológicas normales.",
+      "link": "https://bionativalab.com/producto?id=profit-cocktail-multimax",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/05_ORTO_Cocktail_Multimax.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-05-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "52900000",
+        "currencyCode": "PEN"
+      },
+      "size": "Solución inyectable - Vial x 10ml",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-06-01",
+    "productAttributes": {
+      "title": "FOR MEN — Profit Pharma",
+      "description": "Orientado al bienestar integral del hombre adulto, brindando soporte para el metabolismo, la vitalidad y el adecuado funcionamiento del organismo.",
+      "link": "https://bionativalab.com/producto?id=profit-for-men",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/06_ORTO_For_Men.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-06-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "93500000",
+        "currencyCode": "PEN"
+      },
+      "size": "Solución inyectable - Vial x 50ml",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-07-01",
+    "productAttributes": {
+      "title": "GLUTAMAX — Profit Pharma - Solución inyectable - Vial x 10ml (Glutatión 100mg)",
+      "description": "Enfocado en el soporte de las defensas antioxidantes del organismo y la protección de las células frente al estrés oxidativo.",
+      "link": "https://bionativalab.com/producto?id=profit-glutamax",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/07_ORTO_Glutamax.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-07-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "82500000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-07",
+      "size": "Solución inyectable - Vial x 10ml (Glutatión 100mg)",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-07-02",
+    "productAttributes": {
+      "title": "GLUTAMAX — Profit Pharma - Solución inyectable - Vial x 10ml (Glutatión 300mg)",
+      "description": "Enfocado en el soporte de las defensas antioxidantes del organismo y la protección de las células frente al estrés oxidativo.",
+      "link": "https://bionativalab.com/producto?id=profit-glutamax",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/07_ORTO_Glutamax.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-07-02",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "95900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-07",
+      "size": "Solución inyectable - Vial x 10ml (Glutatión 300mg)",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-08-01",
+    "productAttributes": {
+      "title": "PROFIT C + ALA — Profit Pharma - Solución inyectable - Vial x 50ml (Vit. C 7.5g + ALA 60mg)",
+      "description": "Solución parenteral de alta potencia que combina la acción inmunoprotectora de la Vitamina C con la capacidad regenerativa del Ácido Alfa Lipoico.",
+      "link": "https://bionativalab.com/producto?id=profit-profit-c-ala",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/08_ORTO_Profit_C_ALA.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-08-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "50900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-08",
+      "size": "Solución inyectable - Vial x 50ml (Vit. C 7.5g + ALA 60mg)",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-08-02",
+    "productAttributes": {
+      "title": "PROFIT C + ALA — Profit Pharma - Solución inyectable - Vial x 50ml (Vit. C 10g + ALA 60mg)",
+      "description": "Solución parenteral de alta potencia que combina la acción inmunoprotectora de la Vitamina C con la capacidad regenerativa del Ácido Alfa Lipoico.",
+      "link": "https://bionativalab.com/producto?id=profit-profit-c-ala",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/08_ORTO_Profit_C_ALA.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-08-02",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "51500000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-08",
+      "size": "Solución inyectable - Vial x 50ml (Vit. C 10g + ALA 60mg)",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-08-03",
+    "productAttributes": {
+      "title": "PROFIT C + ALA — Profit Pharma - Solución inyectable - Vial x 50ml (Vit. C 15g + ALA 60mg)",
+      "description": "Solución parenteral de alta potencia que combina la acción inmunoprotectora de la Vitamina C con la capacidad regenerativa del Ácido Alfa Lipoico.",
+      "link": "https://bionativalab.com/producto?id=profit-profit-c-ala",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/08_ORTO_Profit_C_ALA.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-08-03",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "64900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-08",
+      "size": "Solución inyectable - Vial x 50ml (Vit. C 15g + ALA 60mg)",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-08-04",
+    "productAttributes": {
+      "title": "PROFIT C + ALA — Profit Pharma - Solución inyectable - Vial x 50ml (Vit. C 25g + ALA 60mg)",
+      "description": "Solución parenteral de alta potencia que combina la acción inmunoprotectora de la Vitamina C con la capacidad regenerativa del Ácido Alfa Lipoico.",
+      "link": "https://bionativalab.com/producto?id=profit-profit-c-ala",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/08_ORTO_Profit_C_ALA.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-08-04",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "81500000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-08",
+      "size": "Solución inyectable - Vial x 50ml (Vit. C 25g + ALA 60mg)",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-09-01",
+    "productAttributes": {
+      "title": "PROFIT C — Profit Pharma - Solución inyectable - Vial x 50ml (Vit. C 7.5g)",
+      "description": "Acción inmunoprotectora de la Vitamina C para mejor recuperación corporal.",
+      "link": "https://bionativalab.com/producto?id=profit-profit-c",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/09_ORTO_Profit_C.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-09-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "48900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-09",
+      "size": "Solución inyectable - Vial x 50ml (Vit. C 7.5g)",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-09-02",
+    "productAttributes": {
+      "title": "PROFIT C — Profit Pharma - Solución inyectable - Vial x 50ml (Vit. C 10g)",
+      "description": "Acción inmunoprotectora de la Vitamina C para mejor recuperación corporal.",
+      "link": "https://bionativalab.com/producto?id=profit-profit-c",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/09_ORTO_Profit_C.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-09-02",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "50900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-09",
+      "size": "Solución inyectable - Vial x 50ml (Vit. C 10g)",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-09-03",
+    "productAttributes": {
+      "title": "PROFIT C — Profit Pharma - Solución inyectable - Vial x 50ml (Vit. C 15g)",
+      "description": "Acción inmunoprotectora de la Vitamina C para mejor recuperación corporal.",
+      "link": "https://bionativalab.com/producto?id=profit-profit-c",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/09_ORTO_Profit_C.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-09-03",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "63500000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-09",
+      "size": "Solución inyectable - Vial x 50ml (Vit. C 15g)",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-09-04",
+    "productAttributes": {
+      "title": "PROFIT C — Profit Pharma - Solución inyectable - Vial x 50ml (Vit. C 25g)",
+      "description": "Acción inmunoprotectora de la Vitamina C para mejor recuperación corporal.",
+      "link": "https://bionativalab.com/producto?id=profit-profit-c",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/09_ORTO_Profit_C.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-09-04",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "79900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-09",
+      "size": "Solución inyectable - Vial x 50ml (Vit. C 25g)",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-10-01",
+    "productAttributes": {
+      "title": "COCKTAIL LIPOMAX — Profit Pharma",
+      "description": "Fusiona el transporte energético de la L-Carnitina con la potencia regenerativa del Glutatión, el Ácido Alfa Lipoico y la Vitamina C.",
+      "link": "https://bionativalab.com/producto?id=profit-cocktail-lipomax",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/10_ORTO_Cocktail_Lipomax.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-10-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "93500000",
+        "currencyCode": "PEN"
+      },
+      "size": "Solución inyectable - Vial x 50ml",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-11-01",
+    "productAttributes": {
+      "title": "DOLOMAX — Profit Pharma",
+      "description": "Potente analgésico y desinflamatorio sistémico, donde la procaína ayuda a repolarizar las células para estabilizar el sistema nervioso y reducir el dolor crónico.",
+      "link": "https://bionativalab.com/producto?id=profit-dolomax",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/11_ORTO_Dolomax.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-11-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "95900000",
+        "currencyCode": "PEN"
+      },
+      "size": "Solución inyectable - Vial x 50ml",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-12-01",
+    "productAttributes": {
+      "title": "ULTRA B12 — Profit Pharma",
+      "description": "Diseñada para realizar una restauración crítica de la función neurológica y la optimización de la síntesis de glóbulos rojos.",
+      "link": "https://bionativalab.com/producto?id=profit-ultra-b12",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/12_ORTO_Ultra_B12.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-12-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "50900000",
+        "currencyCode": "PEN"
+      },
+      "size": "Solución inyectable - Vial x 10ml",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-13-01",
+    "productAttributes": {
+      "title": "COCKTAIL MAX B — Profit Pharma",
+      "description": "Solución que integra vitaminas para la restauración integral del sistema nervioso y la optimización del ciclo energético.",
+      "link": "https://bionativalab.com/producto?id=profit-cocktail-max-b",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/13_ORTO_Cocktail_Max_B.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-13-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "50900000",
+        "currencyCode": "PEN"
+      },
+      "size": "Solución inyectable - Vial x 10ml",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-14-01",
+    "productAttributes": {
+      "title": "ENZIFIT (Individual: Lipasa / Hialuronidasa / Colagenasa) — Profit Pharma - Vial inyectable individual",
+      "description": "Enzimas individuales: Lipasa (grasa localizada), Hialuronidasa (degrada ácido hialurónico) o Colagenasa (flacidez, cicatrices y arrugas).",
+      "link": "https://bionativalab.com/producto?id=profit-enzifit-individual",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/14_MESO_Enzifit_Individuales.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-14-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "66500000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-14",
+      "size": "Vial inyectable individual",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-14-02",
+    "productAttributes": {
+      "title": "ENZIFIT (Individual: Lipasa / Hialuronidasa / Colagenasa) — Profit Pharma - Kit 03 viales inyectables",
+      "description": "Enzimas individuales: Lipasa (grasa localizada), Hialuronidasa (degrada ácido hialurónico) o Colagenasa (flacidez, cicatrices y arrugas).",
+      "link": "https://bionativalab.com/producto?id=profit-enzifit-individual",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/14_MESO_Enzifit_Individuales.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-14-02",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "174500000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-14",
+      "size": "Kit 03 viales inyectables",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-15-01",
+    "productAttributes": {
+      "title": "COCKTAIL ENZIFIT — Profit Pharma - 1 vial x 10ml",
+      "description": "Actúa de forma sinérgica para descomponer grasa, reducir la retención de líquidos y eliminar fibrosis o mejorar la firmeza de la piel.",
+      "link": "https://bionativalab.com/producto?id=profit-cocktail-enzifit",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/15_MESO_Cocktail_Enzifit.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-15-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "79900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-15",
+      "size": "1 vial x 10ml",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-15-02",
+    "productAttributes": {
+      "title": "COCKTAIL ENZIFIT — Profit Pharma - Kit 3 viales x 10ml",
+      "description": "Actúa de forma sinérgica para descomponer grasa, reducir la retención de líquidos y eliminar fibrosis o mejorar la firmeza de la piel.",
+      "link": "https://bionativalab.com/producto?id=profit-cocktail-enzifit",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/15_MESO_Cocktail_Enzifit.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-15-02",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "214900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-15",
+      "size": "Kit 3 viales x 10ml",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-16-01",
+    "productAttributes": {
+      "title": "TRICARNIFIT — Profit Pharma - 1 vial x 10ml",
+      "description": "Cóctel lipolítico y reafirmante de alta concentración con silicio orgánico, diseñado para su uso en medicina estética y mesoterapia corporal.",
+      "link": "https://bionativalab.com/producto?id=profit-tricarnifit",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/16_MESO_Tricarnifit.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-16-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "52900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-16",
+      "size": "1 vial x 10ml",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-16-02",
+    "productAttributes": {
+      "title": "TRICARNIFIT — Profit Pharma - Kit 3 viales x 10ml",
+      "description": "Cóctel lipolítico y reafirmante de alta concentración con silicio orgánico, diseñado para su uso en medicina estética y mesoterapia corporal.",
+      "link": "https://bionativalab.com/producto?id=profit-tricarnifit",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/16_MESO_Tricarnifit.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-16-02",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "79900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-16",
+      "size": "Kit 3 viales x 10ml",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-17-01",
+    "productAttributes": {
+      "title": "DICARNETIN — Profit Pharma - 1 vial x 10ml",
+      "description": "Cóctel lipolítico y reafirmante de alta concentración, diseñado para su uso en medicina estética y mesoterapia corporal.",
+      "link": "https://bionativalab.com/producto?id=profit-dicarnetin",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/17_MESO_Dicarnetin.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-17-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "39500000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-17",
+      "size": "1 vial x 10ml",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-17-02",
+    "productAttributes": {
+      "title": "DICARNETIN — Profit Pharma - Kit 3 viales x 10ml",
+      "description": "Cóctel lipolítico y reafirmante de alta concentración, diseñado para su uso en medicina estética y mesoterapia corporal.",
+      "link": "https://bionativalab.com/producto?id=profit-dicarnetin",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/17_MESO_Dicarnetin.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-17-02",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "66500000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-17",
+      "size": "Kit 3 viales x 10ml",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-18-01",
+    "productAttributes": {
+      "title": "ADIPOX — Profit Pharma - 1 vial (10%)",
+      "description": "Mayor actividad con potente activador celular que combate la flacidez y transporta ácidos grasos.",
+      "link": "https://bionativalab.com/producto?id=profit-adipox",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/18_MESO_Adipox.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-18-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "25900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-18",
+      "size": "1 vial (10%)",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-18-02",
+    "productAttributes": {
+      "title": "ADIPOX — Profit Pharma - Kit 3 viales (10%)",
+      "description": "Mayor actividad con potente activador celular que combate la flacidez y transporta ácidos grasos.",
+      "link": "https://bionativalab.com/producto?id=profit-adipox",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/18_MESO_Adipox.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-18-02",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "52900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-18",
+      "size": "Kit 3 viales (10%)",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-18-03",
+    "productAttributes": {
+      "title": "ADIPOX — Profit Pharma - 1 vial (20%)",
+      "description": "Mayor actividad con potente activador celular que combate la flacidez y transporta ácidos grasos.",
+      "link": "https://bionativalab.com/producto?id=profit-adipox",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/18_MESO_Adipox.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-18-03",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "39500000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-18",
+      "size": "1 vial (20%)",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-18-04",
+    "productAttributes": {
+      "title": "ADIPOX — Profit Pharma - Kit 3 viales (20%)",
+      "description": "Mayor actividad con potente activador celular que combate la flacidez y transporta ácidos grasos.",
+      "link": "https://bionativalab.com/producto?id=profit-adipox",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/18_MESO_Adipox.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-18-04",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "66500000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-18",
+      "size": "Kit 3 viales (20%)",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-19-01",
+    "productAttributes": {
+      "title": "SILIFIT — Profit Pharma - 1 vial (5%)",
+      "description": "Favorece la firmeza y elasticidad de la piel, complementando protocolos estéticos orientados al cuidado y mantenimiento de una piel más tersa y saludable.",
+      "link": "https://bionativalab.com/producto?id=profit-silifit",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/19_MESO_Silifit.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-19-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "25900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-19",
+      "size": "1 vial (5%)",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-19-02",
+    "productAttributes": {
+      "title": "SILIFIT — Profit Pharma - Kit 3 viales (5%)",
+      "description": "Favorece la firmeza y elasticidad de la piel, complementando protocolos estéticos orientados al cuidado y mantenimiento de una piel más tersa y saludable.",
+      "link": "https://bionativalab.com/producto?id=profit-silifit",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/19_MESO_Silifit.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-19-02",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "52900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-19",
+      "size": "Kit 3 viales (5%)",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-19-03",
+    "productAttributes": {
+      "title": "SILIFIT — Profit Pharma - 1 vial (10%)",
+      "description": "Favorece la firmeza y elasticidad de la piel, complementando protocolos estéticos orientados al cuidado y mantenimiento de una piel más tersa y saludable.",
+      "link": "https://bionativalab.com/producto?id=profit-silifit",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/19_MESO_Silifit.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-19-03",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "52900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-19",
+      "size": "1 vial (10%)",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-19-04",
+    "productAttributes": {
+      "title": "SILIFIT — Profit Pharma - Kit 3 viales (10%)",
+      "description": "Favorece la firmeza y elasticidad de la piel, complementando protocolos estéticos orientados al cuidado y mantenimiento de una piel más tersa y saludable.",
+      "link": "https://bionativalab.com/producto?id=profit-silifit",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/19_MESO_Silifit.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-19-04",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "79900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-19",
+      "size": "Kit 3 viales (10%)",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-20-01",
+    "productAttributes": {
+      "title": "LIPOFIT — Profit Pharma",
+      "description": "Reductor activo de grasa localizada + Anticelulítico. Solución profesional de alto modelado corporal.",
+      "link": "https://bionativalab.com/producto?id=profit-lipofit",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/20_MESO_Lipofit.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-20-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "79900000",
+        "currencyCode": "PEN"
+      },
+      "size": "Kit 3 viales x 10ml",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-21-01",
+    "productAttributes": {
+      "title": "CREATINA — Profit Pharma - Pote x 300gr",
+      "description": "Contribuye al rendimiento físico y al desarrollo de la fuerza y masa muscular. Ideal para complementar la recuperación y el entrenamiento deportivo.",
+      "link": "https://bionativalab.com/producto?id=profit-creatina",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/21_SUP_Creatina.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-21-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "74900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-21",
+      "size": "Pote x 300gr",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-21-02",
+    "productAttributes": {
+      "title": "CREATINA — Profit Pharma - Pote x 500gr",
+      "description": "Contribuye al rendimiento físico y al desarrollo de la fuerza y masa muscular. Ideal para complementar la recuperación y el entrenamiento deportivo.",
+      "link": "https://bionativalab.com/producto?id=profit-creatina",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/21_SUP_Creatina.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-21-02",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "87900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-21",
+      "size": "Pote x 500gr",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-21-03",
+    "productAttributes": {
+      "title": "CREATINA — Profit Pharma - Pote x 1kg",
+      "description": "Contribuye al rendimiento físico y al desarrollo de la fuerza y masa muscular. Ideal para complementar la recuperación y el entrenamiento deportivo.",
+      "link": "https://bionativalab.com/producto?id=profit-creatina",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/21_SUP_Creatina.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-21-03",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "109900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-21",
+      "size": "Pote x 1kg",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-22-01",
+    "productAttributes": {
+      "title": "QUEEN PROTEIN — Profit Pharma - Pote x 300gr",
+      "description": "Aporta colágeno y proteínas que contribuyen al cuidado de la piel, ayudando a mantener su firmeza y elasticidad.",
+      "link": "https://bionativalab.com/producto?id=profit-queen-protein",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/22_SUP_Queen_Protein.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-22-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "66500000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-22",
+      "size": "Pote x 300gr",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-22-02",
+    "productAttributes": {
+      "title": "QUEEN PROTEIN — Profit Pharma - Pote x 500gr",
+      "description": "Aporta colágeno y proteínas que contribuyen al cuidado de la piel, ayudando a mantener su firmeza y elasticidad.",
+      "link": "https://bionativalab.com/producto?id=profit-queen-protein",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/22_SUP_Queen_Protein.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-22-02",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "93500000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-22",
+      "size": "Pote x 500gr",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-22-03",
+    "productAttributes": {
+      "title": "QUEEN PROTEIN — Profit Pharma - Pote x 1kg",
+      "description": "Aporta colágeno y proteínas que contribuyen al cuidado de la piel, ayudando a mantener su firmeza y elasticidad.",
+      "link": "https://bionativalab.com/producto?id=profit-queen-protein",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/22_SUP_Queen_Protein.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-22-03",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "120500000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-22",
+      "size": "Pote x 1kg",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-23-01",
+    "productAttributes": {
+      "title": "WHEY PROTEIN — Profit Pharma - Pote x 500gr",
+      "description": "Fuente de proteína de alta calidad que contribuye al mantenimiento y desarrollo de la masa muscular, ideal para complementar la alimentación y el entrenamiento.",
+      "link": "https://bionativalab.com/producto?id=profit-whey-protein",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/23_SUP_Whey_Protein.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-23-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "84900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-23",
+      "size": "Pote x 500gr",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-23-02",
+    "productAttributes": {
+      "title": "WHEY PROTEIN — Profit Pharma - Pote x 1kg",
+      "description": "Fuente de proteína de alta calidad que contribuye al mantenimiento y desarrollo de la masa muscular, ideal para complementar la alimentación y el entrenamiento.",
+      "link": "https://bionativalab.com/producto?id=profit-whey-protein",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/23_SUP_Whey_Protein.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-23-02",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "149900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-23",
+      "size": "Pote x 1kg",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-24-01",
+    "productAttributes": {
+      "title": "VEGAN PROTEIN — Profit Pharma - Pote x 500gr",
+      "description": "Fuente de proteína vegetal que contribuye al mantenimiento y desarrollo de la masa muscular. Ideal para complementar la alimentación y los requerimientos proteicos diarios.",
+      "link": "https://bionativalab.com/producto?id=profit-vegan-protein",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/24_SUP_Vegan_Protein.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-24-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "66500000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-24",
+      "size": "Pote x 500gr",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-24-02",
+    "productAttributes": {
+      "title": "VEGAN PROTEIN — Profit Pharma - Pote x 1kg",
+      "description": "Fuente de proteína vegetal que contribuye al mantenimiento y desarrollo de la masa muscular. Ideal para complementar la alimentación y los requerimientos proteicos diarios.",
+      "link": "https://bionativalab.com/producto?id=profit-vegan-protein",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/24_SUP_Vegan_Protein.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-24-02",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "79900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-24",
+      "size": "Pote x 1kg",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-25-01",
+    "productAttributes": {
+      "title": "LIPOLÁGENO — Profit Pharma - Pote x 300gr",
+      "description": "Fórmula que contribuye al cuidado de la piel y el tejido conectivo, al mantenimiento de las articulaciones y al metabolismo energético.",
+      "link": "https://bionativalab.com/producto?id=profit-lipolageno",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/25_SUP_Lipolageno.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-25-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "93500000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-25",
+      "size": "Pote x 300gr",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-25-02",
+    "productAttributes": {
+      "title": "LIPOLÁGENO — Profit Pharma - Pote x 500gr",
+      "description": "Fórmula que contribuye al cuidado de la piel y el tejido conectivo, al mantenimiento de las articulaciones y al metabolismo energético.",
+      "link": "https://bionativalab.com/producto?id=profit-lipolageno",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/25_SUP_Lipolageno.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-25-02",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "120500000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-25",
+      "size": "Pote x 500gr",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-25-03",
+    "productAttributes": {
+      "title": "LIPOLÁGENO — Profit Pharma - Pote x 1kg",
+      "description": "Fórmula que contribuye al cuidado de la piel y el tejido conectivo, al mantenimiento de las articulaciones y al metabolismo energético.",
+      "link": "https://bionativalab.com/producto?id=profit-lipolageno",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/25_SUP_Lipolageno.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-25-03",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "174500000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-25",
+      "size": "Pote x 1kg",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-26-01",
+    "productAttributes": {
+      "title": "COLAGEMAX — Profit Pharma - Pote x 300gr",
+      "description": "Favorece el mantenimiento del tejido conectivo y cartílago.",
+      "link": "https://bionativalab.com/producto?id=profit-colagemax",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/26_SUP_Colagemax.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-26-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "60900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-26",
+      "size": "Pote x 300gr",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-26-02",
+    "productAttributes": {
+      "title": "COLAGEMAX — Profit Pharma - Pote x 500gr",
+      "description": "Favorece el mantenimiento del tejido conectivo y cartílago.",
+      "link": "https://bionativalab.com/producto?id=profit-colagemax",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/26_SUP_Colagemax.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-26-02",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "79900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-26",
+      "size": "Pote x 500gr",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-26-03",
+    "productAttributes": {
+      "title": "COLAGEMAX — Profit Pharma - Pote x 1kg",
+      "description": "Favorece el mantenimiento del tejido conectivo y cartílago.",
+      "link": "https://bionativalab.com/producto?id=profit-colagemax",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/26_SUP_Colagemax.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-26-03",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "106900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-26",
+      "size": "Pote x 1kg",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-27-01",
+    "productAttributes": {
+      "title": "COLAGEN PRO — Profit Pharma - Pote x 300gr",
+      "description": "Estimula el colágeno en la piel y cabello. Fortalece huesos y articulaciones.",
+      "link": "https://bionativalab.com/producto?id=profit-colagen-pro",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/27_SUP_Colagen_Pro.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-27-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "52900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-27",
+      "size": "Pote x 300gr",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-27-02",
+    "productAttributes": {
+      "title": "COLAGEN PRO — Profit Pharma - Pote x 500gr",
+      "description": "Estimula el colágeno en la piel y cabello. Fortalece huesos y articulaciones.",
+      "link": "https://bionativalab.com/producto?id=profit-colagen-pro",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/27_SUP_Colagen_Pro.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-27-02",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "66500000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-27",
+      "size": "Pote x 500gr",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-27-03",
+    "productAttributes": {
+      "title": "COLAGEN PRO — Profit Pharma - Pote x 1kg",
+      "description": "Estimula el colágeno en la piel y cabello. Fortalece huesos y articulaciones.",
+      "link": "https://bionativalab.com/producto?id=profit-colagen-pro",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/27_SUP_Colagen_Pro.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-27-03",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "94900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-27",
+      "size": "Pote x 1kg",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-28-01",
+    "productAttributes": {
+      "title": "PACK PROFIT FLEX — Profit Pharma",
+      "description": "Colágeno para el cuidado de la piel y articulaciones, creatina para potenciar tu energía y rendimiento físico.",
+      "link": "https://bionativalab.com/producto?id=profit-pack-profit-flex",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/28_SUP_Pack_Profit_Flex.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-28-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "133900000",
+        "currencyCode": "PEN"
+      },
+      "size": "2 potes: 1 de 1kg + 1 de 300g",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-29-01",
+    "productAttributes": {
+      "title": "PACK PROFIT PRO — Profit Pharma",
+      "description": "Combina proteína de alta calidad con creatina para apoyar el crecimiento muscular.",
+      "link": "https://bionativalab.com/producto?id=profit-pack-profit-pro",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/29_SUP_Pack_Profit_Pro.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-29-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "174500000",
+        "currencyCode": "PEN"
+      },
+      "size": "2 potes: 1 de 1kg + 1 de 300g",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-30-01",
+    "productAttributes": {
+      "title": "PACK PROFIT GREEN — Profit Pharma",
+      "description": "Apoya tu rendimiento, recuperación y objetivos fitness de manera equilibrada.",
+      "link": "https://bionativalab.com/producto?id=profit-pack-profit-green",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/30_SUP_Pack_Profit_Green.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-30-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "133900000",
+        "currencyCode": "PEN"
+      },
+      "size": "2 potes: 1 de 1kg + 1 de 300g",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-31-01",
+    "productAttributes": {
+      "title": "ALFAMAX — Profit Pharma - Frasco x 30 cápsulas (5mg / 250mg)",
+      "description": "Suplemento con potente refuerzo para el sistema circulatorio, enfocándose en la salud sexual y el rendimiento físico.",
+      "link": "https://bionativalab.com/producto?id=profit-alfamax",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/31_CAPS_Alfamax.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-31-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "79900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-31",
+      "size": "Frasco x 30 cápsulas (5mg / 250mg)",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-31-02",
+    "productAttributes": {
+      "title": "ALFAMAX — Profit Pharma - Frasco x 60 cápsulas (5mg / 250mg)",
+      "description": "Suplemento con potente refuerzo para el sistema circulatorio, enfocándose en la salud sexual y el rendimiento físico.",
+      "link": "https://bionativalab.com/producto?id=profit-alfamax",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/31_CAPS_Alfamax.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-31-02",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "106900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-31",
+      "size": "Frasco x 60 cápsulas (5mg / 250mg)",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-31-03",
+    "productAttributes": {
+      "title": "ALFAMAX — Profit Pharma - Frasco x 30 cápsulas (10mg / 400mg)",
+      "description": "Suplemento con potente refuerzo para el sistema circulatorio, enfocándose en la salud sexual y el rendimiento físico.",
+      "link": "https://bionativalab.com/producto?id=profit-alfamax",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/31_CAPS_Alfamax.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-31-03",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "93500000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-31",
+      "size": "Frasco x 30 cápsulas (10mg / 400mg)",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-31-04",
+    "productAttributes": {
+      "title": "ALFAMAX — Profit Pharma - Frasco x 60 cápsulas (10mg / 400mg)",
+      "description": "Suplemento con potente refuerzo para el sistema circulatorio, enfocándose en la salud sexual y el rendimiento físico.",
+      "link": "https://bionativalab.com/producto?id=profit-alfamax",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/31_CAPS_Alfamax.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-31-04",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "120500000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-31",
+      "size": "Frasco x 60 cápsulas (10mg / 400mg)",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-32-01",
+    "productAttributes": {
+      "title": "CITRATO DE MAGNESIO — Profit Pharma",
+      "description": "Ayuda a mantener el equilibrio electrolítico. Favorece la función muscular y nerviosa normal. Además contribuye a la salud ósea y al metabolismo energético.",
+      "link": "https://bionativalab.com/producto?id=profit-citrato-de-magnesio",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/32_CAPS_Citrato_Magnesio.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-32-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "81500000",
+        "currencyCode": "PEN"
+      },
+      "size": "Frasco x 60 cápsulas",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-33-01",
+    "productAttributes": {
+      "title": "OMEGA 3 — Profit Pharma",
+      "description": "Suplemento de aceite de pescado concentrado (3000 mg por porción) con alta concentración de ácidos grasos esenciales: 1050 mg de EPA (Ácido Eicosapentaenoico) y 750 mg de DHA (Ácido Docosahexaenoico) —1800 mg de Omega 3 activos totales— enriquecido con 15.09 mg de Vitamina E antioxidante. Formulado para respaldar la salud cardiovascular, la función cerebral y cognitiva, el cuidado de la visión y el equilibrio inflamatorio. Presentación oficial Profit Pharma en frasco sellado x 60 cápsulas blandas.",
+      "link": "https://bionativalab.com/producto?id=profit-omega-3",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/33_CAPS_Omega_3.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-33-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "66500000",
+        "currencyCode": "PEN"
+      },
+      "size": "Frasco x 60 cápsulas",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-34-01",
+    "productAttributes": {
+      "title": "VIGORMAX — Profit Pharma - Frasco x 30 cápsulas",
+      "description": "Suplemento de potente energizante natural y adaptógeno que ayuda al cuerpo a manejar el estrés físico y mental.",
+      "link": "https://bionativalab.com/producto?id=profit-vigormax",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/34_CAPS_Vigormax.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-34-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "79900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-34",
+      "size": "Frasco x 30 cápsulas",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-34-02",
+    "productAttributes": {
+      "title": "VIGORMAX — Profit Pharma - Frasco x 60 cápsulas",
+      "description": "Suplemento de potente energizante natural y adaptógeno que ayuda al cuerpo a manejar el estrés físico y mental.",
+      "link": "https://bionativalab.com/producto?id=profit-vigormax",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/34_CAPS_Vigormax.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-34-02",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "106900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-34",
+      "size": "Frasco x 60 cápsulas",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-35-01",
+    "productAttributes": {
+      "title": "CLEMBUTEROLMAX DROPS — Profit Pharma - Drops x 30ml",
+      "description": "Ayuda a disminuir la retención de líquidos en el cuerpo.",
+      "link": "https://bionativalab.com/producto?id=profit-clembuterolmax-drops",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/35_ANAB_Clembuterolmax_Drops.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-35-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "133900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-35",
+      "size": "Drops x 30ml",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-35-02",
+    "productAttributes": {
+      "title": "CLEMBUTEROLMAX DROPS — Profit Pharma - Frasco x 30 cápsulas",
+      "description": "Ayuda a disminuir la retención de líquidos en el cuerpo.",
+      "link": "https://bionativalab.com/producto?id=profit-clembuterolmax-drops",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/35_ANAB_Clembuterolmax_Drops.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-35-02",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "93500000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-35",
+      "size": "Frasco x 30 cápsulas",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-35-03",
+    "productAttributes": {
+      "title": "CLEMBUTEROLMAX DROPS — Profit Pharma - Frasco x 60 cápsulas",
+      "description": "Ayuda a disminuir la retención de líquidos en el cuerpo.",
+      "link": "https://bionativalab.com/producto?id=profit-clembuterolmax-drops",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/35_ANAB_Clembuterolmax_Drops.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-35-03",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "133900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-35",
+      "size": "Frasco x 60 cápsulas",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-36-01",
+    "productAttributes": {
+      "title": "CARDARINEMAX DROPS — Profit Pharma - Drops x 30ml",
+      "description": "Potencia la energía y la resistencia, optimizando el rendimiento.",
+      "link": "https://bionativalab.com/producto?id=profit-cardarinemax-drops",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/36_ANAB_Cardarinemax_Drops.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-36-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "268900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-36",
+      "size": "Drops x 30ml",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-36-02",
+    "productAttributes": {
+      "title": "CARDARINEMAX DROPS — Profit Pharma - Frasco x 30 cápsulas",
+      "description": "Potencia la energía y la resistencia, optimizando el rendimiento.",
+      "link": "https://bionativalab.com/producto?id=profit-cardarinemax-drops",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/36_ANAB_Cardarinemax_Drops.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-36-02",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "160900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-36",
+      "size": "Frasco x 30 cápsulas",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-36-03",
+    "productAttributes": {
+      "title": "CARDARINEMAX DROPS — Profit Pharma - Frasco x 60 cápsulas",
+      "description": "Potencia la energía y la resistencia, optimizando el rendimiento.",
+      "link": "https://bionativalab.com/producto?id=profit-cardarinemax-drops",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/36_ANAB_Cardarinemax_Drops.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-36-03",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "268900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-36",
+      "size": "Frasco x 60 cápsulas",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-37-01",
+    "productAttributes": {
+      "title": "OSTARINEMAX DROPS — Profit Pharma - Drops x 30ml",
+      "description": "Favorece el aumento de la masa muscular y al rendimiento.",
+      "link": "https://bionativalab.com/producto?id=profit-ostarinemax-drops",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/37_ANAB_Ostarinemax_Drops.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-37-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "268900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-37",
+      "size": "Drops x 30ml",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-37-02",
+    "productAttributes": {
+      "title": "OSTARINEMAX DROPS — Profit Pharma - Frasco x 30 cápsulas",
+      "description": "Favorece el aumento de la masa muscular y al rendimiento.",
+      "link": "https://bionativalab.com/producto?id=profit-ostarinemax-drops",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/37_ANAB_Ostarinemax_Drops.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-37-02",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "160900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-37",
+      "size": "Frasco x 30 cápsulas",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-37-03",
+    "productAttributes": {
+      "title": "OSTARINEMAX DROPS — Profit Pharma - Frasco x 60 cápsulas",
+      "description": "Favorece el aumento de la masa muscular y al rendimiento.",
+      "link": "https://bionativalab.com/producto?id=profit-ostarinemax-drops",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/37_ANAB_Ostarinemax_Drops.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-37-03",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "268900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-37",
+      "size": "Frasco x 60 cápsulas",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-38-01",
+    "productAttributes": {
+      "title": "STANABOLMAX DROPS — Profit Pharma - Drops x 30ml",
+      "description": "Contribuye a mantener masa muscular y mejorar el desempeño deportivo.",
+      "link": "https://bionativalab.com/producto?id=profit-stanabolmax-drops",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/38_ANAB_Stanabolmax_Drops.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-38-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "268900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-38",
+      "size": "Drops x 30ml",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-38-02",
+    "productAttributes": {
+      "title": "STANABOLMAX DROPS — Profit Pharma - Frasco x 30 cápsulas",
+      "description": "Contribuye a mantener masa muscular y mejorar el desempeño deportivo.",
+      "link": "https://bionativalab.com/producto?id=profit-stanabolmax-drops",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/38_ANAB_Stanabolmax_Drops.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-38-02",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "160900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-38",
+      "size": "Frasco x 30 cápsulas",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-38-03",
+    "productAttributes": {
+      "title": "STANABOLMAX DROPS — Profit Pharma - Frasco x 60 cápsulas",
+      "description": "Contribuye a mantener masa muscular y mejorar el desempeño deportivo.",
+      "link": "https://bionativalab.com/producto?id=profit-stanabolmax-drops",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/38_ANAB_Stanabolmax_Drops.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-38-03",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "268900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-38",
+      "size": "Frasco x 60 cápsulas",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-39-01",
+    "productAttributes": {
+      "title": "MUSCLEMAX DROPS — Profit Pharma - Drops x 30ml",
+      "description": "Potencia la energía y la resistencia, optimizando el rendimiento.",
+      "link": "https://bionativalab.com/producto?id=profit-musclemax-drops",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/39_ANAB_Musclemax_Drops.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-39-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "93500000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-39",
+      "size": "Drops x 30ml",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-39-02",
+    "productAttributes": {
+      "title": "MUSCLEMAX DROPS — Profit Pharma - Frasco x 30 cápsulas",
+      "description": "Potencia la energía y la resistencia, optimizando el rendimiento.",
+      "link": "https://bionativalab.com/producto?id=profit-musclemax-drops",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/39_ANAB_Musclemax_Drops.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-39-02",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "66500000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-39",
+      "size": "Frasco x 30 cápsulas",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-39-03",
+    "productAttributes": {
+      "title": "MUSCLEMAX DROPS — Profit Pharma - Frasco x 60 cápsulas",
+      "description": "Potencia la energía y la resistencia, optimizando el rendimiento.",
+      "link": "https://bionativalab.com/producto?id=profit-musclemax-drops",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/39_ANAB_Musclemax_Drops.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-39-03",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "93500000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-39",
+      "size": "Frasco x 60 cápsulas",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-40-01",
+    "productAttributes": {
+      "title": "OXANDROLONOMAX DROPS — Profit Pharma - Drops x 30ml",
+      "description": "Ayuda a preservar masa muscular en etapas de definición.",
+      "link": "https://bionativalab.com/producto?id=profit-oxandrolonomax-drops",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/40_ANAB_Oxandrolonomax_Drops.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-40-01",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "268900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-40",
+      "size": "Drops x 30ml",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-40-02",
+    "productAttributes": {
+      "title": "OXANDROLONOMAX DROPS — Profit Pharma - Frasco x 30 cápsulas",
+      "description": "Ayuda a preservar masa muscular en etapas de definición.",
+      "link": "https://bionativalab.com/producto?id=profit-oxandrolonomax-drops",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/40_ANAB_Oxandrolonomax_Drops.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-40-02",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "160900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-40",
+      "size": "Frasco x 30 cápsulas",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "PF-40-03",
+    "productAttributes": {
+      "title": "OXANDROLONOMAX DROPS — Profit Pharma - Frasco x 60 cápsulas",
+      "description": "Ayuda a preservar masa muscular en etapas de definición.",
+      "link": "https://bionativalab.com/producto?id=profit-oxandrolonomax-drops",
+      "imageLink": "https://bionativalab.com/img/products/profit-pharma/40_ANAB_Oxandrolonomax_Drops.png",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "Profit Pharma",
+      "mpn": "PF-40-03",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "268900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "PF-40",
+      "size": "Frasco x 60 cápsulas",
+      "productTypes": [
+        "Distribuidor Autorizado • Profit Pharma"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  }
+]

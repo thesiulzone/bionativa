@@ -287,7 +287,7 @@ const BIONATIVA_PRODUCTS = [
         "image": "img/products/glutamina-pura-bolsa-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
-        "activeLotId": null
+        "activeLotId": "BN-GLU-2026-01"
       },
       {
         "id": "caja-25kg",
@@ -301,15 +301,24 @@ const BIONATIVA_PRODUCTS = [
         "isBulk": true,
         "weightGrams": 25000,
         "stockStatus": "in_stock",
-        "activeLotId": null
+        "activeLotId": "BN-GLU-2026-01"
       }
     ],
     "price": 89.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana Grado Fermentación Vegetal",
-    "coaRequired": false,
+    "coaRequired": true,
     "coaCertified": true,
     "coaPurity": "99.8% Grado USP",
+    "coaPdf": "docs/coa/coa-l-glutamina.pdf",
+    "activeLot": {
+      "lotId": "BN-GLU-2026-01",
+      "expiryDate": "2028-01-11",
+      "analysisDate": "2026-01-12",
+      "purityResult": "99.6% L-Glutamina Pura",
+      "assayMethod": "HPLC / USP",
+      "coaPdf": "docs/coa/coa-l-glutamina.pdf"
+    },
     "regularPrice": 109.9,
     "discountBadge": "-18% WEB",
     "description": "L-Glutamina pura de origen vegetal por fermentación natural. El aminoácido más abundante en el músculo y el combustible primordial de los enterocitos (células del intestino) y el sistema inmune.",
@@ -391,7 +400,7 @@ const BIONATIVA_PRODUCTS = [
         "image": "img/products/arginina-pura-bolsa-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
-        "activeLotId": null
+        "activeLotId": "BN-ARG-2026-01"
       },
       {
         "id": "tambor-25kg",
@@ -405,15 +414,24 @@ const BIONATIVA_PRODUCTS = [
         "isBulk": true,
         "weightGrams": 25000,
         "stockStatus": "in_stock",
-        "activeLotId": null
+        "activeLotId": "BN-ARG-2026-01"
       }
     ],
     "price": 94.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana Grado Farmacéutico",
-    "coaRequired": false,
+    "coaRequired": true,
     "coaCertified": true,
     "coaPurity": "99.5% Purity",
+    "coaPdf": "docs/coa/coa-l-arginina.pdf",
+    "activeLot": {
+      "lotId": "BN-ARG-2026-01",
+      "expiryDate": "2027-07-16",
+      "analysisDate": "2025-07-22",
+      "purityResult": "99.0% L-Arginina Base (base seca)",
+      "assayMethod": "Titulación / Control Interno",
+      "coaPdf": "docs/coa/coa-l-arginina.pdf"
+    },
     "regularPrice": 114.9,
     "discountBadge": "-17% WEB",
     "description": "Precursor natural directo del óxido nítrico (NO). Dilata los vasos sanguíneos, optimiza la llegada de nutrientes y oxígeno al tejido muscular y apoya la salud cardiovascular.",
@@ -1055,7 +1073,7 @@ const BIONATIVA_PRODUCTS = [
         "image": "img/products/te-verde-extracto-bolsa-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
-        "activeLotId": null
+        "activeLotId": "BN-TEV-2026-01"
       },
       {
         "id": "tambor-25kg",
@@ -1069,15 +1087,24 @@ const BIONATIVA_PRODUCTS = [
         "isBulk": true,
         "weightGrams": 25000,
         "stockStatus": "in_stock",
-        "activeLotId": null
+        "activeLotId": "BN-TEV-2026-01"
       }
     ],
     "price": 194.6,
     "unit": "1KG",
     "origin": "Materia Prima Americana Estandarizada",
-    "coaRequired": false,
+    "coaRequired": true,
     "coaCertified": true,
     "coaPurity": "Alto contenido de Polifenoles y Epigalocatequina (EGCG)",
+    "coaPdf": "docs/coa/coa-te-verde-extracto.pdf",
+    "activeLot": {
+      "lotId": "BN-TEV-2026-01",
+      "expiryDate": "2029-05-25",
+      "analysisDate": "2026-05-26",
+      "purityResult": "53.1% Polifenoles (Estandarizado ≥40%)",
+      "assayMethod": "UV / USP",
+      "coaPdf": "docs/coa/coa-te-verde-extracto.pdf"
+    },
     "description": "Extracto concentrado de Camellia sinensis con altísima concentración de catequinas y antioxidantes celulares. Estimula la termogénesis natural y protege las células contra el daño oxidativo y el envejecimiento prematuro.",
     "benefits": [
       "Acelera el gasto metabólico favoreciendo la oxidación de grasas.",
@@ -1401,7 +1428,7 @@ const BIONATIVA_PRODUCTS = [
         "image": "img/products/cloruro-de-magnesio-bolsa-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
-        "activeLotId": null
+        "activeLotId": "BN-CLMG-2026-01"
       },
       {
         "id": "caja-25kg",
@@ -1415,15 +1442,24 @@ const BIONATIVA_PRODUCTS = [
         "isBulk": true,
         "weightGrams": 25000,
         "stockStatus": "in_stock",
-        "activeLotId": null
+        "activeLotId": "BN-CLMG-2026-01"
       }
     ],
     "price": 32.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana Grado Farmacéutico",
-    "coaRequired": false,
+    "coaRequired": true,
     "coaCertified": true,
     "coaPurity": "99.0% - 101.0% Grado USP",
+    "coaPdf": "docs/coa/coa-cloruro-magnesio.pdf",
+    "activeLot": {
+      "lotId": "BN-CLMG-2026-01",
+      "expiryDate": "2029-07-20",
+      "analysisDate": "2026-07-20",
+      "purityResult": "100.5% Grado Farmacéutico BP/USPNF/FCC",
+      "assayMethod": "BP / USPNF / FCC",
+      "coaPdf": "docs/coa/coa-cloruro-magnesio.pdf"
+    },
     "regularPrice": 39.9,
     "discountBadge": "-18% WEB",
     "highlightBadge": "⚡ SAL MINERAL PURA",
@@ -1506,7 +1542,7 @@ const BIONATIVA_PRODUCTS = [
         "image": "img/products/citrato-de-potasio-bolsa-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
-        "activeLotId": null
+        "activeLotId": "BN-CPOT-2026-01"
       },
       {
         "id": "caja-25kg",
@@ -1520,15 +1556,24 @@ const BIONATIVA_PRODUCTS = [
         "isBulk": true,
         "weightGrams": 25000,
         "stockStatus": "in_stock",
-        "activeLotId": null
+        "activeLotId": "BN-CPOT-2026-01"
       }
     ],
     "price": 49.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana Grado USP / FCC",
-    "coaRequired": false,
+    "coaRequired": true,
     "coaCertified": true,
     "coaPurity": "99.5% Purity",
+    "coaPdf": "docs/coa/coa-citrato-potasio.pdf",
+    "activeLot": {
+      "lotId": "BN-CPOT-2026-01",
+      "expiryDate": "2028-01-19",
+      "analysisDate": "2026-01-20",
+      "purityResult": "99.4% Citrato de Potasio (36% Potasio)",
+      "assayMethod": "FCC",
+      "coaPdf": "docs/coa/coa-citrato-potasio.pdf"
+    },
     "regularPrice": 59.9,
     "discountBadge": "-17% WEB",
     "description": "Sal potásica que alcaliniza la orina y equilibra el exceso de sodio en la dieta moderna. Mineral electrolítico indispensable para la regulación de la tensión arterial y la prevención de la formación de cristales renales.",
@@ -1610,7 +1655,7 @@ const BIONATIVA_PRODUCTS = [
         "image": "img/products/sal-de-epsom-bolsa-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
-        "activeLotId": null
+        "activeLotId": "BN-EPS-2026-01"
       },
       {
         "id": "caja-25kg",
@@ -1624,15 +1669,24 @@ const BIONATIVA_PRODUCTS = [
         "isBulk": true,
         "weightGrams": 25000,
         "stockStatus": "in_stock",
-        "activeLotId": null
+        "activeLotId": "BN-EPS-2026-01"
       }
     ],
     "price": 24.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana Grado USP",
-    "coaRequired": false,
+    "coaRequired": true,
     "coaCertified": true,
     "coaPurity": "99.9% Sulfato de Magnesio Heptahidratado USP",
+    "coaPdf": "docs/coa/coa-sal-de-epsom.pdf",
+    "activeLot": {
+      "lotId": "BN-EPS-2026-01",
+      "expiryDate": "2028-07-04",
+      "analysisDate": "2026-07-05",
+      "purityResult": "99.97% Sulfato de Magnesio Heptahidratado (2-4 mm)",
+      "assayMethod": "USP",
+      "coaPdf": "docs/coa/coa-sal-de-epsom.pdf"
+    },
     "regularPrice": 29.9,
     "discountBadge": "-17% WEB",
     "highlightBadge": "🛁 PURIFICACIÓN PURA",
@@ -1714,7 +1768,7 @@ const BIONATIVA_PRODUCTS = [
         "image": "img/products/ashwagandha-pura-bolsa-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
-        "activeLotId": null
+        "activeLotId": "BN-ASH-2026-01"
       },
       {
         "id": "tambor-25kg",
@@ -1728,15 +1782,24 @@ const BIONATIVA_PRODUCTS = [
         "isBulk": true,
         "weightGrams": 25000,
         "stockStatus": "in_stock",
-        "activeLotId": null
+        "activeLotId": "BN-ASH-2026-01"
       }
     ],
     "price": 189,
     "unit": "1KG",
     "origin": "Materia Prima Americana Estandarizada",
-    "coaRequired": false,
+    "coaRequired": true,
     "coaCertified": true,
     "coaPurity": "Alto porcentaje de Whitanólidos bioactivos",
+    "coaPdf": "docs/coa/coa-ashwagandha.pdf",
+    "activeLot": {
+      "lotId": "BN-ASH-2026-01",
+      "expiryDate": "2028-03-02",
+      "analysisDate": "2026-03-03",
+      "purityResult": "1.55% Withanólidos (Estandarizado ≥1.5%)",
+      "assayMethod": "USP - HPLC",
+      "coaPdf": "docs/coa/coa-ashwagandha.pdf"
+    },
     "regularPrice": 229,
     "discountBadge": "-17% WEB",
     "highlightBadge": "🧘 ADAPTÓGENO PURO",

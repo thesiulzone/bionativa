@@ -73,8 +73,8 @@
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
-    "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "activeLotId": "BN-GLU-2026-01",
+    "updatedAt": "2026-12-02T21:00:00-05:00"
   },
   "BIO-GLU-POT-1K": {
     "productId": "glutamina-pura",
@@ -84,8 +84,8 @@
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
-    "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "activeLotId": "BN-GLU-2026-01",
+    "updatedAt": "2026-12-02T21:00:00-05:00"
   },
   "BIO-GLU-IND-25K": {
     "productId": "glutamina-pura",
@@ -95,8 +95,8 @@
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
-    "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "activeLotId": "BN-GLU-2026-01",
+    "updatedAt": "2026-12-02T21:00:00-05:00"
   },
   "BIO-ARG-BOL-1K": {
     "productId": "arginina-pura",
@@ -106,8 +106,8 @@
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
-    "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "activeLotId": "BN-ARG-2026-01",
+    "updatedAt": "2026-12-02T21:00:00-05:00"
   },
   "BIO-ARG-POT-1K": {
     "productId": "arginina-pura",
@@ -117,8 +117,8 @@
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
-    "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "activeLotId": "BN-ARG-2026-01",
+    "updatedAt": "2026-12-02T21:00:00-05:00"
   },
   "BIO-ARG-IND-25K": {
     "productId": "arginina-pura",
@@ -128,8 +128,8 @@
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
-    "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "activeLotId": "BN-ARG-2026-01",
+    "updatedAt": "2026-12-02T21:00:00-05:00"
   },
   "BIO-SOY-BOL-1K": {
     "productId": "proteina-soya-vegetal",
@@ -304,8 +304,8 @@
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
-    "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "activeLotId": "BN-TEV-2026-01",
+    "updatedAt": "2026-12-02T21:00:00-05:00"
   },
   "BIO-TEV-POT-1K": {
     "productId": "te-verde-extracto",
@@ -315,8 +315,8 @@
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
-    "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "activeLotId": "BN-TEV-2026-01",
+    "updatedAt": "2026-12-02T21:00:00-05:00"
   },
   "BIO-TEV-IND-25K": {
     "productId": "te-verde-extracto",
@@ -326,8 +326,8 @@
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
-    "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "activeLotId": "BN-TEV-2026-01",
+    "updatedAt": "2026-12-02T21:00:00-05:00"
   },
   "BIO-CMG-BOL-1K": {
     "productId": "citrato-de-magnesio",
@@ -403,8 +403,8 @@
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
-    "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "activeLotId": "BN-CLMG-2026-01",
+    "updatedAt": "2026-12-02T21:00:00-05:00"
   },
   "BIO-CLMG-POT-1K": {
     "productId": "cloruro-de-magnesio",
@@ -414,8 +414,8 @@
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
-    "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "activeLotId": "BN-CLMG-2026-01",
+    "updatedAt": "2026-12-02T21:00:00-05:00"
   },
   "BIO-CLMG-IND-25K": {
     "productId": "cloruro-de-magnesio",
@@ -425,8 +425,8 @@
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
-    "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "activeLotId": "BN-CLMG-2026-01",
+    "updatedAt": "2026-12-02T21:00:00-05:00"
   },
   "BIO-CPOT-BOL-1K": {
     "productId": "citrato-de-potasio",
@@ -436,8 +436,8 @@
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
-    "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "activeLotId": "BN-CPOT-2026-01",
+    "updatedAt": "2026-12-02T21:00:00-05:00"
   },
   "BIO-CPOT-POT-1K": {
     "productId": "citrato-de-potasio",
@@ -447,8 +447,8 @@
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
-    "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "activeLotId": "BN-CPOT-2026-01",
+    "updatedAt": "2026-12-02T21:00:00-05:00"
   },
   "BIO-CPOT-IND-25K": {
     "productId": "citrato-de-potasio",
@@ -458,8 +458,8 @@
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
-    "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "activeLotId": "BN-CPOT-2026-01",
+    "updatedAt": "2026-12-02T21:00:00-05:00"
   },
   "BIO-EPS-BOL-1K": {
     "productId": "sal-de-epsom",
@@ -469,8 +469,8 @@
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
-    "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "activeLotId": "BN-EPS-2026-01",
+    "updatedAt": "2026-12-02T21:00:00-05:00"
   },
   "BIO-EPS-POT-1K": {
     "productId": "sal-de-epsom",
@@ -480,8 +480,8 @@
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
-    "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "activeLotId": "BN-EPS-2026-01",
+    "updatedAt": "2026-12-02T21:00:00-05:00"
   },
   "BIO-EPS-IND-25K": {
     "productId": "sal-de-epsom",
@@ -491,8 +491,8 @@
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
-    "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "activeLotId": "BN-EPS-2026-01",
+    "updatedAt": "2026-12-02T21:00:00-05:00"
   },
   "BIO-ASH-BOL-1K": {
     "productId": "ashwagandha-pura",
@@ -502,8 +502,8 @@
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
-    "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "activeLotId": "BN-ASH-2026-01",
+    "updatedAt": "2026-12-02T21:47:00-05:00"
   },
   "BIO-ASH-POT-1K": {
     "productId": "ashwagandha-pura",
@@ -513,8 +513,8 @@
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
-    "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "activeLotId": "BN-ASH-2026-01",
+    "updatedAt": "2026-12-02T21:47:00-05:00"
   },
   "BIO-ASH-IND-25K": {
     "productId": "ashwagandha-pura",
@@ -524,8 +524,8 @@
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
-    "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "activeLotId": "BN-ASH-2026-01",
+    "updatedAt": "2026-12-02T21:47:00-05:00"
   },
   "BIO-CON-BOL-1K": {
     "productId": "sulfato-de-condroitina",
