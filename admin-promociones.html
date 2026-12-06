@@ -470,8 +470,36 @@
               </div>
             </div>
 
-            <div class="flex flex-wrap items-center gap-4 pt-1 text-xs text-slate-300">
+            <div class="space-y-3 pt-2 border-t border-slate-800/80 text-xs text-slate-300">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-400">Beneficios exclusivos de este link (no visibles como cupón público)</div>
+
               <label class="flex items-center gap-2 cursor-pointer">
+                <input type="checkbox" id="wa-link-freeship-200" onchange="updateWaLinkPreview()" class="rounded bg-slate-950 border-slate-700 text-emerald-500 focus:ring-0" />
+                <span>Envío gratis por compras mayores a S/ 200</span>
+              </label>
+
+              <div class="space-y-2">
+                <label class="flex items-center gap-2 cursor-pointer">
+                  <input type="checkbox" id="wa-link-global-disc-enabled" onchange="toggleWaGlobalDiscountInputs(); updateWaLinkPreview();" class="rounded bg-slate-950 border-slate-700 text-emerald-500 focus:ring-0" />
+                  <span>Aplicar descuento global exclusivo del link (% o importe fijo)</span>
+                </label>
+
+                <div id="wa-link-global-disc-box" class="hidden grid grid-cols-1 sm:grid-cols-2 gap-2 pl-6">
+                  <div>
+                    <label class="block text-[11px] text-slate-400 mb-1">Tipo de descuento</label>
+                    <select id="wa-link-global-disc-type" onchange="updateWaLinkPreview()" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white focus:border-emerald-500 focus:outline-none">
+                      <option value="percent">Porcentaje (%)</option>
+                      <option value="fixed_amount">Importe fijo (S/)</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label class="block text-[11px] text-slate-400 mb-1">Valor del descuento</label>
+                    <input type="number" id="wa-link-global-disc-value" min="0" step="0.5" value="5" oninput="updateWaLinkPreview()" placeholder="Ej: 5" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-xs text-emerald-400 font-mono font-bold focus:border-emerald-500 focus:outline-none" />
+                  </div>
+                </div>
+              </div>
+
+              <label class="flex items-center gap-2 cursor-pointer pt-1 border-t border-slate-800/60">
                 <input type="checkbox" id="wa-append-mode" onchange="updateWaLinkPreview()" class="rounded bg-slate-950 border-slate-700 text-emerald-500 focus:ring-0" />
                 <span>Sumar al carrito existente (si no se marca, reemplaza para mostrar la cotización exacta)</span>
               </label>
@@ -500,6 +528,14 @@
               <div id="wa-sum-coupon-row" class="hidden flex justify-between text-emerald-400 font-semibold">
                 <span id="wa-sum-coupon-label">Cupón:</span>
                 <span id="wa-sum-coupon">- S/ 0.00</span>
+              </div>
+              <div id="wa-sum-link-disc-row" class="hidden flex justify-between text-emerald-400 font-semibold">
+                <span id="wa-sum-link-disc-label">Descuento link:</span>
+                <span id="wa-sum-link-disc">- S/ 0.00</span>
+              </div>
+              <div id="wa-sum-freeship-row" class="hidden flex justify-between text-sky-400 font-semibold">
+                <span>Envío (&gt; S/ 200):</span>
+                <span id="wa-sum-freeship-status">Pendiente</span>
               </div>
               <div class="flex justify-between text-white font-bold text-sm pt-2 border-t border-slate-800">
                 <span>Total estimado (sin envío):</span>
@@ -2431,6 +2467,12 @@
       }
     }
 
+    function toggleWaGlobalDiscountInputs() {
+      const enabled = Boolean(document.getElementById("wa-link-global-disc-enabled")?.checked);
+      const box = document.getElementById("wa-link-global-disc-box");
+      if (box) box.classList.toggle("hidden", !enabled);
+    }
+
     function updateWaLinkPreview() {
       const urlInput = document.getElementById("wa-generated-url");
       const msgArea = document.getElementById("wa-generated-message");
@@ -2438,6 +2480,10 @@
       const couponSelect = document.getElementById("wa-coupon-select");
       const customerInput = document.getElementById("wa-customer-name");
       const appendCheckbox = document.getElementById("wa-append-mode");
+      const freeShipCheckbox = document.getElementById("wa-link-freeship-200");
+      const linkDiscCheckbox = document.getElementById("wa-link-global-disc-enabled");
+      const linkDiscTypeSelect = document.getElementById("wa-link-global-disc-type");
+      const linkDiscValInput = document.getElementById("wa-link-global-disc-value");
 
       const sumRegularEl = document.getElementById("wa-sum-regular");
       const promoRowEl = document.getElementById("wa-sum-promo-row");
@@ -2445,12 +2491,24 @@
       const couponRowEl = document.getElementById("wa-sum-coupon-row");
       const couponLabelEl = document.getElementById("wa-sum-coupon-label");
       const couponAmountEl = document.getElementById("wa-sum-coupon");
+      const linkDiscRowEl = document.getElementById("wa-sum-link-disc-row");
+      const linkDiscLabelEl = document.getElementById("wa-sum-link-disc-label");
+      const linkDiscAmountEl = document.getElementById("wa-sum-link-disc");
+      const freeShipRowEl = document.getElementById("wa-sum-freeship-row");
+      const freeShipStatusEl = document.getElementById("wa-sum-freeship-status");
       const sumFinalEl = document.getElementById("wa-sum-final");
       const warningEl = document.getElementById("wa-coupon-warning");
 
       const selectedCoupon = couponSelect ? couponSelect.value.trim().toUpperCase() : "";
       const customerName = customerInput ? customerInput.value.trim() : "";
       const appendMode = Boolean(appendCheckbox && appendCheckbox.checked);
+      const freeShip200 = Boolean(freeShipCheckbox && freeShipCheckbox.checked);
+      const linkDiscEnabled = Boolean(linkDiscCheckbox && linkDiscCheckbox.checked);
+      const linkDiscType = linkDiscTypeSelect ? linkDiscTypeSelect.value : "percent";
+      const rawLinkDiscVal = Number(linkDiscValInput ? linkDiscValInput.value : 0);
+      const linkDiscVal = Number.isFinite(rawLinkDiscVal) && rawLinkDiscVal > 0
+        ? (linkDiscType === "percent" ? Math.min(100, rawLinkDiscVal) : rawLinkDiscVal)
+        : 0;
 
       // Evaluar precios reales con el motor de promociones
       let evalData = {
@@ -2467,9 +2525,21 @@
         evalData = window.BionativaPromotions.evaluateCart(waDraftItems, selectedCoupon || null);
       }
 
+      // Descuento global exclusivo del enlace (porcentaje o importe fijo)
+      let linkDiscountAmount = 0;
+      if (linkDiscEnabled && linkDiscVal > 0 && evalData.finalSubtotal > 0) {
+        linkDiscountAmount = linkDiscType === "percent"
+          ? evalData.finalSubtotal * (linkDiscVal / 100)
+          : Math.min(evalData.finalSubtotal, linkDiscVal);
+        linkDiscountAmount = Number(linkDiscountAmount.toFixed(2));
+      }
+
+      const finalSubtotalWithLink = Math.max(0, Number((evalData.finalSubtotal - linkDiscountAmount).toFixed(2)));
+      const qualifiesFreeShip200 = freeShip200 && finalSubtotalWithLink > 200;
+
       const promoSavings = Number((evalData.productDiscountTotal + evalData.volumeDiscountTotal + (evalData.comboDiscountTotal || 0)).toFixed(2));
       if (sumRegularEl) sumRegularEl.textContent = `S/ ${evalData.subtotalRegular.toFixed(2)}`;
-      if (sumFinalEl) sumFinalEl.textContent = `S/ ${evalData.finalSubtotal.toFixed(2)}`;
+      if (sumFinalEl) sumFinalEl.textContent = `S/ ${finalSubtotalWithLink.toFixed(2)}`;
 
       if (promoRowEl && promoEl) {
         if (promoSavings > 0) {
@@ -2490,6 +2560,36 @@
         }
       }
 
+      if (linkDiscRowEl && linkDiscLabelEl && linkDiscAmountEl) {
+        if (linkDiscountAmount > 0) {
+          linkDiscRowEl.classList.remove("hidden");
+          linkDiscLabelEl.textContent = linkDiscType === "percent"
+            ? `Descuento link (${linkDiscVal}%):`
+            : "Descuento link (fijo):";
+          linkDiscAmountEl.textContent = `- S/ ${linkDiscountAmount.toFixed(2)}`;
+        } else {
+          linkDiscRowEl.classList.add("hidden");
+        }
+      }
+
+      if (freeShipRowEl && freeShipStatusEl) {
+        if (freeShip200) {
+          freeShipRowEl.classList.remove("hidden");
+          if (qualifiesFreeShip200) {
+            freeShipStatusEl.textContent = "GRATIS (S/ 0.00)";
+            freeShipStatusEl.className = "text-emerald-400 font-bold";
+          } else {
+            const missing = Math.max(0.01, Number((200.01 - finalSubtotalWithLink).toFixed(2)));
+            freeShipStatusEl.textContent = waDraftItems.length > 0
+              ? `Falta superar S/ 200 (aprox. S/ ${missing.toFixed(2)})`
+              : "Aplica al superar S/ 200";
+            freeShipStatusEl.className = "text-amber-300";
+          }
+        } else {
+          freeShipRowEl.classList.add("hidden");
+        }
+      }
+
       if (warningEl) {
         if (selectedCoupon && waDraftItems.length > 0 && evalData.couponResult && (!evalData.couponResult.valid || evalData.couponDiscountTotal === 0)) {
           warningEl.textContent = evalData.couponResult.error || "Este cupón no aplica para el pedido actual.";
@@ -2499,7 +2599,8 @@
         }
       }
 
-      if (waDraftItems.length === 0 && !selectedCoupon) {
+      const hasLinkBenefits = freeShip200 || (linkDiscEnabled && linkDiscVal > 0);
+      if (waDraftItems.length === 0 && !selectedCoupon && !hasLinkBenefits) {
         if (urlInput) urlInput.value = "";
         if (msgArea) msgArea.value = "";
         if (previewBtn) previewBtn.href = "tienda.html";
@@ -2515,6 +2616,13 @@
       }
       if (selectedCoupon) {
         params.set("cupon", selectedCoupon);
+      }
+      if (freeShip200) {
+        params.set("link_freeship_200", "1");
+      }
+      if (linkDiscEnabled && linkDiscVal > 0) {
+        params.set("link_disc_type", linkDiscType);
+        params.set("link_disc_val", String(linkDiscVal));
       }
       if (appendMode) {
         params.set("modo", "sumar");
@@ -2538,14 +2646,26 @@
         const couponLine = selectedCoupon && evalData.couponDiscountTotal > 0
           ? `\n🎟️ Código promocional *${selectedCoupon}* ya aplicado (-S/ ${evalData.couponDiscountTotal.toFixed(2)})`
           : "";
+        const linkDiscLine = linkDiscountAmount > 0
+          ? `\n✨ Descuento especial del enlace (${linkDiscType === "percent" ? `${linkDiscVal}%` : `S/ ${linkDiscVal.toFixed(2)}`}): *-S/ ${linkDiscountAmount.toFixed(2)}*`
+          : (linkDiscEnabled && linkDiscVal > 0
+            ? `\n✨ Descuento especial del enlace activo: *${linkDiscType === "percent" ? `${linkDiscVal}% OFF` : `S/ ${linkDiscVal.toFixed(2)} OFF`}*`
+            : "");
+        const freeShipLine = freeShip200
+          ? (qualifiesFreeShip200
+            ? `\n🚚 *Envío GRATIS incluido* (por compra mayor a S/ 200)`
+            : `\n🚚 *Envío GRATIS disponible* en este enlace para compras mayores a S/ 200`)
+          : "";
         const totalLine = waDraftItems.length > 0
-          ? `\nTotal estimado (sin envío): *S/ ${evalData.finalSubtotal.toFixed(2)}*`
+          ? `\nTotal estimado${qualifiesFreeShip200 ? " (con envío gratis)" : " (sin envío)"}: *S/ ${finalSubtotalWithLink.toFixed(2)}*`
           : "";
 
         msgArea.value =
           `${greeting} Te preparé este enlace directo con tu pedido ya cargado en nuestra tienda:\n\n` +
           (itemLines ? `${itemLines}\n` : "") +
           couponLine +
+          linkDiscLine +
+          freeShipLine +
           totalLine +
           `\n\n👉 Ábrelo aquí para elegir tu envío y pagar (Yape/Plin, transferencia o tarjeta):\n${fullUrl}`;
       }

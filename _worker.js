@@ -1,6 +1,7 @@
 import { onRequestPost as createPreference } from "./functions/api/create-preference.js";
 import { onRequestGet as getPaymentStatus } from "./functions/api/payment-status.js";
 import { onRequestGet as getPromotions, onRequestPost as savePromotions } from "./functions/api/promotions.js";
+import { onRequestPost as submitErpOrder } from "./functions/api/submit-erp-order.js";
 import { rewriteProductResponse } from "./functions/_shared/product-seo.js";
 
 var __defProp = Object.defineProperty;
@@ -8,6 +9,13 @@ var __name = (target, value) => __defProp(target, "name", { value, configurable:
 
 // ../.wrangler/tmp/pages-mrGLFx/functionsRoutes-0.6901871082668577.mjs
 var routes = [
+  {
+    routePath: "/api/submit-erp-order",
+    mountPath: "/api",
+    method: "POST",
+    middlewares: [],
+    modules: [submitErpOrder]
+  },
   {
     routePath: "/api/create-preference",
     mountPath: "/api",

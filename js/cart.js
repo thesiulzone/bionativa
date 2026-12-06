@@ -26,6 +26,8 @@ class BionativaCart {
     this.selectedPayment = "yape";
     this.appliedCoupon = null;
     this.pendingUrlCoupon = null;
+    this.linkBenefitsKey = "bionativa_link_benefits_v1";
+    this.linkBenefits = this.loadLinkBenefits();
     try {
       this.appliedCoupon = localStorage.getItem("bionativa_applied_coupon") || null;
     } catch (e) {}
@@ -40,6 +42,38 @@ class BionativaCart {
         this.updateUI();
       });
     }
+  }
+
+  loadLinkBenefits() {
+    try {
+      const raw = localStorage.getItem(this.linkBenefitsKey);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === "object") {
+          return {
+            freeShippingOver200: Boolean(parsed.freeShippingOver200),
+            discountType: parsed.discountType === "percent" || parsed.discountType === "fixed_amount" ? parsed.discountType : null,
+            discountValue: Math.max(0, Number(parsed.discountValue) || 0)
+          };
+        }
+      }
+    } catch (e) {}
+    return { freeShippingOver200: false, discountType: null, discountValue: 0 };
+  }
+
+  saveLinkBenefits(benefits) {
+    this.linkBenefits = {
+      freeShippingOver200: Boolean(benefits?.freeShippingOver200),
+      discountType: benefits?.discountType === "percent" || benefits?.discountType === "fixed_amount" ? benefits.discountType : null,
+      discountValue: Math.max(0, Number(benefits?.discountValue) || 0)
+    };
+    try {
+      if (this.linkBenefits.freeShippingOver200 || (this.linkBenefits.discountType && this.linkBenefits.discountValue > 0)) {
+        localStorage.setItem(this.linkBenefitsKey, JSON.stringify(this.linkBenefits));
+      } else {
+        localStorage.removeItem(this.linkBenefitsKey);
+      }
+    } catch (e) {}
   }
 
   loadCart() {
@@ -86,12 +120,33 @@ class BionativaCart {
     const params = new URLSearchParams(window.location.search);
     const rawItems = params.get("items");
     const rawCoupon = params.get("cupon") || params.get("coupon") || params.get("promo");
+    const rawFreeShip200 = params.get("link_freeship_200");
+    const rawLinkDiscType = params.get("link_disc_type");
+    const rawLinkDiscVal = params.get("link_disc_val");
+    const hasLinkFreeShip = rawFreeShip200 === "1" || rawFreeShip200 === "true";
+    const parsedLinkDiscVal = Math.max(0, Number(rawLinkDiscVal) || 0);
+    const hasLinkGlobalDisc = (rawLinkDiscType === "percent" || rawLinkDiscType === "fixed_amount") && parsedLinkDiscVal > 0;
+    const hasLinkBenefits = hasLinkFreeShip || hasLinkGlobalDisc;
 
-    if (!rawItems && !rawCoupon) return;
+    if (!rawItems && !rawCoupon && !hasLinkBenefits) return;
 
     const mode = (params.get("modo") || "reemplazar").toLowerCase();
     const shouldOpen = params.get("abrir") !== "0";
     let loadedItemsCount = 0;
+
+    if (mode !== "sumar" && (rawItems || hasLinkBenefits)) {
+      this.saveLinkBenefits({ freeShippingOver200: false, discountType: null, discountValue: 0 });
+    }
+
+    if (hasLinkBenefits) {
+      const nextBenefits = mode === "sumar" ? { ...this.linkBenefits } : { freeShippingOver200: false, discountType: null, discountValue: 0 };
+      if (hasLinkFreeShip) nextBenefits.freeShippingOver200 = true;
+      if (hasLinkGlobalDisc) {
+        nextBenefits.discountType = rawLinkDiscType;
+        nextBenefits.discountValue = rawLinkDiscType === "percent" ? Math.min(100, parsedLinkDiscVal) : parsedLinkDiscVal;
+      }
+      this.saveLinkBenefits(nextBenefits);
+    }
 
     if (rawItems && Array.isArray(window.BIONATIVA_PRODUCTS)) {
       const parsedItems = rawItems
@@ -143,19 +198,21 @@ class BionativaCart {
     // Limpiar parámetros de carga de la URL sin recargar la página
     try {
       const cleanParams = new URLSearchParams(window.location.search);
-      ["items", "cupon", "coupon", "promo", "modo", "abrir"].forEach(k => cleanParams.delete(k));
+      ["items", "cupon", "coupon", "promo", "modo", "abrir", "link_freeship_200", "link_disc_type", "link_disc_val"].forEach(k => cleanParams.delete(k));
       const nextSearch = cleanParams.toString();
       const nextUrl = window.location.pathname + (nextSearch ? `?${nextSearch}` : "") + window.location.hash;
       window.history.replaceState({}, document.title, nextUrl);
     } catch (e) {}
 
-    if (loadedItemsCount > 0 || couponApplied) {
-      if (loadedItemsCount > 0 && couponApplied) {
-        this.showToast(`¡Pedido cargado con cupón ${this.appliedCoupon} aplicado!`, "success");
+    if (loadedItemsCount > 0 || couponApplied || hasLinkBenefits) {
+      if (loadedItemsCount > 0 && (couponApplied || hasLinkBenefits)) {
+        this.showToast("¡Pedido cargado con beneficios especiales del enlace!", "success");
       } else if (loadedItemsCount > 0) {
         this.showToast("¡Tu pedido cotizado por WhatsApp ya está cargado en tu bolsa!", "success");
       } else if (couponApplied) {
         this.showToast(`¡Cupón ${this.appliedCoupon} aplicado a tu bolsa!`, "success");
+      } else if (hasLinkBenefits) {
+        this.showToast("¡Beneficios exclusivos del enlace activados en tu bolsa!", "success");
       }
 
       if (shouldOpen) {
@@ -243,23 +300,56 @@ class BionativaCart {
 
   clearCart() {
     this.items = [];
+    this.saveLinkBenefits({ freeShippingOver200: false, discountType: null, discountValue: 0 });
     this.saveCart();
   }
 
   getPromotionEvaluation() {
+    let baseEval;
     if (window.BionativaPromotions && typeof window.BionativaPromotions.evaluateCart === "function") {
-      return window.BionativaPromotions.evaluateCart(this.items, this.appliedCoupon);
+      baseEval = window.BionativaPromotions.evaluateCart(this.items, this.appliedCoupon);
+    } else {
+      const regular = this.items.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+      baseEval = {
+        items: this.items,
+        subtotalRegular: regular,
+        productDiscountTotal: 0,
+        volumeDiscountTotal: 0,
+        comboDiscountTotal: 0,
+        couponDiscountTotal: 0,
+        couponResult: null,
+        totalSavings: 0,
+        finalSubtotal: regular
+      };
     }
-    const regular = this.items.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+
+    let linkDiscountTotal = 0;
+    let linkDiscountLabel = "";
+    const lb = this.linkBenefits || {};
+    if (lb.discountType && lb.discountValue > 0 && baseEval.finalSubtotal > 0) {
+      if (lb.discountType === "percent") {
+        const pct = Math.min(100, Number(lb.discountValue) || 0);
+        linkDiscountTotal = Number((baseEval.finalSubtotal * (pct / 100)).toFixed(2));
+        linkDiscountLabel = `Descuento enlace (${pct}%):`;
+      } else if (lb.discountType === "fixed_amount") {
+        linkDiscountTotal = Number(Math.min(baseEval.finalSubtotal, Number(lb.discountValue) || 0).toFixed(2));
+        linkDiscountLabel = "Descuento enlace:";
+      }
+    }
+
+    const finalSubtotal = Math.max(0, Number((baseEval.finalSubtotal - linkDiscountTotal).toFixed(2)));
+    const totalSavings = Number((baseEval.totalSavings + linkDiscountTotal).toFixed(2));
+    const freeShippingOver200Active = Boolean(lb.freeShippingOver200);
+    const freeShippingOver200Qualified = freeShippingOver200Active && finalSubtotal > 200;
+
     return {
-      items: this.items,
-      subtotalRegular: regular,
-      productDiscountTotal: 0,
-      volumeDiscountTotal: 0,
-      couponDiscountTotal: 0,
-      couponResult: null,
-      totalSavings: 0,
-      finalSubtotal: regular
+      ...baseEval,
+      linkDiscountTotal,
+      linkDiscountLabel,
+      freeShippingOver200Active,
+      freeShippingOver200Qualified,
+      totalSavings,
+      finalSubtotal
     };
   }
 
@@ -350,6 +440,10 @@ class BionativaCart {
   }
 
   getShippingCost() {
+    const evalData = this.getPromotionEvaluation();
+    if (evalData.freeShippingOver200Qualified) {
+      return 0;
+    }
     const shippingOptions = this.getShippingOptions();
     const option = shippingOptions.find(o => o.id === this.selectedShipping);
     return option ? Number(option.price) : 0;
@@ -454,9 +548,45 @@ class BionativaCart {
     }).join("");
 
     // Actualizar valores de totales
+    const linkDiscountRowEl = document.getElementById("cart-drawer-link-discount-row");
+    const linkDiscountLabelEl = document.getElementById("cart-drawer-link-discount-label");
+    const linkDiscountEl = document.getElementById("cart-drawer-link-discount");
+    const freeShipHintEl = document.getElementById("cart-drawer-link-freeship-hint");
+    const currentShippingCost = this.getShippingCost();
+
     if (subtotalEl) subtotalEl.textContent = `S/ ${promoEval.finalSubtotal.toFixed(2)}`;
-    if (shippingEl) shippingEl.textContent = `S/ ${this.getShippingCost().toFixed(2)}`;
+    if (shippingEl) {
+      if (promoEval.freeShippingOver200Qualified) {
+        shippingEl.textContent = "GRATIS (> S/ 200)";
+        shippingEl.className = "font-bold text-emerald-700";
+      } else {
+        shippingEl.textContent = `S/ ${currentShippingCost.toFixed(2)}`;
+        shippingEl.className = "font-bold text-[#B67A52]";
+      }
+    }
     if (totalEl) totalEl.textContent = `S/ ${this.getTotal().toFixed(2)}`;
+
+    if (linkDiscountRowEl && linkDiscountLabelEl && linkDiscountEl) {
+      if (promoEval.linkDiscountTotal > 0) {
+        linkDiscountRowEl.classList.remove("hidden");
+        linkDiscountRowEl.classList.add("flex");
+        linkDiscountLabelEl.textContent = promoEval.linkDiscountLabel || "Descuento enlace:";
+        linkDiscountEl.textContent = `-S/ ${promoEval.linkDiscountTotal.toFixed(2)}`;
+      } else {
+        linkDiscountRowEl.classList.add("hidden");
+        linkDiscountRowEl.classList.remove("flex");
+      }
+    }
+
+    if (freeShipHintEl) {
+      if (promoEval.freeShippingOver200Active && !promoEval.freeShippingOver200Qualified) {
+        const missing = Math.max(0.01, Number((200.01 - promoEval.finalSubtotal).toFixed(2)));
+        freeShipHintEl.textContent = `🚚 Envío gratis disponible en este enlace al superar S/ 200 (te falta aprox. S/ ${missing.toFixed(2)}).`;
+        freeShipHintEl.classList.remove("hidden");
+      } else {
+        freeShipHintEl.classList.add("hidden");
+      }
+    }
 
     // Manejo de desglose de descuentos
     const promoSavings = promoEval.productDiscountTotal + promoEval.volumeDiscountTotal + (promoEval.comboDiscountTotal || 0);
@@ -622,6 +752,10 @@ class BionativaCart {
                 <span>Descuento por Cupón:</span>
                 <span id="cart-drawer-coupon-discount">-S/ 0.00</span>
               </div>
+              <div id="cart-drawer-link-discount-row" class="hidden justify-between text-emerald-700 font-bold">
+                <span id="cart-drawer-link-discount-label">Descuento enlace:</span>
+                <span id="cart-drawer-link-discount">-S/ 0.00</span>
+              </div>
               <div class="flex justify-between">
                 <span>Subtotal neto:</span>
                 <span id="cart-drawer-subtotal" class="font-bold text-[#1E3B2B]">S/ 0.00</span>
@@ -630,6 +764,7 @@ class BionativaCart {
                 <span>Costo de envío:</span>
                 <span id="cart-drawer-shipping" class="font-bold text-[#B67A52]">S/ 12.00</span>
               </div>
+              <div id="cart-drawer-link-freeship-hint" class="hidden text-[11px] text-sky-800 bg-sky-50 border border-sky-200 px-2.5 py-1.5 rounded-lg font-medium"></div>
             </div>
           </div>
         </div>
@@ -930,7 +1065,7 @@ class BionativaCart {
             </div>
             <div class="flex justify-between text-stone-600">
               <span>Costo de Envío:</span>
-              <span id="checkout-shipping-cost-display">S/ ${shippingPrice.toFixed(2)}</span>
+              <span id="checkout-shipping-cost-display">${shippingPrice === 0 ? '<span class="text-emerald-700 font-bold">GRATIS (&gt; S/ 200)</span>' : `S/ ${shippingPrice.toFixed(2)}`}</span>
             </div>
             <div id="checkout-card-fee-row" class="hidden justify-between text-amber-800 font-medium">
               <span>Comisión Mercado Pago (3.99% + IGV):</span>
@@ -1044,8 +1179,13 @@ class BionativaCart {
         this.updateUI();
 
         const currentOption = this.getShippingOptions().find(o => o.id === this.selectedShipping);
+        const updatedShipCost = this.getShippingCost();
         if (shippingNameDisplay && currentOption) shippingNameDisplay.textContent = currentOption.name;
-        if (shippingCostDisplay && currentOption) shippingCostDisplay.textContent = `S/ ${Number(currentOption.price).toFixed(2)}`;
+        if (shippingCostDisplay && currentOption) {
+          shippingCostDisplay.innerHTML = updatedShipCost === 0
+            ? '<span class="text-emerald-700 font-bold">GRATIS (&gt; S/ 200)</span>'
+            : `S/ ${Number(updatedShipCost).toFixed(2)}`;
+        }
 
         syncShippingFields();
         updateTotalsDisplay();
@@ -1139,7 +1279,11 @@ class BionativaCart {
 
       let discountText = "";
       if (totalSavings) {
-        discountText = `🎉 *AHORRO PROMOCIONAL TOTAL:* -S/ ${totalSavings} ${appliedCoupon ? `(Cupón: ${appliedCoupon})` : ""}\n`;
+        const tags = [];
+        if (appliedCoupon) tags.push(`Cupón: ${appliedCoupon}`);
+        if (promoEval.linkDiscountTotal > 0) tags.push(`Descuento enlace: -S/ ${promoEval.linkDiscountTotal.toFixed(2)}`);
+        const tagText = tags.length ? ` (${tags.join(" | ")})` : "";
+        discountText = `🎉 *AHORRO PROMOCIONAL TOTAL:* -S/ ${totalSavings}${tagText}\n`;
       }
 
       const shippingBlockText = isProvince
@@ -1158,7 +1302,7 @@ class BionativaCart {
         `-----------------------------------------\n` +
         (totalSavings ? `💵 *Subtotal Regular:* S/ ${regularSubtotal}\n${discountText}` : "") +
         `💰 *Subtotal Neto:* S/ ${subtotal}\n` +
-        `🚚 *Envío:* ${shipping ? shipping.name : "Coordinado"} (S/ ${shippingCost})\n` +
+        `🚚 *Envío:* ${shipping ? shipping.name : "Coordinado"} (${Number(shippingCost) === 0 ? "GRATIS > S/ 200" : `S/ ${shippingCost}`})\n` +
         `✅ *TOTAL A PAGAR: S/ ${total}*\n` +
         `-----------------------------------------\n` +
         `👤 *DATOS DEL CLIENTE:*\n` +
@@ -1173,6 +1317,42 @@ class BionativaCart {
 
       const waNumber = (window.BIONATIVA_CONFIG && window.BIONATIVA_CONFIG.whatsappNumber) || "51981278458";
       const whatsappURL = `https://wa.me/${waNumber}?text=${encodeURIComponent(message)}`;
+
+      // Registrar pedido automáticamente en ERP MAESTRO
+      try {
+        fetch("/api/submit-erp-order", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          keepalive: true,
+          body: JSON.stringify({
+            paymentMethod: "plin_transfer",
+            status: "Recibido de Web",
+            customer: { phone, fullName: name, docNumber: doc, email },
+            logistics: {
+              mode: isProvince ? "provincia" : "lima",
+              districtOrDest: isProvince ? shippingDetails.destination : city,
+              addressLine: isProvince ? shippingDetails.destinationOffice : address,
+              agency: shippingDetails.agency || "",
+              originOffice: shippingDetails.originOffice || "",
+              destinationOffice: shippingDetails.destinationOffice || "",
+              shippingCost: Number(shippingCost || 0)
+            },
+            items: evalItems.map(item => ({
+              sku: item.sku || item.productId || "",
+              name: item.name,
+              variantName: item.variantName || "",
+              quantity: Number(item.quantity || 1),
+              unitPrice: Number(item.price || 0),
+              discount: 0
+            })),
+            notes: [
+              appliedCoupon ? `Cupón aplicado: ${appliedCoupon}` : "",
+              promoEval.linkDiscountTotal > 0 ? `${promoEval.linkDiscountLabel} -S/ ${promoEval.linkDiscountTotal.toFixed(2)}` : "",
+              promoEval.freeShippingOver200Qualified ? "Envío gratis por enlace (> S/ 200)" : ""
+            ].filter(Boolean).join(" | ")
+          })
+        }).catch(() => {});
+      } catch (e) {}
 
       // Mostramos los datos bancarios y botón para enviar captura a WhatsApp
       this.renderBankTransferDetails(total, whatsappURL);
@@ -1400,6 +1580,7 @@ class BionativaCart {
             })),
             shippingId: this.selectedShipping,
             couponCode: this.appliedCoupon,
+            linkBenefits: this.linkBenefits,
             payer: this.currentCustomerData || {}
           })
         });

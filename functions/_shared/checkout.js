@@ -214,9 +214,22 @@ export function buildCheckout(body, promoConfig = null) {
     }
   }
 
+  // Descuento global exclusivo de enlace (% o importe fijo)
+  const linkBenefits = body?.linkBenefits && typeof body.linkBenefits === "object" ? body.linkBenefits : {};
+  const linkDiscType = linkBenefits.discountType;
+  const linkDiscVal = Math.max(0, Number(linkBenefits.discountValue) || 0);
+  if ((linkDiscType === "percent" || linkDiscType === "fixed_amount") && linkDiscVal > 0 && subtotal > 0) {
+    const linkDiscount = linkDiscType === "percent"
+      ? money(subtotal * (Math.min(100, linkDiscVal) / 100))
+      : money(Math.min(subtotal, linkDiscVal));
+    subtotal = money(Math.max(0, subtotal - linkDiscount));
+  }
+
   const shipping = SHIPPING[body.shippingId];
   if (!shipping) throw new Error("Selecciona una opción de envío válida.");
-  const cardFee = money((subtotal + shipping.price) * 0.0471);
+  const freeShippingUnlocked = Boolean(linkBenefits.freeShippingOver200) && subtotal > 200;
+  const shippingCost = freeShippingUnlocked ? 0 : shipping.price;
+  const cardFee = money((subtotal + shippingCost) * 0.0471);
   const allocationBase = useRegularAllocation ? subtotalRegular : items.reduce((sum, entry) => sum + entry.lineTotal, 0);
   const finalItems = items.map(item => ({
     id: item.id,
@@ -227,12 +240,13 @@ export function buildCheckout(body, promoConfig = null) {
   }));
   const allocatedProducts = money(finalItems.reduce((sum, item) => sum + item.unit_price, 0));
   if (subtotal > 0 && allocatedProducts !== subtotal) finalItems[0].unit_price = money(finalItems[0].unit_price + subtotal - allocatedProducts);
-  if (shipping.price > 0) finalItems.push({ id: `envio-${body.shippingId}`, title: `Envío: ${shipping.name}`, quantity: 1, currency_id: "PEN", unit_price: shipping.price });
+  if (shippingCost > 0) finalItems.push({ id: `envio-${body.shippingId}`, title: `Envío: ${shipping.name}`, quantity: 1, currency_id: "PEN", unit_price: shippingCost });
   if (cardFee > 0) finalItems.push({ id: "recargo-tarjeta-mp", title: "Comisión pasarela tarjeta (3.99% + IGV)", quantity: 1, currency_id: "PEN", unit_price: cardFee });
 
   return {
     items: finalItems,
-    total: money(subtotal + shipping.price + cardFee),
+    shippingCost,
+    total: money(subtotal + shippingCost + cardFee),
     couponApplied,
     externalReference: `BN-${crypto.randomUUID()}`
   };

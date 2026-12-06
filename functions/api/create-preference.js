@@ -1,6 +1,7 @@
 import { buildCheckout } from "../_shared/checkout.js";
+import { forwardOrderToErp } from "../_shared/erp-webhook.js";
 
-export async function onRequestPost({ request, env }) {
+export async function onRequestPost({ request, env, waitUntil }) {
   const accessToken = env?.MP_ACCESS_TOKEN;
   if (!accessToken || accessToken === "TU_ACCESS_TOKEN_AQUI") {
     return Response.json({ error: "Mercado Pago no está configurado en el servidor." }, { status: 503 });
@@ -103,6 +104,41 @@ export async function onRequestPost({ request, env }) {
       if (emailKey) writes.push(env.PROMOTIONS_KV.put(emailKey, nowIso, { expirationTtl: 60 * 60 * 24 * 30 }));
       if (ipKey) writes.push(env.PROMOTIONS_KV.put(ipKey, JSON.stringify({ count: ipUsageCount + 1, lastAt: nowIso }), { expirationTtl: 60 * 60 * 24 }));
       await Promise.allSettled(writes);
+    }
+
+    // Enviar pedido automáticamente a ERP MAESTRO
+    const erpPromise = forwardOrderToErp(env, {
+      webOrderCode: checkout.externalReference,
+      paymentMethod: "mercadopago",
+      status: "Recibido de Web",
+      customer: {
+        phone: body.payer?.phone || "",
+        fullName: body.payer?.name || "Cliente Web",
+        docNumber: body.payer?.doc || "",
+        email: body.payer?.email || ""
+      },
+      logistics: {
+        mode: isProvince ? "provincia" : "lima",
+        districtOrDest: isProvince ? (shippingDetails.destination || "") : (body.payer?.city || ""),
+        addressLine: formattedAddress,
+        agency: shippingDetails.agency || "",
+        originOffice: shippingDetails.originOffice || "",
+        destinationOffice: shippingDetails.destinationOffice || "",
+        shippingCost: Number(checkout.shippingCost || 0)
+      },
+      items: (checkout.items || []).map(it => ({
+        sku: it.id || "",
+        name: it.title || "Producto BioNativa",
+        variantName: "",
+        quantity: Number(it.quantity || 1),
+        unitPrice: Number(it.unit_price || 0),
+        discount: 0
+      }))
+    }).catch(() => null);
+    if (typeof waitUntil === "function") {
+      waitUntil(erpPromise);
+    } else {
+      await erpPromise;
     }
 
     return Response.json({ id: preferenceData.id, init_point: preferenceData.init_point, total: checkout.total });
