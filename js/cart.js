@@ -552,7 +552,12 @@ class BionativaCart {
     const linkDiscountLabelEl = document.getElementById("cart-drawer-link-discount-label");
     const linkDiscountEl = document.getElementById("cart-drawer-link-discount");
     const freeShipHintEl = document.getElementById("cart-drawer-link-freeship-hint");
+    const provinciaNoteEl = document.getElementById("cart-drawer-provincia-note");
     const currentShippingCost = this.getShippingCost();
+
+    if (provinciaNoteEl) {
+      provinciaNoteEl.classList.toggle("hidden", !this.isProvinceShipping());
+    }
 
     if (subtotalEl) subtotalEl.textContent = `S/ ${promoEval.finalSubtotal.toFixed(2)}`;
     if (shippingEl) {
@@ -733,6 +738,9 @@ class BionativaCart {
                   </option>
                 `).join("")}
               </select>
+              <div id="cart-drawer-provincia-note" class="hidden mt-2 text-[11px] leading-relaxed text-amber-900 bg-amber-50 border border-amber-200 px-3 py-2 rounded-lg">
+                <strong>Importante:</strong> Los S/ 14.00 cubren únicamente el traslado a la agencia que elijas, el embalaje (cartón, <em>stretch film</em> y rotulado) y la gestión de entrega en agencia. El flete interprovincial varía según agencia de origen/destino, volumen y peso del paquete.
+              </div>
             </div>
 
             <!-- Banner de Ahorro Destacado -->
@@ -976,6 +984,11 @@ class BionativaCart {
               <span class="text-[10px] font-semibold text-[#B67A52] bg-white px-2 py-0.5 rounded-full border border-[#E8E2D8]">Recojo con DNI</span>
             </div>
 
+            <div class="bg-amber-50/90 border border-amber-200 rounded-lg p-2.5 text-[11px] text-amber-950 leading-relaxed space-y-1">
+              <p><strong>Alcance de los S/ 14.00:</strong> Cubren únicamente el traslado desde nuestras instalaciones hacia la agencia elegida, gastos de embalaje (cartón, <em>stretch film</em> y etiquetado de rotulado) y la gestión de entrega en agencia.</p>
+              <p>El flete interprovincial no tiene tarifa fija: varía según la agencia de origen y destino, el volumen y el peso del paquete (<a href="terminos-y-privacidad#condiciones-compra-envios" target="_blank" class="underline font-semibold text-[#1E3B2B]">ver términos</a>).</p>
+            </div>
+
             <div>
               <label for="prov-agency" class="block font-semibold text-stone-700 mb-1">Empresa o Agencia de Transportes *</label>
               <select id="prov-agency" ${isProvince ? "required" : ""} class="w-full bg-white border border-stone-300 rounded-lg p-2.5 text-sm focus:border-[#1E3B2B] focus:ring-1 focus:ring-[#1E3B2B]">
@@ -1082,6 +1095,16 @@ class BionativaCart {
                 </span>
               </div>
             ` : ''}
+          </div>
+
+          <!-- Aceptación Obligatoria de Términos y Políticas de Envío -->
+          <div id="checkout-terms-box" class="bg-white p-3 rounded-xl border border-[#E8E2D8]">
+            <label for="checkout-terms-accept" class="flex items-start gap-2.5 cursor-pointer text-[11px] text-stone-700 leading-relaxed">
+              <input type="checkbox" id="checkout-terms-accept" required class="mt-0.5 h-4 w-4 rounded border-stone-300 text-[#1E3B2B] focus:ring-[#1E3B2B] flex-shrink-0 cursor-pointer" />
+              <span>
+                He leído y acepto los <a href="terminos-y-privacidad" target="_blank" rel="noopener noreferrer" class="font-bold text-[#1E3B2B] underline hover:text-[#B67A52]">Términos y Condiciones</a> y las <a href="envios-y-cobertura" target="_blank" rel="noopener noreferrer" class="font-bold text-[#1E3B2B] underline hover:text-[#B67A52]">Políticas de Envío</a>. Entiendo que, en envíos a provincia, los S/ 14.00 cubren únicamente el traslado a la agencia elegida, embalaje y gestión de despacho, y que el flete interprovincial varía según agencia, volumen y peso. *
+              </span>
+            </label>
           </div>
 
           <div class="pt-2">
@@ -1208,6 +1231,15 @@ class BionativaCart {
 
   submitOrder(e) {
     e.preventDefault();
+    const termsCheckbox = document.getElementById("checkout-terms-accept");
+    if (!termsCheckbox || !termsCheckbox.checked) {
+      alert("Debes aceptar los Términos y Condiciones y las Políticas de Envío para continuar.");
+      if (termsCheckbox) termsCheckbox.focus();
+      return;
+    }
+
+    const acceptedTermsAt = new Date().toISOString();
+    const termsVersion = "2026-12";
     const name = document.getElementById("cust-name").value.trim();
     const doc = document.getElementById("cust-doc").value.trim();
     const phone = document.getElementById("cust-phone").value.trim();
@@ -1312,6 +1344,7 @@ class BionativaCart {
         (email ? `• *Correo:* ${email}\n` : "") +
         shippingBlockText +
         `• *Forma de Pago:* Yape / Transferencia\n` +
+        `☑️ *Términos y condiciones de envío aceptados por el cliente.*\n` +
         `-----------------------------------------\n` +
         `Por favor, indíquenme los pasos para concretar la entrega. ¡Muchas gracias!`;
 
@@ -1348,17 +1381,29 @@ class BionativaCart {
             notes: [
               appliedCoupon ? `Cupón aplicado: ${appliedCoupon}` : "",
               promoEval.linkDiscountTotal > 0 ? `${promoEval.linkDiscountLabel} -S/ ${promoEval.linkDiscountTotal.toFixed(2)}` : "",
-              promoEval.freeShippingOver200Qualified ? "Envío gratis por enlace (> S/ 200)" : ""
+              promoEval.freeShippingOver200Qualified ? "Envío gratis por enlace (> S/ 200)" : "",
+              `Términos aceptados: v${termsVersion} (${acceptedTermsAt})`
             ].filter(Boolean).join(" | ")
           })
         }).catch(() => {});
       } catch (e) {}
 
       // Mostramos los datos bancarios y botón para enviar captura a WhatsApp
-      this.renderBankTransferDetails(total, whatsappURL);
+      this.renderBankTransferDetails(total, whatsappURL, isProvince);
       return;
     } else if (payMethod === "card") {
-      this.currentCustomerData = { name, doc, phone, email, city, address, shippingDetails };
+      this.currentCustomerData = {
+        name,
+        doc,
+        phone,
+        email,
+        city,
+        address,
+        shippingDetails,
+        acceptedTerms: true,
+        acceptedTermsAt,
+        termsVersion
+      };
       const cfg = window.PAYMENT_CONFIG?.mercadopago || {};
       const feePercent = (cfg.cardFeeEnabled ? cfg.cardFeePercentage : 0) || 0;
       const baseNum = Number(total);
@@ -1368,7 +1413,7 @@ class BionativaCart {
     }
   }
 
-  renderBankTransferDetails(total, whatsappURL) {
+  renderBankTransferDetails(total, whatsappURL, isProvince = false) {
     const content = document.getElementById("checkout-modal-content");
     content.innerHTML = `
       <div class="text-center space-y-4 py-2">
@@ -1487,6 +1532,12 @@ class BionativaCart {
           <p>Pedidos hasta las <strong>10:50 a.m.</strong> se atienden hoy (<strong>2:00 p.m. – 8:00 p.m.</strong> según ruta); posteriores pasan al día siguiente. Te llamaremos antes de entregar.</p>
         </div>
 
+        ${isProvince ? `
+        <div class="bg-amber-50 border border-amber-200 rounded-xl p-3 text-left text-[11px] text-amber-950 leading-relaxed">
+          <strong>Recordatorio de envío a provincia:</strong> El monto de S/ 14.00 incluido en tu pedido cubre únicamente el traslado hacia la agencia elegida, el embalaje y la gestión de despacho. El flete interprovincial se abona según tarifa de la agencia (origen, destino, volumen y peso).
+        </div>
+        ` : ""}
+
         <p class="text-[11px] text-stone-500 leading-tight">Al realizar tu pago, haz clic en el siguiente botón para enviar el comprobante y coordinar el despacho inmediato por WhatsApp:</p>
 
         <a href="${whatsappURL}" target="_blank" onclick="window.cart.clearCart(); window.cart.closeCheckoutModal();" class="inline-flex items-center justify-center gap-2 w-full bg-[#25D366] hover:bg-[#20ba59] text-white font-bold py-3.5 px-4 rounded-xl text-sm shadow-md transition transform active:scale-[0.98]">
@@ -1581,6 +1632,9 @@ class BionativaCart {
             shippingId: this.selectedShipping,
             couponCode: this.appliedCoupon,
             linkBenefits: this.linkBenefits,
+            acceptedTerms: Boolean(this.currentCustomerData?.acceptedTerms),
+            acceptedTermsAt: this.currentCustomerData?.acceptedTermsAt || new Date().toISOString(),
+            termsVersion: this.currentCustomerData?.termsVersion || "2026-12",
             payer: this.currentCustomerData || {}
           })
         });

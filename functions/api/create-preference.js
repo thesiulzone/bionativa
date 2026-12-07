@@ -9,6 +9,14 @@ export async function onRequestPost({ request, env, waitUntil }) {
 
   try {
     const body = await request.json();
+    if (body.acceptedTerms !== true) {
+      return Response.json(
+        { error: "Debes aceptar los Términos y Condiciones y Políticas de Envío antes de continuar." },
+        { status: 400 }
+      );
+    }
+    const termsVersion = String(body.termsVersion || "2026-12").slice(0, 20);
+    const termsAcceptedAt = String(body.acceptedTermsAt || new Date().toISOString()).slice(0, 40);
     let kvConfig = null;
     if (env?.PROMOTIONS_KV) {
       try {
@@ -80,7 +88,10 @@ export async function onRequestPost({ request, env, waitUntil }) {
         agency: String(shippingDetails.agency || "").slice(0, 80),
         destination: String(shippingDetails.destination || "").slice(0, 120),
         origin_office: String(shippingDetails.originOffice || "").slice(0, 150),
-        destination_office: String(shippingDetails.destinationOffice || "").slice(0, 150)
+        destination_office: String(shippingDetails.destinationOffice || "").slice(0, 150),
+        terms_accepted: "true",
+        terms_version: termsVersion,
+        terms_accepted_at: termsAcceptedAt
       },
       back_urls: { success: `${origin}/pago-resultado.html`, failure: `${origin}/pago-resultado.html`, pending: `${origin}/pago-resultado.html` },
       auto_return: "approved",
@@ -133,7 +144,8 @@ export async function onRequestPost({ request, env, waitUntil }) {
         quantity: Number(it.quantity || 1),
         unitPrice: Number(it.unit_price || 0),
         discount: 0
-      }))
+      })),
+      notes: `Términos aceptados: v${termsVersion} (${termsAcceptedAt})`
     }).catch(() => null);
     if (typeof waitUntil === "function") {
       waitUntil(erpPromise);
