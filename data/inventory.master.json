@@ -36,34 +36,34 @@
     "productId": "proteina-suero-leche-80",
     "variantId": "bolsa-1kg",
     "warehouse": "lima-principal",
-    "stockAvailable": 25,
+    "stockAvailable": 0,
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
     "activeLotId": "BN-WPC-2026-01",
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "updatedAt": "2026-12-10T17:25:00-05:00"
   },
   "BIO-WPC-POT-1K": {
     "productId": "proteina-suero-leche-80",
     "variantId": "pote-1kg",
     "warehouse": "lima-principal",
-    "stockAvailable": 25,
+    "stockAvailable": 0,
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
     "activeLotId": "BN-WPC-2026-01",
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "updatedAt": "2026-12-10T17:25:00-05:00"
   },
   "BIO-WPC-IND-20K": {
     "productId": "proteina-suero-leche-80",
     "variantId": "saco-20kg",
     "warehouse": "lima-principal",
-    "stockAvailable": 25,
+    "stockAvailable": 0,
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
     "activeLotId": "BN-WPC-2026-01",
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "updatedAt": "2026-12-10T17:25:00-05:00"
   },
   "BIO-GLU-BOL-1K": {
     "productId": "glutamina-pura",
@@ -153,16 +153,27 @@
     "activeLotId": "BN-SOY-2026-01",
     "updatedAt": "2026-11-26T22:15:00-05:00"
   },
-  "BIO-SOY-IND-25K": {
+  "BIO-SOY-BOL-5K": {
     "productId": "proteina-soya-vegetal",
-    "variantId": "saco-25kg",
+    "variantId": "bolsa-5kg",
     "warehouse": "lima-principal",
     "stockAvailable": 25,
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
     "activeLotId": "BN-SOY-2026-01",
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "updatedAt": "2026-12-10T17:25:00-05:00"
+  },
+  "BIO-SOY-IND-20K": {
+    "productId": "proteina-soya-vegetal",
+    "variantId": "saco-20kg",
+    "warehouse": "lima-principal",
+    "stockAvailable": 25,
+    "stockReserved": 0,
+    "minStockAlert": 5,
+    "allowBackorder": false,
+    "activeLotId": "BN-SOY-2026-01",
+    "updatedAt": "2026-12-10T17:25:00-05:00"
   },
   "BIO-COL-BOL-1K": {
     "productId": "colageno-hidrolizado",

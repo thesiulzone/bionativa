@@ -598,8 +598,8 @@
     "coaRequired": true,
     "coaCertified": true,
     "coaPurity": "90% Proteína Vegetal Aislada",
-    "regularPrice": 47.9,
-    "discountBadge": "-17% WEB",
+    "regularPrice": 74.9,
+    "discountBadge": "-16% WEB",
     "highlightBadge": "🌱 90% AISLADO VEGANO",
     "description": "Proteína vegetal pura extraída de soya no transgénica. Contiene todos los 9 aminoácidos esenciales, con altísimo contenido de glutamina y arginina natural. Textura suave ideal para batidos y repostería fitness.",
     "benefits": [
@@ -662,11 +662,12 @@
         "image": "img/products/proteina-soya-vegetal-bolsa-1kg.jpg",
         "pricing": {
           "currency": "PEN",
-          "regularPrice": 47.9,
-          "webPrice": 39.9,
-          "wholesalePrice": null,
+          "costPrice": 37.5,
+          "regularPrice": 74.9,
+          "webPrice": 62.9,
+          "wholesalePrice": 52.9,
           "igvIncluded": true,
-          "updatedAt": "2026-11-27"
+          "updatedAt": "2026-12-10"
         }
       },
       {
@@ -683,32 +684,56 @@
         "image": "img/products/proteina-soya-vegetal-pote-1kg.jpg",
         "pricing": {
           "currency": "PEN",
+          "costPrice": 37.5,
           "regularPrice": null,
-          "webPrice": 47.9,
-          "wholesalePrice": null,
+          "webPrice": 74.9,
+          "wholesalePrice": 52.9,
           "igvIncluded": true,
-          "updatedAt": "2026-11-27"
+          "updatedAt": "2026-12-10"
         }
       },
       {
-        "id": "saco-25kg",
-        "sku": "BIO-SOY-IND-25K",
-        "name": "Saco Industrial 25 kg (Mayorista / Granel)",
-        "weight": "25 kg",
+        "id": "bolsa-5kg",
+        "sku": "BIO-SOY-BOL-5K",
+        "name": "Bolsa de Polietileno 5 kg",
+        "weight": "5 kg",
+        "packagingType": "bolsa",
+        "format": "Bolsa Polietileno Sellada (Formato Familiar / Gym)",
+        "netWeightGrams": 5000,
+        "netVolumeMl": null,
+        "isBulk": false,
+        "active": true,
+        "image": "img/products/proteina-soya-vegetal-bolsa-1kg.jpg",
+        "pricing": {
+          "currency": "PEN",
+          "costPrice": 162.5,
+          "regularPrice": 314.9,
+          "webPrice": 270.9,
+          "wholesalePrice": 229.9,
+          "igvIncluded": true,
+          "updatedAt": "2026-12-10"
+        }
+      },
+      {
+        "id": "saco-20kg",
+        "sku": "BIO-SOY-IND-20K",
+        "name": "Saco Industrial 20 kg (Mayorista / Granel)",
+        "weight": "20 kg",
         "packagingType": "industrial-saco",
         "format": "Saco Kraft Multicapa de Alta Resistencia",
-        "netWeightGrams": 25000,
+        "netWeightGrams": 20000,
         "netVolumeMl": null,
         "isBulk": true,
         "active": true,
         "image": "img/products/industrial/proteina-soya-vegetal-20kg.jpg",
         "pricing": {
           "currency": "PEN",
-          "regularPrice": null,
-          "webPrice": 900,
-          "wholesalePrice": null,
+          "costPrice": 459.9,
+          "regularPrice": 769.9,
+          "webPrice": 649.9,
+          "wholesalePrice": 649.9,
           "igvIncluded": true,
-          "updatedAt": "2026-11-26"
+          "updatedAt": "2026-12-10"
         }
       }
     ],

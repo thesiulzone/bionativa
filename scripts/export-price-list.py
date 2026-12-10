@@ -21,7 +21,7 @@ REAL_UNIT_COSTS = {
     "proteina-suero-leche-80": 94.00,
     "glutamina-pura": 49.00,
     "arginina-pura": 41.00,
-    "proteina-soya-vegetal": 25.00,
+    "proteina-soya-vegetal": 37.50,
     "colageno-hidrolizado": 40.00,
     "glucosamina-sulfato": 43.00,
     "ascorbato-de-sodio": 70.00,
@@ -67,7 +67,13 @@ def main():
             unit_cost = REAL_UNIT_COSTS.get(p["id"], round(bolsa_price / 1.40, 2))
             for v in vs:
                 kg = (v.get("netWeightGrams") or 1000) / 1000.0
-                cost_total = round(unit_cost * kg, 2)
+                explicit_cost = v["pricing"].get("costPrice")
+                if explicit_cost is not None:
+                    cost_total = round(float(explicit_cost), 2)
+                    variant_unit_cost = round(cost_total / kg, 2)
+                else:
+                    variant_unit_cost = unit_cost
+                    cost_total = round(unit_cost * kg, 2)
                 reg_price = v["pricing"].get("regularPrice")
                 web_price = float(v["pricing"]["webPrice"])
                 pkg = v.get("packagingType", "")
@@ -85,7 +91,7 @@ def main():
                     "categoria": p["categoryName"],
                     "presentacion": v["name"],
                     "kg": kg,
-                    "costo_unit": unit_cost,
+                    "costo_unit": variant_unit_cost,
                     "costo_total": cost_total,
                     "reg_price": float(reg_price) if reg_price is not None else None,
                     "web_price": web_price,

@@ -171,7 +171,7 @@ const BIONATIVA_PRODUCTS = [
         "sku": "BIO-WPC-BOL-1K",
         "image": "img/products/proteina-suero-leche-80-bolsa-1kg.jpg",
         "weightGrams": 1000,
-        "stockStatus": "in_stock",
+        "stockStatus": "out_of_stock",
         "activeLotId": "BN-WPC-2026-01"
       },
       {
@@ -185,7 +185,7 @@ const BIONATIVA_PRODUCTS = [
         "image": "img/products/industrial/proteina-suero-leche-80-20kg.jpg",
         "isBulk": true,
         "weightGrams": 20000,
-        "stockStatus": "in_stock",
+        "stockStatus": "out_of_stock",
         "activeLotId": "BN-WPC-2026-01"
       }
     ],
@@ -504,8 +504,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 39.9,
-        "regularPrice": 47.9,
+        "price": 62.9,
+        "regularPrice": 74.9,
         "weight": "1 kg",
         "format": "Bolsa Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -516,21 +516,36 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-SOY-2026-01"
       },
       {
-        "id": "saco-25kg",
-        "name": "Saco Industrial 25 kg (Mayorista / Granel)",
-        "price": 900,
-        "weight": "25 kg",
+        "id": "bolsa-5kg",
+        "name": "Bolsa de Polietileno 5 kg",
+        "price": 270.9,
+        "regularPrice": 314.9,
+        "weight": "5 kg",
+        "format": "Bolsa Polietileno Sellada (Formato Familiar / Gym)",
+        "packagingType": "bolsa",
+        "sku": "BIO-SOY-BOL-5K",
+        "image": "img/products/proteina-soya-vegetal-bolsa-1kg.jpg",
+        "weightGrams": 5000,
+        "stockStatus": "in_stock",
+        "activeLotId": "BN-SOY-2026-01"
+      },
+      {
+        "id": "saco-20kg",
+        "name": "Saco Industrial 20 kg (Mayorista / Granel)",
+        "price": 649.9,
+        "regularPrice": 769.9,
+        "weight": "20 kg",
         "format": "Saco Kraft Multicapa de Alta Resistencia",
         "packagingType": "industrial-saco",
-        "sku": "BIO-SOY-IND-25K",
+        "sku": "BIO-SOY-IND-20K",
         "image": "img/products/industrial/proteina-soya-vegetal-20kg.jpg",
         "isBulk": true,
-        "weightGrams": 25000,
+        "weightGrams": 20000,
         "stockStatus": "in_stock",
         "activeLotId": "BN-SOY-2026-01"
       }
     ],
-    "price": 39.9,
+    "price": 62.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana No-GMO",
     "coaRequired": true,
@@ -545,8 +560,8 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "HPLC / USP",
       "coaPdf": "docs/coa/coa-proteina-soya.pdf"
     },
-    "regularPrice": 47.9,
-    "discountBadge": "-17% WEB",
+    "regularPrice": 74.9,
+    "discountBadge": "-16% WEB",
     "highlightBadge": "🌱 90% AISLADO VEGANO",
     "description": "Proteína vegetal pura extraída de soya no transgénica. Contiene todos los 9 aminoácidos esenciales, con altísimo contenido de glutamina y arginina natural. Textura suave ideal para batidos y repostería fitness.",
     "benefits": [

@@ -80,7 +80,7 @@
       "description": "Concentrado de proteína de suero de leche (WPC 80) obtenido por ultrafiltración a baja temperatura. Conserva todas las fracciones bioactivas (inmunoglobulinas, lactoferrina) con un perfil completo de aminoácidos esenciales y BCAAs naturales.",
       "link": "https://bionativalab.com/producto?id=proteina-suero-leche-80",
       "imageLink": "https://bionativalab.com/img/products/proteina-suero-leche-80-bolsa-1kg.jpg",
-      "availability": "IN_STOCK",
+      "availability": "OUT_OF_STOCK",
       "condition": "NEW",
       "brand": "BioNativa LAB",
       "mpn": "BIO-WPC-BOL-1K",
@@ -118,7 +118,7 @@
       "description": "Concentrado de proteína de suero de leche (WPC 80) obtenido por ultrafiltración a baja temperatura. Conserva todas las fracciones bioactivas (inmunoglobulinas, lactoferrina) con un perfil completo de aminoácidos esenciales y BCAAs naturales.",
       "link": "https://bionativalab.com/producto?id=proteina-suero-leche-80",
       "imageLink": "https://bionativalab.com/img/products/industrial/proteina-suero-leche-80-20kg.jpg",
-      "availability": "IN_STOCK",
+      "availability": "OUT_OF_STOCK",
       "condition": "NEW",
       "brand": "BioNativa LAB",
       "mpn": "BIO-WPC-IND-20K",
@@ -302,11 +302,11 @@
       "mpn": "BIO-SOY-BOL-1K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "47900000",
+        "amountMicros": "74900000",
         "currencyCode": "PEN"
       },
       "salePrice": {
-        "amountMicros": "39900000",
+        "amountMicros": "62900000",
         "currencyCode": "PEN"
       },
       "itemGroupId": "BIO-SOY",
@@ -328,23 +328,65 @@
   {
     "contentLanguage": "es",
     "feedLabel": "PE",
-    "offerId": "BIO-SOY-IND-25K",
+    "offerId": "BIO-SOY-BOL-5K",
     "productAttributes": {
-      "title": "Aislado de Proteína de Soya 90% No-GMO - Saco Industrial 25 kg (Mayorista / Granel)",
+      "title": "Aislado de Proteína de Soya 90% No-GMO - Bolsa de Polietileno 5 kg",
+      "description": "Proteína vegetal pura extraída de soya no transgénica. Contiene todos los 9 aminoácidos esenciales, con altísimo contenido de glutamina y arginina natural. Textura suave ideal para batidos y repostería fitness.",
+      "link": "https://bionativalab.com/producto?id=proteina-soya-vegetal",
+      "imageLink": "https://bionativalab.com/img/products/proteina-soya-vegetal-bolsa-1kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-SOY-BOL-5K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "314900000",
+        "currencyCode": "PEN"
+      },
+      "salePrice": {
+        "amountMicros": "270900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-SOY",
+      "size": "5 kg",
+      "productTypes": [
+        "Fuerza y Rendimiento Deportivo"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-SOY-IND-20K",
+    "productAttributes": {
+      "title": "Aislado de Proteína de Soya 90% No-GMO - Saco Industrial 20 kg (Mayorista / Granel)",
       "description": "Proteína vegetal pura extraída de soya no transgénica. Contiene todos los 9 aminoácidos esenciales, con altísimo contenido de glutamina y arginina natural. Textura suave ideal para batidos y repostería fitness.",
       "link": "https://bionativalab.com/producto?id=proteina-soya-vegetal",
       "imageLink": "https://bionativalab.com/img/products/industrial/proteina-soya-vegetal-20kg.jpg",
       "availability": "IN_STOCK",
       "condition": "NEW",
       "brand": "BioNativa LAB",
-      "mpn": "BIO-SOY-IND-25K",
+      "mpn": "BIO-SOY-IND-20K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "900000000",
+        "amountMicros": "769900000",
+        "currencyCode": "PEN"
+      },
+      "salePrice": {
+        "amountMicros": "649900000",
         "currencyCode": "PEN"
       },
       "itemGroupId": "BIO-SOY",
-      "size": "25 kg",
+      "size": "20 kg",
       "productTypes": [
         "Fuerza y Rendimiento Deportivo"
       ],
