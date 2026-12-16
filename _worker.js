@@ -2,6 +2,7 @@ import { onRequestPost as createPreference } from "./functions/api/create-prefer
 import { onRequestGet as getPaymentStatus } from "./functions/api/payment-status.js";
 import { onRequestGet as getPromotions, onRequestPost as savePromotions } from "./functions/api/promotions.js";
 import { onRequestPost as submitErpOrder } from "./functions/api/submit-erp-order.js";
+import { onRequestPost as trackTiktokEvents } from "./functions/api/tiktok-events.js";
 import { rewriteProductResponse } from "./functions/_shared/product-seo.js";
 
 var __defProp = Object.defineProperty;
@@ -43,6 +44,13 @@ var routes = [
     method: "POST",
     middlewares: [],
     modules: [savePromotions]
+  },
+  {
+    routePath: "/api/tiktok-events",
+    mountPath: "/api",
+    method: "POST",
+    middlewares: [],
+    modules: [trackTiktokEvents]
   }
 ];
 

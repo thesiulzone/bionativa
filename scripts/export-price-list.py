@@ -25,7 +25,7 @@ REAL_UNIT_COSTS = {
     "colageno-hidrolizado": 40.00,
     "glucosamina-sulfato": 43.00,
     "ascorbato-de-sodio": 70.00,
-    "espirulina-pura": 65.00,
+    "espirulina-pura": 80.00,
     "te-verde-extracto": 139.00,
     "citrato-de-magnesio": 16.00,
     "glicinato-de-magnesio": 35.00,
@@ -36,6 +36,7 @@ REAL_UNIT_COSTS = {
     "sulfato-de-condroitina": 103.57,
     "l-carnitina-base": 55.71,
     "stevia-pura": 114.29,
+    "eritritol": 49.90,
 }
 
 
@@ -61,6 +62,8 @@ def main():
 
     bn_rows = []
     for p in catalog:
+        if p.get("active") is False:
+            continue
         if p.get("brand") == "bionativa-lab":
             vs = p["variants"]
             bolsa_price = float(vs[0]["pricing"]["webPrice"])
@@ -100,6 +103,8 @@ def main():
     pf_rows = []
     idx = 0
     for p in catalog:
+        if p.get("active") is False:
+            continue
         if p.get("brand") == "profit-pharma":
             for v in p.get("variants", []):
                 src = pf_costs[idx]

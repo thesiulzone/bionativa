@@ -632,11 +632,11 @@
       "mpn": "BIO-ESP-BOL-1K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "105000000",
+        "amountMicros": "139900000",
         "currencyCode": "PEN"
       },
       "salePrice": {
-        "amountMicros": "91000000",
+        "amountMicros": "119900000",
         "currencyCode": "PEN"
       },
       "itemGroupId": "BIO-ESP",
@@ -670,7 +670,7 @@
       "mpn": "BIO-ESP-IND-25K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "2000000000",
+        "amountMicros": "2849900000",
         "currencyCode": "PEN"
       },
       "itemGroupId": "BIO-ESP",
@@ -1336,22 +1336,26 @@
   {
     "contentLanguage": "es",
     "feedLabel": "PE",
-    "offerId": "BIO-STE-BOL-1K",
+    "offerId": "BIO-ERI-BOL-1K",
     "productAttributes": {
-      "title": "Extracto de Stevia Pura Rebaudiana (Glucósidos de Esteviol) - Bolsa de Polietileno 1 kg",
-      "description": "Edulcorante natural de altísima potencia extraído de hojas de Stevia Rebaudiana. Con un poder endulzante hasta 300 veces superior a la sacarosa tradicional, sin calorías, sin impacto en el índice glucémico ni sabor residual amargo.",
-      "link": "https://bionativalab.com/producto?id=stevia-pura",
-      "imageLink": "https://bionativalab.com/img/products/stevia-pura-bolsa-1kg.jpg",
+      "title": "Eritritol 100% Puro (Grado Alimenticio) - Bolsa de Polietileno 1 kg",
+      "description": "El eritritol es un endulzante natural del grupo de los polioles (C₄H₁₀O₄). Endulza cerca del 70 % de lo que endulza el azúcar, aporta prácticamente cero calorías y no eleva la glucosa ni la insulina, por eso es el favorito de quienes llevan dieta keto o controlan el azúcar. A diferencia de otros polioles, el cuerpo lo absorbe y lo elimina casi sin fermentar, así que causa muchas menos molestias digestivas.",
+      "link": "https://bionativalab.com/producto?id=eritritol",
+      "imageLink": "https://bionativalab.com/img/products/eritritol-bolsa-1kg.jpg",
       "availability": "IN_STOCK",
       "condition": "NEW",
       "brand": "BioNativa LAB",
-      "mpn": "BIO-STE-BOL-1K",
+      "mpn": "BIO-ERI-BOL-1K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "160000000",
+        "amountMicros": "99900000",
         "currencyCode": "PEN"
       },
-      "itemGroupId": "BIO-STE",
+      "salePrice": {
+        "amountMicros": "84900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-ERI",
       "size": "1 kg",
       "productTypes": [
         "Salud Articular, Belleza y Vitalidad"
@@ -1370,22 +1374,64 @@
   {
     "contentLanguage": "es",
     "feedLabel": "PE",
-    "offerId": "BIO-STE-IND-25K",
+    "offerId": "BIO-ERI-BOL-5K",
     "productAttributes": {
-      "title": "Extracto de Stevia Pura Rebaudiana (Glucósidos de Esteviol) - Tambor Industrial 25 kg (Mayorista / Granel)",
-      "description": "Edulcorante natural de altísima potencia extraído de hojas de Stevia Rebaudiana. Con un poder endulzante hasta 300 veces superior a la sacarosa tradicional, sin calorías, sin impacto en el índice glucémico ni sabor residual amargo.",
-      "link": "https://bionativalab.com/producto?id=stevia-pura",
-      "imageLink": "https://bionativalab.com/img/products/industrial/stevia-pura-25kg.jpg",
+      "title": "Eritritol 100% Puro (Grado Alimenticio) - Bolsa de Polietileno 5 kg",
+      "description": "El eritritol es un endulzante natural del grupo de los polioles (C₄H₁₀O₄). Endulza cerca del 70 % de lo que endulza el azúcar, aporta prácticamente cero calorías y no eleva la glucosa ni la insulina, por eso es el favorito de quienes llevan dieta keto o controlan el azúcar. A diferencia de otros polioles, el cuerpo lo absorbe y lo elimina casi sin fermentar, así que causa muchas menos molestias digestivas.",
+      "link": "https://bionativalab.com/producto?id=eritritol",
+      "imageLink": "https://bionativalab.com/img/products/eritritol-bolsa-5kg.jpg",
       "availability": "IN_STOCK",
       "condition": "NEW",
       "brand": "BioNativa LAB",
-      "mpn": "BIO-STE-IND-25K",
+      "mpn": "BIO-ERI-BOL-5K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "3400000000",
+        "amountMicros": "449900000",
         "currencyCode": "PEN"
       },
-      "itemGroupId": "BIO-STE",
+      "salePrice": {
+        "amountMicros": "384900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-ERI",
+      "size": "5 kg",
+      "productTypes": [
+        "Salud Articular, Belleza y Vitalidad"
+      ],
+      "shipping": [
+        {
+          "country": "PE",
+          "price": {
+            "amountMicros": "14000000",
+            "currencyCode": "PEN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "contentLanguage": "es",
+    "feedLabel": "PE",
+    "offerId": "BIO-ERI-IND-25K",
+    "productAttributes": {
+      "title": "Eritritol 100% Puro (Grado Alimenticio) - Saco Industrial 25 kg (Mayorista / Granel)",
+      "description": "El eritritol es un endulzante natural del grupo de los polioles (C₄H₁₀O₄). Endulza cerca del 70 % de lo que endulza el azúcar, aporta prácticamente cero calorías y no eleva la glucosa ni la insulina, por eso es el favorito de quienes llevan dieta keto o controlan el azúcar. A diferencia de otros polioles, el cuerpo lo absorbe y lo elimina casi sin fermentar, así que causa muchas menos molestias digestivas.",
+      "link": "https://bionativalab.com/producto?id=eritritol",
+      "imageLink": "https://bionativalab.com/img/products/industrial/eritritol-25kg.jpg",
+      "availability": "IN_STOCK",
+      "condition": "NEW",
+      "brand": "BioNativa LAB",
+      "mpn": "BIO-ERI-IND-25K",
+      "identifierExists": false,
+      "price": {
+        "amountMicros": "1499900000",
+        "currencyCode": "PEN"
+      },
+      "salePrice": {
+        "amountMicros": "1259900000",
+        "currencyCode": "PEN"
+      },
+      "itemGroupId": "BIO-ERI",
       "size": "25 kg",
       "productTypes": [
         "Salud Articular, Belleza y Vitalidad"

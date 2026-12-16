@@ -274,6 +274,13 @@ class BionativaCart {
     }
 
     this.saveCart();
+    if (!options.silent && window.bionativaTrack) {
+      window.bionativaTrack.addToCart({
+        id: product.id,
+        name: product.shortName || product.name,
+        price: finalPrice
+      }, addQty);
+    }
     if (!options.silent) {
       this.showToast(`¡Añadido a tu bolsa: ${product.shortName || product.name} (${variantName})!`);
     }

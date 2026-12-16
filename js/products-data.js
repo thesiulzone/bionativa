@@ -966,8 +966,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 91,
-        "regularPrice": 105,
+        "price": 119.9,
+        "regularPrice": 139.9,
         "weight": "1 kg",
         "format": "Bolsa Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -980,7 +980,7 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "tambor-25kg",
         "name": "Tambor Industrial 25 kg (Mayorista / Granel)",
-        "price": 2000,
+        "price": 2849.9,
         "weight": "25 kg",
         "format": "Tambor de Fibra Kraft con Aro Metálico",
         "packagingType": "industrial-tambor",
@@ -992,7 +992,7 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-ESP-2026-01"
       }
     ],
-    "price": 91,
+    "price": 119.9,
     "unit": "1KG",
     "origin": "Cultivo Certificado Grado Americano",
     "coaRequired": true,
@@ -1007,8 +1007,8 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "HPLC / USP",
       "coaPdf": "docs/coa/coa-espirulina-pura.pdf"
     },
-    "regularPrice": 105,
-    "discountBadge": "-13% WEB",
+    "regularPrice": 139.9,
+    "discountBadge": "-14% WEB",
     "highlightBadge": "🌿 SUPERALIMENTO 100%",
     "description": "Microalga catalogada como uno de los alimentos más densos en nutrientes del planeta por la OMS y la NASA. Fuente excepcional de ficocianina, hierro de fácil asimilación, clorofila y aminoácidos.",
     "benefits": [
@@ -2078,98 +2078,136 @@ const BIONATIVA_PRODUCTS = [
     ]
   },
   {
-    "id": "stevia-pura",
-    "skuMaster": "BIO-STE",
+    "id": "eritritol",
+    "skuMaster": "BIO-ERI",
     "brand": "bionativa-lab",
-    "name": "Extracto de Stevia Pura Rebaudiana (Glucósidos de Esteviol)",
-    "shortName": "Stevia Pura en Polvo",
+    "name": "Eritritol 100% Puro (Grado Alimenticio)",
+    "shortName": "Eritritol Puro Cristalino",
+    "seoTitle": "Eritritol 100% Puro Grado Alimenticio en Perú | BioNativa LAB",
+    "seoDescription": "Eritritol puro 99.5%–100% (18–60 mesh) en Perú. Endulzante natural cero calorías e índice glucémico cero para dieta keto y repostería. Presentaciones 1 kg, 5 kg y 25 kg.",
     "category": "salud-articular",
     "categoryName": "Salud Articular, Belleza y Vitalidad",
-    "badge": "Cero Azúcar & Kcal",
+    "badge": "Cero Azúcar & Keto",
     "rating": 4.9,
-    "reviewsCount": 84,
-    "image": "img/products/stevia-pura-bolsa-1kg.jpg",
+    "reviewsCount": 42,
+    "image": "img/products/eritritol-bolsa-1kg.jpg",
     "hasVariants": true,
     "defaultVariant": "bolsa-1kg",
     "variants": [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 160,
+        "price": 84.9,
+        "regularPrice": 99.9,
         "weight": "1 kg",
-        "format": "Bolsa Polietileno Sellada (Grado Alimentario)",
+        "format": "Bolsa Polietileno Sellada (Grado Alimenticio)",
         "packagingType": "bolsa",
-        "sku": "BIO-STE-BOL-1K",
-        "image": "img/products/stevia-pura-bolsa-1kg.jpg",
+        "sku": "BIO-ERI-BOL-1K",
+        "image": "img/products/eritritol-bolsa-1kg.jpg",
         "weightGrams": 1000,
         "stockStatus": "in_stock",
         "activeLotId": null
       },
       {
-        "id": "tambor-25kg",
-        "name": "Tambor Industrial 25 kg (Mayorista / Granel)",
-        "price": 3400,
+        "id": "bolsa-5kg",
+        "name": "Bolsa de Polietileno 5 kg",
+        "price": 384.9,
+        "regularPrice": 449.9,
+        "weight": "5 kg",
+        "format": "Bolsa Polietileno Sellada (Formato Familiar / Repostería)",
+        "packagingType": "bolsa",
+        "sku": "BIO-ERI-BOL-5K",
+        "image": "img/products/eritritol-bolsa-5kg.jpg",
+        "weightGrams": 5000,
+        "stockStatus": "in_stock",
+        "activeLotId": null
+      },
+      {
+        "id": "saco-25kg",
+        "name": "Saco Industrial 25 kg (Mayorista / Granel)",
+        "price": 1259.9,
+        "regularPrice": 1499.9,
         "weight": "25 kg",
-        "format": "Tambor de Fibra Kraft con Aro Metálico",
-        "packagingType": "industrial-tambor",
-        "sku": "BIO-STE-IND-25K",
-        "image": "img/products/industrial/stevia-pura-25kg.jpg",
+        "format": "Saco Kraft Multicapa Hermético (Grado Alimenticio)",
+        "packagingType": "industrial-saco",
+        "sku": "BIO-ERI-IND-25K",
+        "image": "img/products/industrial/eritritol-25kg.jpg",
         "isBulk": true,
         "weightGrams": 25000,
         "stockStatus": "in_stock",
         "activeLotId": null
       }
     ],
-    "price": 160,
+    "price": 84.9,
     "unit": "1KG",
-    "origin": "Materia Prima Natural Estandarizada",
+    "origin": "Materia Prima Grado Alimenticio (FCC / USP)",
     "coaRequired": false,
     "coaCertified": true,
-    "coaPurity": "98% Glucósidos de Esteviol Totales",
-    "description": "Edulcorante natural de altísima potencia extraído de hojas de Stevia Rebaudiana. Con un poder endulzante hasta 300 veces superior a la sacarosa tradicional, sin calorías, sin impacto en el índice glucémico ni sabor residual amargo.",
-    "benefits": [
-      "Poder endulzante puro 100% natural sin elevar glucosa ni insulina.",
-      "Cero calorías: indispensable en dietas cetogénicas, diabéticas o control de peso.",
-      "Excelente estabilidad térmica en bebidas frías, calientes y repostería fitness."
+    "coaPurity": "99.5% – 100% Pureza (18 – 60 mesh)",
+    "regularPrice": 99.9,
+    "discountBadge": "-15% WEB",
+    "seoSections": [
+      {
+        "heading": "Para qué se usa y principales aplicaciones",
+        "body": "Ideal como sustituto del azúcar en alimentos, bebidas y productos dietéticos; mejora textura y conservación sin añadir calorías. Se emplea en repostería keto y sin azúcar (queques, galletas, cheesecakes), bebidas (café, té, limonadas), gomas de mascar, yogures y mezclas con stevia o sucralosa, aportando el volumen que a esos edulcorantes de alta intensidad les falta."
+      },
+      {
+        "heading": "Datos de formulación y tolerancia digestiva",
+        "body": "Posee poder edulcorante equivalente a cerca del 70 % de la sacarosa: en reformulación se emplea alrededor de 1.3 partes de eritritol por parte de azúcar. Su aporte calórico es prácticamente nulo e índice glucémico cercano a cero. Presenta efecto refrigerante en boca al disolverse, que suele compensarse combinándolo con edulcorantes de alta intensidad o con especias. Tiende a recristalizar al enfriar, por lo que en glaseados se muele fino. Es el poliol de mejor tolerancia digestiva del grupo, por encima del maltitol y el sorbitol."
+      }
     ],
-    "howToUse": "Dosis micrométrica: una pizca mínima (0.05g a 0.1g) equivale a una cucharada sopera de azúcar común.",
-    "composition": "100% Extracto de Stevia rebaudiana estandarizado en glucósidos de esteviol purificados.",
+    "description": "El eritritol es un endulzante natural del grupo de los polioles (C₄H₁₀O₄). Endulza cerca del 70 % de lo que endulza el azúcar, aporta prácticamente cero calorías y no eleva la glucosa ni la insulina, por eso es el favorito de quienes llevan dieta keto o controlan el azúcar. A diferencia de otros polioles, el cuerpo lo absorbe y lo elimina casi sin fermentar, así que causa muchas menos molestias digestivas.",
+    "benefits": [
+      "Aporta dulzor limpio sin calorías ni regusto amargo (endulzante natural y reductor calórico).",
+      "No eleva la glucosa ni la insulina: ideal para dieta keto, control glucémico y dietas saludables.",
+      "Mejora la textura en alimentos horneados y ofrece alta tolerancia digestiva."
+    ],
+    "howToUse": "Sustituye el azúcar en proporción aproximada de 1.3 partes de eritritol por 1 parte de sacarosa (70 % de poder edulcorante). Úsalo en bebidas calientes o frías, repostería keto, yogures o combinado con stevia/sucralosa para aportar volumen.",
+    "composition": "100% Eritritol cristalino de grado alimenticio (C₄H₁₀O₄), concentración 99.5% – 100%, tamaño de partícula 18 – 60 mesh.",
     "faqs": [
       {
-        "q": "¿Tiene sabor amargo al final?",
-        "a": "Al tratarse de extracto purificado de alta concentración en rebaudiósido, el amargor residual característico de hojas crudas es mínimo o inexistente."
+        "q": "¿Qué grado tiene?",
+        "a": "Grado alimenticio, con certificado de análisis por lote a solicitud."
+      },
+      {
+        "q": "¿Por qué produce sensación de frío?",
+        "a": "Es una propiedad física del eritritol al disolverse; en formulación se compensa con especias o edulcorantes de alta intensidad."
+      },
+      {
+        "q": "¿Cómo se compara con otros polioles?",
+        "a": "Es el de mejor tolerancia digestiva del grupo, por encima del maltitol y el sorbitol."
       }
     ],
     "dosage": {
       "administrationRoute": "oral",
-      "recommendedAmount": 0.1,
+      "recommendedAmount": 5,
       "unit": "g",
-      "frequencyText": "A gusto como endulzante",
-      "scoopEquivalent": "Una pizca minúscula (punta de un cuchillo = 100mg)",
-      "timingText": "Al preparar café, batidos, infusiones o postres",
-      "minDose": 0.05,
-      "maxDose": 0.5
+      "frequencyText": "A gusto como sustituto del azúcar",
+      "scoopEquivalent": "1 cucharadita colmada (aprox. 5 g)",
+      "timingText": "En café, té, limonadas, yogures o repostería keto y sin azúcar",
+      "minDose": 2,
+      "maxDose": 50
     },
     "technicalSpecs": {
-      "chemicalForm": "Glucósidos de Esteviol Puros (Rebaudioside A >98%)",
-      "composition": "100% Extracto de Stevia rebaudiana estandarizado en glucósidos de esteviol purificados.",
-      "grade": "Grado Alimentario USP / FCC",
-      "appearance": "Polvo blanco fino de dulzor puro sin amargor",
-      "solubility": "Instantáneamente soluble en líquidos fríos o calientes",
-      "meshOrConcentration": "100 Mesh ultra fino",
-      "casNumber": "57817-89-7",
+      "chemicalForm": "Eritritol (C₄H₁₀O₄)",
+      "composition": "100% Eritritol grado alimenticio (Concentración 99.5% – 100%)",
+      "grade": "Grado Alimenticio (FCC / USP)",
+      "appearance": "Polvo granular blanco a cristalino; sólido blanco cristalino de sabor dulce limpio sin regusto",
+      "solubility": "Alta en agua y alcohol",
+      "meshOrConcentration": "99.5% – 100% | Tamaño de partícula: 18 – 60 mesh",
+      "casNumber": "149-32-6",
       "allergens": [
         "Libre de gluten",
         "Libre de lactosa"
       ]
     },
     "responsibleUse": {
-      "instructions": "Usar cantidades mínimas: su poder endulzante es 300 veces superior al azúcar común.",
+      "instructions": "Emplear alrededor de 1.3 partes de eritritol por cada parte de azúcar. En glaseados se recomienda moler fino para evitar recristalización al enfriar.",
       "warnings": [
-        "No superar la dosis diaria recomendada.",
-        "Consulte a su médico en caso de embarazo, lactancia o condición clínica."
+        "El consumo excesivo en una sola toma puede causar molestias digestivas leves en personas sensibles.",
+        "Mantener fuera del alcance de mascotas."
       ],
-      "storage": "Conservar en frasco hermético en lugar seco.",
+      "storage": "Conservar en envase cerrado en lugar fresco y seco. Muy estable, se conserva por años en envase cerrado.",
       "shelfLifeMonths": 36
     },
     "complementaryProductIds": [

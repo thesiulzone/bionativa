@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="es" class="scroll-smooth">
 <head>
   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PJCT9ML8"></script>
@@ -16,6 +16,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/tracking-pixels.js"></script>
 </head>
 <body class="bg-[#F8F6F0] text-[#1E3B2B] min-h-screen flex flex-col font-['Plus_Jakarta_Sans',sans-serif]">
 
@@ -152,6 +153,12 @@
           } catch (error) {}
           showStatus('approved', '¡Gracias por tu compra!', 'Mercado Pago confirmó tu pago. BioNativa LAB ya puede preparar tu pedido.', true);
           renderGoogleCustomerReviewsOptIn(data);
+          if (window.bionativaTrack) {
+            window.bionativaTrack.purchase({
+              orderId: data.orderId || paymentId,
+              total: data.transactionAmount || data.amount || 0
+            });
+          }
         } else if (data.status === 'pending' || data.status === 'in_process') {
           showStatus('pending', 'Estamos validando tu pago', 'Mercado Pago aún muestra la transacción pendiente. El carrito se conserva mientras se confirma.');
         } else {

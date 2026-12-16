@@ -637,6 +637,39 @@
     "activeLotId": null,
     "updatedAt": "2026-11-26T22:15:00-05:00"
   },
+  "BIO-ERI-BOL-1K": {
+    "productId": "eritritol",
+    "variantId": "bolsa-1kg",
+    "warehouse": "lima-principal",
+    "stockAvailable": 25,
+    "stockReserved": 0,
+    "minStockAlert": 5,
+    "allowBackorder": false,
+    "activeLotId": null,
+    "updatedAt": "2026-12-16T11:35:00-05:00"
+  },
+  "BIO-ERI-BOL-5K": {
+    "productId": "eritritol",
+    "variantId": "bolsa-5kg",
+    "warehouse": "lima-principal",
+    "stockAvailable": 15,
+    "stockReserved": 0,
+    "minStockAlert": 3,
+    "allowBackorder": false,
+    "activeLotId": null,
+    "updatedAt": "2026-12-16T11:35:00-05:00"
+  },
+  "BIO-ERI-IND-25K": {
+    "productId": "eritritol",
+    "variantId": "saco-25kg",
+    "warehouse": "lima-principal",
+    "stockAvailable": 10,
+    "stockReserved": 0,
+    "minStockAlert": 2,
+    "allowBackorder": false,
+    "activeLotId": null,
+    "updatedAt": "2026-12-16T11:35:00-05:00"
+  },
   "PF-01-01": {
     "productId": "profit-cocktail-energix",
     "variantId": "solucion-inyectable-vial-x-50ml",

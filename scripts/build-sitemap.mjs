@@ -31,6 +31,10 @@ export function buildSitemap(rootDir = process.cwd()) {
   const staticPages = [
     { loc: "/", changefreq: "daily", priority: "1.0" },
     { loc: "/tienda", changefreq: "daily", priority: "0.9" },
+    { loc: "/creatina-peru", changefreq: "weekly", priority: "0.9" },
+    { loc: "/magnesio-peru", changefreq: "weekly", priority: "0.9" },
+    { loc: "/proteinas-peru", changefreq: "weekly", priority: "0.9" },
+    { loc: "/aminoacidos-peru", changefreq: "weekly", priority: "0.9" },
     { loc: "/nosotros", changefreq: "weekly", priority: "0.85" },
     { loc: "/blog", changefreq: "weekly", priority: "0.8" },
     { loc: "/articulo-magnesio", changefreq: "monthly", priority: "0.85" },

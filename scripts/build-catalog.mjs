@@ -22,8 +22,10 @@ export function buildCatalogFiles(rootDir = process.cwd()) {
   const summary = validateCatalog({ catalog, inventory, coaLots, rootDir });
   const lotsById = new Map(coaLots.map(lot => [lot.lotId, lot]));
 
+  const activeCatalog = catalog.filter(product => product.active !== false);
+
   // 1. Generar bundle público para el navegador (js/products-data.js)
-  const browserProducts = catalog.map(product => {
+  const browserProducts = activeCatalog.map(product => {
     const activeVariants = product.variants.filter(v => v.active !== false);
     const defaultVar = activeVariants.find(v => v.id === product.defaultVariant) || activeVariants[0];
 
@@ -125,7 +127,7 @@ if (typeof window !== "undefined") {
   fs.writeFileSync(path.join(rootDir, "js/products-data.js"), browserHeader, "utf8");
 
   // 2. Generar módulo Edge/Worker (functions/_shared/catalog.js)
-  const serverCatalog = catalog.map(product => {
+  const serverCatalog = activeCatalog.map(product => {
     const activeVariants = product.variants.filter(v => v.active !== false);
     const defaultVar = activeVariants.find(v => v.id === product.defaultVariant) || activeVariants[0];
     return {
@@ -151,7 +153,7 @@ if (typeof window !== "undefined") {
 
   // 3. Generar módulo SEO/SSR para Cloudflare Worker (functions/_shared/seo-catalog.js)
   const seoCatalog = {};
-  for (const product of catalog) {
+  for (const product of activeCatalog) {
     const activeVariants = product.variants.filter(v => v.active !== false);
     const defaultVar = activeVariants.find(v => v.id === product.defaultVariant) || activeVariants[0];
     const defaultInv = inventory[defaultVar.sku];

@@ -1179,8 +1179,8 @@
     "coaRequired": true,
     "coaCertified": true,
     "coaPurity": "100% Arthrospira platensis seca y micronizada",
-    "regularPrice": 105,
-    "discountBadge": "-13% WEB",
+    "regularPrice": 139.9,
+    "discountBadge": "-14% WEB",
     "highlightBadge": "🌿 SUPERALIMENTO 100%",
     "description": "Microalga catalogada como uno de los alimentos más densos en nutrientes del planeta por la OMS y la NASA. Fuente excepcional de ficocianina, hierro de fácil asimilación, clorofila y aminoácidos.",
     "benefits": [
@@ -1243,11 +1243,11 @@
         "image": "img/products/espirulina-pura-bolsa-1kg.jpg",
         "pricing": {
           "currency": "PEN",
-          "regularPrice": 105,
-          "webPrice": 91,
+          "regularPrice": 139.9,
+          "webPrice": 119.9,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-26"
+          "updatedAt": "2026-12-16"
         }
       },
       {
@@ -1265,10 +1265,10 @@
         "pricing": {
           "currency": "PEN",
           "regularPrice": null,
-          "webPrice": 107.25,
+          "webPrice": 134.9,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-26"
+          "updatedAt": "2026-12-16"
         }
       },
       {
@@ -1286,10 +1286,10 @@
         "pricing": {
           "currency": "PEN",
           "regularPrice": null,
-          "webPrice": 2000,
+          "webPrice": 2849.9,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-26"
+          "updatedAt": "2026-12-16"
         }
       }
     ],
@@ -2560,6 +2560,7 @@
   },
   {
     "id": "stevia-pura",
+    "active": false,
     "skuMaster": "BIO-STE",
     "brand": "bionativa-lab",
     "name": "Extracto de Stevia Pura Rebaudiana (Glucósidos de Esteviol)",
@@ -2685,6 +2686,167 @@
           "wholesalePrice": null,
           "igvIncluded": true,
           "updatedAt": "2026-11-26"
+        }
+      }
+    ],
+    "complementaryProductIds": [
+      "proteina-suero-leche-80",
+      "proteina-soya-vegetal",
+      "te-verde-extracto"
+    ]
+  },
+  {
+    "id": "eritritol",
+    "skuMaster": "BIO-ERI",
+    "brand": "bionativa-lab",
+    "name": "Eritritol 100% Puro (Grado Alimenticio)",
+    "shortName": "Eritritol Puro Cristalino",
+    "category": "salud-articular",
+    "categoryName": "Salud Articular, Belleza y Vitalidad",
+    "badge": "Cero Azúcar & Keto",
+    "rating": 4.9,
+    "reviewsCount": 42,
+    "image": "img/products/eritritol-bolsa-1kg.jpg",
+    "hasVariants": true,
+    "defaultVariant": "bolsa-1kg",
+    "unit": "1KG",
+    "origin": "Materia Prima Grado Alimenticio (FCC / USP)",
+    "coaRequired": false,
+    "coaCertified": true,
+    "coaPurity": "99.5% – 100% Pureza (18 – 60 mesh)",
+    "regularPrice": 99.9,
+    "discountBadge": "-15% WEB",
+    "seoTitle": "Eritritol 100% Puro Grado Alimenticio en Perú | BioNativa LAB",
+    "seoDescription": "Eritritol puro 99.5%–100% (18–60 mesh) en Perú. Endulzante natural cero calorías e índice glucémico cero para dieta keto y repostería. Presentaciones 1 kg, 5 kg y 25 kg.",
+    "description": "El eritritol es un endulzante natural del grupo de los polioles (C₄H₁₀O₄). Endulza cerca del 70 % de lo que endulza el azúcar, aporta prácticamente cero calorías y no eleva la glucosa ni la insulina, por eso es el favorito de quienes llevan dieta keto o controlan el azúcar. A diferencia de otros polioles, el cuerpo lo absorbe y lo elimina casi sin fermentar, así que causa muchas menos molestias digestivas.",
+    "seoSections": [
+      {
+        "heading": "Para qué se usa y principales aplicaciones",
+        "body": "Ideal como sustituto del azúcar en alimentos, bebidas y productos dietéticos; mejora textura y conservación sin añadir calorías. Se emplea en repostería keto y sin azúcar (queques, galletas, cheesecakes), bebidas (café, té, limonadas), gomas de mascar, yogures y mezclas con stevia o sucralosa, aportando el volumen que a esos edulcorantes de alta intensidad les falta."
+      },
+      {
+        "heading": "Datos de formulación y tolerancia digestiva",
+        "body": "Posee poder edulcorante equivalente a cerca del 70 % de la sacarosa: en reformulación se emplea alrededor de 1.3 partes de eritritol por parte de azúcar. Su aporte calórico es prácticamente nulo e índice glucémico cercano a cero. Presenta efecto refrigerante en boca al disolverse, que suele compensarse combinándolo con edulcorantes de alta intensidad o con especias. Tiende a recristalizar al enfriar, por lo que en glaseados se muele fino. Es el poliol de mejor tolerancia digestiva del grupo, por encima del maltitol y el sorbitol."
+      }
+    ],
+    "benefits": [
+      "Aporta dulzor limpio sin calorías ni regusto amargo (endulzante natural y reductor calórico).",
+      "No eleva la glucosa ni la insulina: ideal para dieta keto, control glucémico y dietas saludables.",
+      "Mejora la textura en alimentos horneados y ofrece alta tolerancia digestiva."
+    ],
+    "howToUse": "Sustituye el azúcar en proporción aproximada de 1.3 partes de eritritol por 1 parte de sacarosa (70 % de poder edulcorante). Úsalo en bebidas calientes o frías, repostería keto, yogures o combinado con stevia/sucralosa para aportar volumen.",
+    "composition": "100% Eritritol cristalino de grado alimenticio (C₄H₁₀O₄), concentración 99.5% – 100%, tamaño de partícula 18 – 60 mesh.",
+    "faqs": [
+      {
+        "q": "¿Qué grado tiene?",
+        "a": "Grado alimenticio, con certificado de análisis por lote a solicitud."
+      },
+      {
+        "q": "¿Por qué produce sensación de frío?",
+        "a": "Es una propiedad física del eritritol al disolverse; en formulación se compensa con especias o edulcorantes de alta intensidad."
+      },
+      {
+        "q": "¿Cómo se compara con otros polioles?",
+        "a": "Es el de mejor tolerancia digestiva del grupo, por encima del maltitol y el sorbitol."
+      }
+    ],
+    "technicalSpecs": {
+      "chemicalForm": "Eritritol (C₄H₁₀O₄)",
+      "composition": "100% Eritritol grado alimenticio (Concentración 99.5% – 100%)",
+      "grade": "Grado Alimenticio (FCC / USP)",
+      "appearance": "Polvo granular blanco a cristalino; sólido blanco cristalino de sabor dulce limpio sin regusto",
+      "solubility": "Alta en agua y alcohol",
+      "meshOrConcentration": "99.5% – 100% | Tamaño de partícula: 18 – 60 mesh",
+      "casNumber": "149-32-6",
+      "allergens": [
+        "Libre de gluten",
+        "Libre de lactosa"
+      ]
+    },
+    "dosage": {
+      "administrationRoute": "oral",
+      "recommendedAmount": 5,
+      "unit": "g",
+      "frequencyText": "A gusto como sustituto del azúcar",
+      "scoopEquivalent": "1 cucharadita colmada (aprox. 5 g)",
+      "timingText": "En café, té, limonadas, yogures o repostería keto y sin azúcar",
+      "minDose": 2,
+      "maxDose": 50
+    },
+    "responsibleUse": {
+      "instructions": "Emplear alrededor de 1.3 partes de eritritol por cada parte de azúcar. En glaseados se recomienda moler fino para evitar recristalización al enfriar.",
+      "warnings": [
+        "El consumo excesivo en una sola toma puede causar molestias digestivas leves en personas sensibles.",
+        "Mantener fuera del alcance de mascotas."
+      ],
+      "storage": "Conservar en envase cerrado en lugar fresco y seco. Muy estable, se conserva por años en envase cerrado.",
+      "shelfLifeMonths": 36
+    },
+    "variants": [
+      {
+        "id": "bolsa-1kg",
+        "sku": "BIO-ERI-BOL-1K",
+        "name": "Bolsa de Polietileno 1 kg",
+        "weight": "1 kg",
+        "packagingType": "bolsa",
+        "format": "Bolsa Polietileno Sellada (Grado Alimenticio)",
+        "netWeightGrams": 1000,
+        "netVolumeMl": null,
+        "isBulk": false,
+        "active": true,
+        "image": "img/products/eritritol-bolsa-1kg.jpg",
+        "pricing": {
+          "currency": "PEN",
+          "costPrice": 49.9,
+          "regularPrice": 99.9,
+          "webPrice": 84.9,
+          "wholesalePrice": 69.9,
+          "igvIncluded": true,
+          "updatedAt": "2026-12-16"
+        }
+      },
+      {
+        "id": "bolsa-5kg",
+        "sku": "BIO-ERI-BOL-5K",
+        "name": "Bolsa de Polietileno 5 kg",
+        "weight": "5 kg",
+        "packagingType": "bolsa",
+        "format": "Bolsa Polietileno Sellada (Formato Familiar / Repostería)",
+        "netWeightGrams": 5000,
+        "netVolumeMl": null,
+        "isBulk": false,
+        "active": true,
+        "image": "img/products/eritritol-bolsa-5kg.jpg",
+        "pricing": {
+          "currency": "PEN",
+          "costPrice": 229.9,
+          "regularPrice": 449.9,
+          "webPrice": 384.9,
+          "wholesalePrice": 324.9,
+          "igvIncluded": true,
+          "updatedAt": "2026-12-16"
+        }
+      },
+      {
+        "id": "saco-25kg",
+        "sku": "BIO-ERI-IND-25K",
+        "name": "Saco Industrial 25 kg (Mayorista / Granel)",
+        "weight": "25 kg",
+        "packagingType": "industrial-saco",
+        "format": "Saco Kraft Multicapa Hermético (Grado Alimenticio)",
+        "netWeightGrams": 25000,
+        "netVolumeMl": null,
+        "isBulk": true,
+        "active": true,
+        "image": "img/products/industrial/eritritol-25kg.jpg",
+        "pricing": {
+          "currency": "PEN",
+          "costPrice": 749.93,
+          "regularPrice": 1499.9,
+          "webPrice": 1259.9,
+          "wholesalePrice": 1259.9,
+          "igvIncluded": true,
+          "updatedAt": "2026-12-16"
         }
       }
     ],
