@@ -36,34 +36,34 @@
     "productId": "proteina-suero-leche-80",
     "variantId": "bolsa-1kg",
     "warehouse": "lima-principal",
-    "stockAvailable": 0,
+    "stockAvailable": 25,
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
     "activeLotId": "BN-WPC-2026-01",
-    "updatedAt": "2026-12-10T17:25:00-05:00"
+    "updatedAt": "2026-12-17T13:10:00-05:00"
   },
   "BIO-WPC-POT-1K": {
     "productId": "proteina-suero-leche-80",
     "variantId": "pote-1kg",
     "warehouse": "lima-principal",
-    "stockAvailable": 0,
+    "stockAvailable": 25,
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
     "activeLotId": "BN-WPC-2026-01",
-    "updatedAt": "2026-12-10T17:25:00-05:00"
+    "updatedAt": "2026-12-17T13:10:00-05:00"
   },
   "BIO-WPC-IND-20K": {
     "productId": "proteina-suero-leche-80",
     "variantId": "saco-20kg",
     "warehouse": "lima-principal",
-    "stockAvailable": 0,
+    "stockAvailable": 25,
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
     "activeLotId": "BN-WPC-2026-01",
-    "updatedAt": "2026-12-10T17:25:00-05:00"
+    "updatedAt": "2026-12-17T13:10:00-05:00"
   },
   "BIO-GLU-BOL-1K": {
     "productId": "glutamina-pura",
@@ -135,45 +135,45 @@
     "productId": "proteina-soya-vegetal",
     "variantId": "bolsa-1kg",
     "warehouse": "lima-principal",
-    "stockAvailable": 25,
+    "stockAvailable": 0,
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
     "activeLotId": "BN-SOY-2026-01",
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "updatedAt": "2026-12-17T13:10:00-05:00"
   },
   "BIO-SOY-POT-1K": {
     "productId": "proteina-soya-vegetal",
     "variantId": "pote-1kg",
     "warehouse": "lima-principal",
-    "stockAvailable": 25,
+    "stockAvailable": 0,
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
     "activeLotId": "BN-SOY-2026-01",
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "updatedAt": "2026-12-17T13:10:00-05:00"
   },
   "BIO-SOY-BOL-5K": {
     "productId": "proteina-soya-vegetal",
     "variantId": "bolsa-5kg",
     "warehouse": "lima-principal",
-    "stockAvailable": 25,
+    "stockAvailable": 0,
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
     "activeLotId": "BN-SOY-2026-01",
-    "updatedAt": "2026-12-10T17:25:00-05:00"
+    "updatedAt": "2026-12-17T13:10:00-05:00"
   },
   "BIO-SOY-IND-20K": {
     "productId": "proteina-soya-vegetal",
     "variantId": "saco-20kg",
     "warehouse": "lima-principal",
-    "stockAvailable": 25,
+    "stockAvailable": 0,
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
     "activeLotId": "BN-SOY-2026-01",
-    "updatedAt": "2026-12-10T17:25:00-05:00"
+    "updatedAt": "2026-12-17T13:10:00-05:00"
   },
   "BIO-COL-BOL-1K": {
     "productId": "colageno-hidrolizado",
@@ -542,67 +542,67 @@
     "productId": "sulfato-de-condroitina",
     "variantId": "bolsa-1kg",
     "warehouse": "lima-principal",
-    "stockAvailable": 25,
+    "stockAvailable": 0,
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
     "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "updatedAt": "2026-12-17T13:10:00-05:00"
   },
   "BIO-CON-POT-1K": {
     "productId": "sulfato-de-condroitina",
     "variantId": "pote-1kg",
     "warehouse": "lima-principal",
-    "stockAvailable": 25,
+    "stockAvailable": 0,
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
     "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "updatedAt": "2026-12-17T13:10:00-05:00"
   },
   "BIO-CON-IND-25K": {
     "productId": "sulfato-de-condroitina",
     "variantId": "tambor-25kg",
     "warehouse": "lima-principal",
-    "stockAvailable": 25,
+    "stockAvailable": 0,
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
     "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "updatedAt": "2026-12-17T13:10:00-05:00"
   },
   "BIO-CAR-BOL-1K": {
     "productId": "l-carnitina-base",
     "variantId": "bolsa-1kg",
     "warehouse": "lima-principal",
-    "stockAvailable": 25,
+    "stockAvailable": 0,
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
     "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "updatedAt": "2026-12-17T13:10:00-05:00"
   },
   "BIO-CAR-POT-1K": {
     "productId": "l-carnitina-base",
     "variantId": "pote-1kg",
     "warehouse": "lima-principal",
-    "stockAvailable": 25,
+    "stockAvailable": 0,
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
     "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "updatedAt": "2026-12-17T13:10:00-05:00"
   },
   "BIO-CAR-IND-25K": {
     "productId": "l-carnitina-base",
     "variantId": "tambor-25kg",
     "warehouse": "lima-principal",
-    "stockAvailable": 25,
+    "stockAvailable": 0,
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
     "activeLotId": null,
-    "updatedAt": "2026-11-26T22:15:00-05:00"
+    "updatedAt": "2026-12-17T13:10:00-05:00"
   },
   "BIO-STE-BOL-1K": {
     "productId": "stevia-pura",

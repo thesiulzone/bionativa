@@ -18,8 +18,8 @@
     "coaRequired": true,
     "coaCertified": true,
     "coaPurity": "99.8% Purity HPLC Tested",
-    "regularPrice": 109.9,
-    "discountBadge": "-14% WEB",
+    "regularPrice": 134.9,
+    "discountBadge": "-15% WEB",
     "highlightBadge": "🔥 MÁS VENDIDO",
     "seoTitle": "Creatina Monohidratada 100% Pura con COA en Perú | BioNativa LAB",
     "seoDescription": "Creatina monohidratada 100% pura 200 mesh con COA HPLC (99.8%) en Perú. Bolsa 1 kg (rinde 2×500 gr) a S/ 94.90. Envíos a Lima, Cusco y todo el Perú.",
@@ -107,11 +107,11 @@
         "image": "img/products/creatina-monohidratada-bolsa-1kg.jpg",
         "pricing": {
           "currency": "PEN",
-          "regularPrice": 109.9,
-          "webPrice": 94.9,
+          "regularPrice": 134.9,
+          "webPrice": 114.9,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-27"
+          "updatedAt": "2026-12-17"
         }
       },
       {
@@ -129,10 +129,10 @@
         "pricing": {
           "currency": "PEN",
           "regularPrice": null,
-          "webPrice": 109.9,
+          "webPrice": 129.9,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-27"
+          "updatedAt": "2026-12-17"
         }
       },
       {
@@ -150,10 +150,10 @@
         "pricing": {
           "currency": "PEN",
           "regularPrice": null,
-          "webPrice": 1749.9,
+          "webPrice": 1499.0,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-26"
+          "updatedAt": "2026-12-17"
         }
       }
     ],
@@ -182,8 +182,8 @@
     "coaRequired": true,
     "coaCertified": true,
     "coaPurity": "80.2% Proteína real por porción",
-    "regularPrice": 149,
-    "discountBadge": "-12% WEB",
+    "regularPrice": 199.9,
+    "discountBadge": "-13% WEB",
     "highlightBadge": "💪 80% PROTEÍNA REAL",
     "description": "Concentrado de proteína de suero de leche (WPC 80) obtenido por ultrafiltración a baja temperatura. Conserva todas las fracciones bioactivas (inmunoglobulinas, lactoferrina) con un perfil completo de aminoácidos esenciales y BCAAs naturales.",
     "benefits": [
@@ -247,11 +247,11 @@
         "image": "img/products/proteina-suero-leche-80-bolsa-1kg.jpg",
         "pricing": {
           "currency": "PEN",
-          "regularPrice": 149,
-          "webPrice": 131.6,
+          "regularPrice": 199.9,
+          "webPrice": 174.9,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-26"
+          "updatedAt": "2026-12-17"
         }
       },
       {
@@ -269,20 +269,20 @@
         "pricing": {
           "currency": "PEN",
           "regularPrice": null,
-          "webPrice": 155.1,
+          "webPrice": 194.9,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-26"
+          "updatedAt": "2026-12-17"
         }
       },
       {
         "id": "saco-20kg",
         "sku": "BIO-WPC-IND-20K",
-        "name": "Saco Industrial 20 kg (Mayorista / Granel)",
-        "weight": "20 kg",
+        "name": "Saco Industrial 25 kg (Mayorista / Granel)",
+        "weight": "25 kg",
         "packagingType": "industrial-saco",
         "format": "Saco Kraft Multicapa de Alta Resistencia",
-        "netWeightGrams": 20000,
+        "netWeightGrams": 25000,
         "netVolumeMl": null,
         "isBulk": true,
         "active": true,
@@ -290,10 +290,10 @@
         "pricing": {
           "currency": "PEN",
           "regularPrice": null,
-          "webPrice": 2240,
+          "webPrice": 2199.0,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-26"
+          "updatedAt": "2026-12-17"
         }
       }
     ],
@@ -426,10 +426,10 @@
         "pricing": {
           "currency": "PEN",
           "regularPrice": null,
-          "webPrice": 1450,
+          "webPrice": 1319.0,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-26"
+          "updatedAt": "2026-12-17"
         }
       }
     ],
@@ -521,11 +521,11 @@
         "image": "img/products/arginina-pura-bolsa-1kg.jpg",
         "pricing": {
           "currency": "PEN",
-          "regularPrice": 114.9,
-          "webPrice": 94.9,
+          "regularPrice": 174.9,
+          "webPrice": 149.9,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-27"
+          "updatedAt": "2026-12-17"
         }
       },
       {
@@ -543,10 +543,10 @@
         "pricing": {
           "currency": "PEN",
           "regularPrice": null,
-          "webPrice": 109.9,
+          "webPrice": 164.9,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-27"
+          "updatedAt": "2026-12-17"
         }
       },
       {
@@ -576,8 +576,8 @@
       "l-carnitina-base",
       "ascorbato-de-sodio"
     ],
-    "regularPrice": 114.9,
-    "discountBadge": "-17% WEB"
+    "regularPrice": 174.9,
+    "discountBadge": "-14% WEB"
   },
   {
     "id": "proteina-soya-vegetal",
@@ -762,8 +762,8 @@
     "coaRequired": true,
     "coaCertified": true,
     "coaPurity": "Péptidos bioactivos de bajo peso molecular (<3000 Da)",
-    "regularPrice": 84.9,
-    "discountBadge": "-18% WEB",
+    "regularPrice": 89.9,
+    "discountBadge": "-17% WEB",
     "highlightBadge": "✨ PÉPTIDOS BIOACTIVOS",
     "description": "Péptidos de colágeno bioactivos hidrolizados enzimáticamente. Al tener un peso molecular ultrabajo, se absorbe en más del 90% en el tracto digestivo estimulando la producción natural de colágeno en piel, cartílagos y ligamentos.",
     "benefits": [
@@ -826,11 +826,11 @@
         "image": "img/products/colageno-hidrolizado-bolsa-1kg.jpg",
         "pricing": {
           "currency": "PEN",
-          "regularPrice": 84.9,
-          "webPrice": 69.9,
+          "regularPrice": 89.9,
+          "webPrice": 74.9,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-27"
+          "updatedAt": "2026-12-17"
         }
       },
       {
@@ -848,10 +848,10 @@
         "pricing": {
           "currency": "PEN",
           "regularPrice": null,
-          "webPrice": 79.9,
+          "webPrice": 84.9,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-27"
+          "updatedAt": "2026-12-17"
         }
       },
       {
@@ -869,10 +869,10 @@
         "pricing": {
           "currency": "PEN",
           "regularPrice": null,
-          "webPrice": 1050,
+          "webPrice": 949.0,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-26"
+          "updatedAt": "2026-12-17"
         }
       }
     ],
@@ -1008,10 +1008,10 @@
         "pricing": {
           "currency": "PEN",
           "regularPrice": null,
-          "webPrice": 1280,
+          "webPrice": 1079.0,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-26"
+          "updatedAt": "2026-12-17"
         }
       }
     ],
@@ -1147,10 +1147,10 @@
         "pricing": {
           "currency": "PEN",
           "regularPrice": null,
-          "webPrice": 2050,
+          "webPrice": 1799.0,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-26"
+          "updatedAt": "2026-12-17"
         }
       }
     ],
@@ -1179,7 +1179,7 @@
     "coaRequired": true,
     "coaCertified": true,
     "coaPurity": "100% Arthrospira platensis seca y micronizada",
-    "regularPrice": 139.9,
+    "regularPrice": 174.9,
     "discountBadge": "-14% WEB",
     "highlightBadge": "🌿 SUPERALIMENTO 100%",
     "description": "Microalga catalogada como uno de los alimentos más densos en nutrientes del planeta por la OMS y la NASA. Fuente excepcional de ficocianina, hierro de fácil asimilación, clorofila y aminoácidos.",
@@ -1243,11 +1243,11 @@
         "image": "img/products/espirulina-pura-bolsa-1kg.jpg",
         "pricing": {
           "currency": "PEN",
-          "regularPrice": 139.9,
-          "webPrice": 119.9,
+          "regularPrice": 174.9,
+          "webPrice": 149.9,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         }
       },
       {
@@ -1265,10 +1265,10 @@
         "pricing": {
           "currency": "PEN",
           "regularPrice": null,
-          "webPrice": 134.9,
+          "webPrice": 164.9,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         }
       },
       {
@@ -1286,10 +1286,10 @@
         "pricing": {
           "currency": "PEN",
           "regularPrice": null,
-          "webPrice": 2849.9,
+          "webPrice": 2149.0,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-12-16"
+          "updatedAt": "2026-12-17"
         }
       }
     ],
@@ -1379,11 +1379,11 @@
         "image": "img/products/te-verde-extracto-bolsa-1kg.jpg",
         "pricing": {
           "currency": "PEN",
-          "regularPrice": null,
-          "webPrice": 194.6,
+          "regularPrice": 299.9,
+          "webPrice": 254.9,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-26"
+          "updatedAt": "2026-12-17"
         }
       },
       {
@@ -1401,10 +1401,10 @@
         "pricing": {
           "currency": "PEN",
           "regularPrice": null,
-          "webPrice": 229.35,
+          "webPrice": 289.9,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-26"
+          "updatedAt": "2026-12-17"
         }
       },
       {
@@ -1422,10 +1422,10 @@
         "pricing": {
           "currency": "PEN",
           "regularPrice": null,
-          "webPrice": 4100,
+          "webPrice": 3479.0,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-26"
+          "updatedAt": "2026-12-17"
         }
       }
     ],
@@ -1433,7 +1433,9 @@
       "l-carnitina-base",
       "espirulina-pura",
       "creatina-monohidratada"
-    ]
+    ],
+    "regularPrice": 299.9,
+    "discountBadge": "-15% WEB"
   },
   {
     "id": "citrato-de-magnesio",
@@ -1716,10 +1718,10 @@
         "pricing": {
           "currency": "PEN",
           "regularPrice": null,
-          "webPrice": 1190,
+          "webPrice": 1149.0,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-26"
+          "updatedAt": "2026-12-17"
         }
       }
     ],
@@ -1855,10 +1857,10 @@
         "pricing": {
           "currency": "PEN",
           "regularPrice": null,
-          "webPrice": 425,
+          "webPrice": 375.0,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-26"
+          "updatedAt": "2026-12-17"
         }
       }
     ],
@@ -2163,8 +2165,8 @@
     "coaRequired": true,
     "coaCertified": true,
     "coaPurity": "Alto porcentaje de Whitanólidos bioactivos",
-    "regularPrice": 229,
-    "discountBadge": "-17% WEB",
+    "regularPrice": 259.9,
+    "discountBadge": "-15% WEB",
     "highlightBadge": "🧘 ADAPTÓGENO PURO",
     "description": "El adaptógeno ayurvédico rey para regular el eje hipotálamo-hipófisis-adrenal (HHA). Disminuye los niveles de cortisol circulante, modula la respuesta ante situaciones de tensión, mejora la claridad mental y el sueño profundo.",
     "benefits": [
@@ -2227,11 +2229,11 @@
         "image": "img/products/ashwagandha-pura-bolsa-1kg.jpg",
         "pricing": {
           "currency": "PEN",
-          "regularPrice": 229,
-          "webPrice": 189,
+          "regularPrice": 259.9,
+          "webPrice": 219.9,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-27"
+          "updatedAt": "2026-12-17"
         }
       },
       {
@@ -2249,10 +2251,10 @@
         "pricing": {
           "currency": "PEN",
           "regularPrice": null,
-          "webPrice": 219,
+          "webPrice": 249.9,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-27"
+          "updatedAt": "2026-12-17"
         }
       },
       {
@@ -2270,10 +2272,10 @@
         "pricing": {
           "currency": "PEN",
           "regularPrice": null,
-          "webPrice": 2750,
+          "webPrice": 3199.0,
           "wholesalePrice": null,
           "igvIncluded": true,
-          "updatedAt": "2026-11-26"
+          "updatedAt": "2026-12-17"
         }
       }
     ],
@@ -2418,7 +2420,8 @@
       "ascorbato-de-sodio"
     ],
     "regularPrice": 299,
-    "discountBadge": "-17% WEB"
+    "discountBadge": "-17% WEB",
+    "active": false
   },
   {
     "id": "l-carnitina-base",
@@ -2556,7 +2559,8 @@
       "arginina-pura"
     ],
     "regularPrice": 155.9,
-    "discountBadge": "-17% WEB"
+    "discountBadge": "-17% WEB",
+    "active": false
   },
   {
     "id": "stevia-pura",

@@ -26,8 +26,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 94.9,
-        "regularPrice": 109.9,
+        "price": 114.9,
+        "regularPrice": 134.9,
         "weight": "1 kg",
         "format": "Bolsa Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -40,7 +40,7 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "caja-25kg",
         "name": "Caja Industrial 25 kg (Por Mayor / Granel)",
-        "price": 1749.9,
+        "price": 1499,
         "weight": "25 kg",
         "format": "Caja Corrugada Industrial (S/ 70.00/kg Mayorista)",
         "packagingType": "industrial-caja",
@@ -52,7 +52,7 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-CRE-2026-01"
       }
     ],
-    "price": 94.9,
+    "price": 114.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana Grado Farmacéutico (USP)",
     "coaRequired": true,
@@ -67,8 +67,8 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "HPLC / USP",
       "coaPdf": "docs/coa/coa-creatina-monohidratada.pdf"
     },
-    "regularPrice": 109.9,
-    "discountBadge": "-14% WEB",
+    "regularPrice": 134.9,
+    "discountBadge": "-15% WEB",
     "highlightBadge": "🔥 MÁS VENDIDO",
     "seoSections": [
       {
@@ -163,33 +163,33 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 131.6,
-        "regularPrice": 149,
+        "price": 174.9,
+        "regularPrice": 199.9,
         "weight": "1 kg",
         "format": "Bolsa Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
         "sku": "BIO-WPC-BOL-1K",
         "image": "img/products/proteina-suero-leche-80-bolsa-1kg.jpg",
         "weightGrams": 1000,
-        "stockStatus": "out_of_stock",
+        "stockStatus": "in_stock",
         "activeLotId": "BN-WPC-2026-01"
       },
       {
         "id": "saco-20kg",
-        "name": "Saco Industrial 20 kg (Mayorista / Granel)",
-        "price": 2240,
-        "weight": "20 kg",
+        "name": "Saco Industrial 25 kg (Mayorista / Granel)",
+        "price": 2199,
+        "weight": "25 kg",
         "format": "Saco Kraft Multicapa de Alta Resistencia",
         "packagingType": "industrial-saco",
         "sku": "BIO-WPC-IND-20K",
         "image": "img/products/industrial/proteina-suero-leche-80-20kg.jpg",
         "isBulk": true,
-        "weightGrams": 20000,
-        "stockStatus": "out_of_stock",
+        "weightGrams": 25000,
+        "stockStatus": "in_stock",
         "activeLotId": "BN-WPC-2026-01"
       }
     ],
-    "price": 131.6,
+    "price": 174.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana (Wisconsin, USA)",
     "coaRequired": true,
@@ -204,8 +204,8 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "HPLC / USP",
       "coaPdf": "docs/coa/coa-whey-protein-80.pdf"
     },
-    "regularPrice": 149,
-    "discountBadge": "-12% WEB",
+    "regularPrice": 199.9,
+    "discountBadge": "-13% WEB",
     "highlightBadge": "💪 80% PROTEÍNA REAL",
     "description": "Concentrado de proteína de suero de leche (WPC 80) obtenido por ultrafiltración a baja temperatura. Conserva todas las fracciones bioactivas (inmunoglobulinas, lactoferrina) con un perfil completo de aminoácidos esenciales y BCAAs naturales.",
     "benefits": [
@@ -292,7 +292,7 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "caja-25kg",
         "name": "Caja Industrial 25 kg (Mayorista / Granel)",
-        "price": 1450,
+        "price": 1319,
         "weight": "25 kg",
         "format": "Caja Corrugada Industrial con Doble Barrera Hermética",
         "packagingType": "industrial-caja",
@@ -391,8 +391,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 94.9,
-        "regularPrice": 114.9,
+        "price": 149.9,
+        "regularPrice": 174.9,
         "weight": "1 kg",
         "format": "Bolsa Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -417,7 +417,7 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-ARG-2026-01"
       }
     ],
-    "price": 94.9,
+    "price": 149.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana Grado Farmacéutico",
     "coaRequired": true,
@@ -432,8 +432,8 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "Titulación / Control Interno",
       "coaPdf": "docs/coa/coa-l-arginina.pdf"
     },
-    "regularPrice": 114.9,
-    "discountBadge": "-17% WEB",
+    "regularPrice": 174.9,
+    "discountBadge": "-14% WEB",
     "description": "Precursor natural directo del óxido nítrico (NO). Dilata los vasos sanguíneos, optimiza la llegada de nutrientes y oxígeno al tejido muscular y apoya la salud cardiovascular.",
     "benefits": [
       "Mejora notablemente la circulación sanguínea y el bombeo muscular.",
@@ -512,7 +512,7 @@ const BIONATIVA_PRODUCTS = [
         "sku": "BIO-SOY-BOL-1K",
         "image": "img/products/proteina-soya-vegetal-bolsa-1kg.jpg",
         "weightGrams": 1000,
-        "stockStatus": "in_stock",
+        "stockStatus": "out_of_stock",
         "activeLotId": "BN-SOY-2026-01"
       },
       {
@@ -526,7 +526,7 @@ const BIONATIVA_PRODUCTS = [
         "sku": "BIO-SOY-BOL-5K",
         "image": "img/products/proteina-soya-vegetal-bolsa-1kg.jpg",
         "weightGrams": 5000,
-        "stockStatus": "in_stock",
+        "stockStatus": "out_of_stock",
         "activeLotId": "BN-SOY-2026-01"
       },
       {
@@ -541,7 +541,7 @@ const BIONATIVA_PRODUCTS = [
         "image": "img/products/industrial/proteina-soya-vegetal-20kg.jpg",
         "isBulk": true,
         "weightGrams": 20000,
-        "stockStatus": "in_stock",
+        "stockStatus": "out_of_stock",
         "activeLotId": "BN-SOY-2026-01"
       }
     ],
@@ -633,8 +633,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 69.9,
-        "regularPrice": 84.9,
+        "price": 74.9,
+        "regularPrice": 89.9,
         "weight": "1 kg",
         "format": "Bolsa de Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -647,7 +647,7 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "saco-20kg",
         "name": "Saco Industrial 20 kg (Mayorista / Granel)",
-        "price": 1050,
+        "price": 949,
         "weight": "20 kg",
         "format": "Saco Industrial Kraft Multicapa Hermético",
         "packagingType": "industrial-saco",
@@ -659,7 +659,7 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-COL-2026-01"
       }
     ],
-    "price": 69.9,
+    "price": 74.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana (Bovino Pastoreo)",
     "coaRequired": true,
@@ -674,8 +674,8 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "HPLC / USP",
       "coaPdf": "docs/coa/coa-colageno-hidrolizado.pdf"
     },
-    "regularPrice": 84.9,
-    "discountBadge": "-18% WEB",
+    "regularPrice": 89.9,
+    "discountBadge": "-17% WEB",
     "highlightBadge": "✨ PÉPTIDOS BIOACTIVOS",
     "description": "Péptidos de colágeno bioactivos hidrolizados enzimáticamente. Al tener un peso molecular ultrabajo, se absorbe en más del 90% en el tracto digestivo estimulando la producción natural de colágeno en piel, cartílagos y ligamentos.",
     "benefits": [
@@ -761,7 +761,7 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "caja-25kg",
         "name": "Caja Industrial 25 kg (Mayorista / Granel)",
-        "price": 1280,
+        "price": 1079,
         "weight": "25 kg",
         "format": "Caja Corrugada Industrial con Doble Barrera Hermética",
         "packagingType": "industrial-caja",
@@ -875,7 +875,7 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "caja-25kg",
         "name": "Caja Industrial 25 kg (Mayorista / Granel)",
-        "price": 2050,
+        "price": 1799,
         "weight": "25 kg",
         "format": "Caja Corrugada Industrial con Doble Barrera Hermética",
         "packagingType": "industrial-caja",
@@ -966,8 +966,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 119.9,
-        "regularPrice": 139.9,
+        "price": 149.9,
+        "regularPrice": 174.9,
         "weight": "1 kg",
         "format": "Bolsa Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -980,7 +980,7 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "tambor-25kg",
         "name": "Tambor Industrial 25 kg (Mayorista / Granel)",
-        "price": 2849.9,
+        "price": 2149,
         "weight": "25 kg",
         "format": "Tambor de Fibra Kraft con Aro Metálico",
         "packagingType": "industrial-tambor",
@@ -992,7 +992,7 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-ESP-2026-01"
       }
     ],
-    "price": 119.9,
+    "price": 149.9,
     "unit": "1KG",
     "origin": "Cultivo Certificado Grado Americano",
     "coaRequired": true,
@@ -1007,7 +1007,7 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "HPLC / USP",
       "coaPdf": "docs/coa/coa-espirulina-pura.pdf"
     },
-    "regularPrice": 139.9,
+    "regularPrice": 174.9,
     "discountBadge": "-14% WEB",
     "highlightBadge": "🌿 SUPERALIMENTO 100%",
     "description": "Microalga catalogada como uno de los alimentos más densos en nutrientes del planeta por la OMS y la NASA. Fuente excepcional de ficocianina, hierro de fácil asimilación, clorofila y aminoácidos.",
@@ -1080,7 +1080,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 194.6,
+        "price": 254.9,
+        "regularPrice": 299.9,
         "weight": "1 kg",
         "format": "Bolsa Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -1093,7 +1094,7 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "tambor-25kg",
         "name": "Tambor Industrial 25 kg (Mayorista / Granel)",
-        "price": 4100,
+        "price": 3479,
         "weight": "25 kg",
         "format": "Tambor de Fibra Kraft con Aro Metálico",
         "packagingType": "industrial-tambor",
@@ -1105,7 +1106,7 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-TEV-2026-01"
       }
     ],
-    "price": 194.6,
+    "price": 254.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana Estandarizada",
     "coaRequired": true,
@@ -1120,6 +1121,8 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "UV / USP",
       "coaPdf": "docs/coa/coa-te-verde-extracto.pdf"
     },
+    "regularPrice": 299.9,
+    "discountBadge": "-15% WEB",
     "description": "Extracto concentrado de Camellia sinensis con altísima concentración de catequinas y antioxidantes celulares. Estimula la termogénesis natural y protege las células contra el daño oxidativo y el envejecimiento prematuro.",
     "benefits": [
       "Acelera el gasto metabólico favoreciendo la oxidación de grasas.",
@@ -1334,7 +1337,7 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "caja-25kg",
         "name": "Caja Industrial 25 kg (Mayorista / Granel)",
-        "price": 1190,
+        "price": 1149,
         "weight": "25 kg",
         "format": "Caja Corrugada Industrial con Doble Barrera Hermética",
         "packagingType": "industrial-caja",
@@ -1448,7 +1451,7 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "caja-25kg",
         "name": "Caja Industrial 25 kg (Mayorista / Granel)",
-        "price": 425,
+        "price": 375,
         "weight": "25 kg",
         "format": "Caja Corrugada Industrial con Doble Barrera Hermética",
         "packagingType": "industrial-caja",
@@ -1774,8 +1777,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 189,
-        "regularPrice": 229,
+        "price": 219.9,
+        "regularPrice": 259.9,
         "weight": "1 kg",
         "format": "Bolsa Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -1788,7 +1791,7 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "tambor-25kg",
         "name": "Tambor Industrial 25 kg (Mayorista / Granel)",
-        "price": 2750,
+        "price": 3199,
         "weight": "25 kg",
         "format": "Tambor de Fibra Kraft con Aro Metálico",
         "packagingType": "industrial-tambor",
@@ -1800,7 +1803,7 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-ASH-2026-01"
       }
     ],
-    "price": 189,
+    "price": 219.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana Estandarizada",
     "coaRequired": true,
@@ -1815,8 +1818,8 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "USP - HPLC",
       "coaPdf": "docs/coa/coa-ashwagandha.pdf"
     },
-    "regularPrice": 229,
-    "discountBadge": "-17% WEB",
+    "regularPrice": 259.9,
+    "discountBadge": "-15% WEB",
     "highlightBadge": "🧘 ADAPTÓGENO PURO",
     "description": "El adaptógeno ayurvédico rey para regular el eje hipotálamo-hipófisis-adrenal (HHA). Disminuye los niveles de cortisol circulante, modula la respuesta ante situaciones de tensión, mejora la claridad mental y el sueño profundo.",
     "benefits": [
@@ -1867,214 +1870,6 @@ const BIONATIVA_PRODUCTS = [
     "complementaryProductIds": [
       "citrato-de-magnesio",
       "glicinato-de-magnesio"
-    ]
-  },
-  {
-    "id": "sulfato-de-condroitina",
-    "skuMaster": "BIO-CON",
-    "brand": "bionativa-lab",
-    "name": "Sulfato de Condroitina 100% Puro Grado Farmacéutico",
-    "shortName": "Sulfato de Condroitina",
-    "category": "salud-articular",
-    "categoryName": "Salud Articular, Belleza y Vitalidad",
-    "badge": "Regenerador Articular",
-    "rating": 4.8,
-    "reviewsCount": 52,
-    "image": "img/products/sulfato-de-condroitina-bolsa-1kg.jpg",
-    "hasVariants": true,
-    "defaultVariant": "bolsa-1kg",
-    "variants": [
-      {
-        "id": "bolsa-1kg",
-        "name": "Bolsa de Polietileno 1 kg",
-        "price": 249,
-        "regularPrice": 299,
-        "weight": "1 kg",
-        "format": "Bolsa Polietileno Sellada (Grado Alimentario)",
-        "packagingType": "bolsa",
-        "sku": "BIO-CON-BOL-1K",
-        "image": "img/products/sulfato-de-condroitina-bolsa-1kg.jpg",
-        "weightGrams": 1000,
-        "stockStatus": "in_stock",
-        "activeLotId": null
-      },
-      {
-        "id": "tambor-25kg",
-        "name": "Tambor Industrial 25 kg (Mayorista / Granel)",
-        "price": 3100,
-        "weight": "25 kg",
-        "format": "Tambor de Fibra Kraft con Aro Metálico",
-        "packagingType": "industrial-tambor",
-        "sku": "BIO-CON-IND-25K",
-        "image": "img/products/industrial/sulfato-de-condroitina-25kg.jpg",
-        "isBulk": true,
-        "weightGrams": 25000,
-        "stockStatus": "in_stock",
-        "activeLotId": null
-      }
-    ],
-    "price": 249,
-    "unit": "1KG",
-    "origin": "Materia Prima Importada Certificada (Bovina)",
-    "coaRequired": false,
-    "coaCertified": true,
-    "coaPurity": "99.0% Pureza Titulada HPLC",
-    "regularPrice": 299,
-    "discountBadge": "-17% WEB",
-    "description": "Componente estructural clave de la matriz extracelular del cartílago. Aporta elasticidad, retiene agua en el tejido conectivo y actúa en sinergia con la glucosamina para frenar el desgaste articular y mejorar la movilidad.",
-    "benefits": [
-      "Frena la degeneración del cartílago articular en rodillas y columna.",
-      "Estimula la síntesis endógena de proteoglicanos y ácido hialurónico.",
-      "Alivia el dolor, rigidez y pérdida de flexibilidad articular crónica."
-    ],
-    "howToUse": "Tomar 1g a 1.2g diarios (media cucharadita dosificadora) disuelto en agua o jugo, idealmente junto con Glucosamina.",
-    "composition": "100% Sulfato de Condroitina sódica pura grado farmacéutico.",
-    "faqs": [
-      {
-        "q": "¿Cuál es el beneficio de tomar condroitina con glucosamina?",
-        "a": "Es la combinación con mayor respaldo científico para el alivio del dolor osteoarticular. La glucosamina estimula la matriz de cartílago y la condroitina bloquea las enzimas líticas destructoras del tejido articular."
-      }
-    ],
-    "dosage": {
-      "administrationRoute": "oral",
-      "recommendedAmount": 1.2,
-      "unit": "g",
-      "frequencyText": "1 vez al día con comidas",
-      "scoopEquivalent": "1/2 cucharadita dosificadora (1200mg)",
-      "timingText": "Junto al almuerzo con abundante agua",
-      "minDose": 0.8,
-      "maxDose": 1.5
-    },
-    "technicalSpecs": {
-      "chemicalForm": "Sulfato de Condroitina Sódica Bovina (>90%)",
-      "composition": "100% Sulfato de Condroitina sódica pura grado farmacéutico.",
-      "grade": "Grado Farmacéutico USP",
-      "appearance": "Polvo fino blanco a crema pálido",
-      "solubility": "Soluble en agua formando una solución ligeramente viscosa",
-      "meshOrConcentration": "80 Mesh",
-      "casNumber": "9007-28-7",
-      "allergens": [
-        "Libre de gluten",
-        "Libre de lactosa"
-      ]
-    },
-    "responsibleUse": {
-      "instructions": "Disolver en agua o mezclar con zumo junto con Glucosamina.",
-      "warnings": [
-        "No superar la dosis diaria recomendada.",
-        "Consulte a su médico en caso de embarazo, lactancia o condición clínica."
-      ],
-      "storage": "Almacenar bien cerrado en ambiente seco.",
-      "shelfLifeMonths": 36
-    },
-    "complementaryProductIds": [
-      "glucosamina-sulfato",
-      "colageno-hidrolizado",
-      "ascorbato-de-sodio"
-    ]
-  },
-  {
-    "id": "l-carnitina-base",
-    "skuMaster": "BIO-CAR",
-    "brand": "bionativa-lab",
-    "name": "L-Carnitina Base Pura Grado USP (Metabolismo y Definición)",
-    "shortName": "L-Carnitina Base",
-    "category": "fuerza-deporte",
-    "categoryName": "Fuerza y Rendimiento Deportivo",
-    "badge": "Metabolismo & Energía",
-    "rating": 4.8,
-    "reviewsCount": 68,
-    "image": "img/products/l-carnitina-base-bolsa-1kg.jpg",
-    "hasVariants": true,
-    "defaultVariant": "bolsa-1kg",
-    "variants": [
-      {
-        "id": "bolsa-1kg",
-        "name": "Bolsa de Polietileno 1 kg",
-        "price": 129.9,
-        "regularPrice": 155.9,
-        "weight": "1 kg",
-        "format": "Bolsa Polietileno Sellada (Grado Alimentario)",
-        "packagingType": "bolsa",
-        "sku": "BIO-CAR-BOL-1K",
-        "image": "img/products/l-carnitina-base-bolsa-1kg.jpg",
-        "weightGrams": 1000,
-        "stockStatus": "in_stock",
-        "activeLotId": null
-      },
-      {
-        "id": "tambor-25kg",
-        "name": "Tambor Industrial 25 kg (Mayorista / Granel)",
-        "price": 1650,
-        "weight": "25 kg",
-        "format": "Tambor de Fibra Kraft con Aro Metálico",
-        "packagingType": "industrial-tambor",
-        "sku": "BIO-CAR-IND-25K",
-        "image": "img/products/industrial/l-carnitina-base-25kg.jpg",
-        "isBulk": true,
-        "weightGrams": 25000,
-        "stockStatus": "in_stock",
-        "activeLotId": null
-      }
-    ],
-    "price": 129.9,
-    "unit": "1KG",
-    "origin": "Materia Prima Americana Grado Farmacéutico",
-    "coaRequired": false,
-    "coaCertified": true,
-    "coaPurity": "99.5% Purity HPLC Tested",
-    "regularPrice": 155.9,
-    "discountBadge": "-17% WEB",
-    "description": "Aminoácido transportador fundamental que moviliza los ácidos grasos de cadena larga hacia el interior de las mitocondrias celulares, donde son oxidados para transformarse en ATP y energía biológica.",
-    "benefits": [
-      "Favorece el uso de depósitos grasos como combustible metabólico.",
-      "Incrementa la resistencia aeróbica y reduce la acumulación de lactato.",
-      "Optimiza la recuperación muscular post-ejercicio y protege el endotelio."
-    ],
-    "howToUse": "Tomar 2g a 3g unos 30-45 minutos antes de la sesión de entrenamiento aeróbico o cardiovascular en agua o bebida ligera.",
-    "composition": "100% L-Carnitina Base pura grado USP sin saborizantes ni aditivos.",
-    "faqs": [
-      {
-        "q": "¿La L-Carnitina base es higroscópica?",
-        "a": "Sí, es una materia prima que absorbe humedad del aire con rapidez. Mantener el envase herméticamente cerrado o refrigerar en épocas húmedas."
-      }
-    ],
-    "dosage": {
-      "administrationRoute": "oral",
-      "recommendedAmount": 2,
-      "unit": "g",
-      "frequencyText": "1 vez al día",
-      "scoopEquivalent": "1/2 cucharadita dosificadora (2000mg)",
-      "timingText": "30 a 45 minutos antes del entrenamiento cardiovascular",
-      "minDose": 1,
-      "maxDose": 3
-    },
-    "technicalSpecs": {
-      "chemicalForm": "L-Carnitina Base Pura (Levocarnitina)",
-      "composition": "100% L-Carnitina Base pura grado USP sin saborizantes ni aditivos.",
-      "grade": "Grado Farmacéutico USP",
-      "appearance": "Polvo cristalino blanco higroscópico",
-      "solubility": "Altamente soluble en agua",
-      "meshOrConcentration": "80 Mesh",
-      "casNumber": "541-15-1",
-      "allergens": [
-        "Libre de gluten",
-        "Libre de lactosa"
-      ]
-    },
-    "responsibleUse": {
-      "instructions": "Disolver en agua antes del entrenamiento.",
-      "warnings": [
-        "Materia prima muy higroscópica: cerrar la tapa inmediatamente tras usar.",
-        "No tomar tarde en la noche si causa activación."
-      ],
-      "storage": "Mantener con desecante y cerrado herméticamente.",
-      "shelfLifeMonths": 36
-    },
-    "complementaryProductIds": [
-      "te-verde-extracto",
-      "creatina-monohidratada",
-      "arginina-pura"
     ]
   },
   {
