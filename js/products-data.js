@@ -26,8 +26,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 114.9,
-        "regularPrice": 134.9,
+        "price": 89.9,
+        "regularPrice": 109.9,
         "weight": "1 kg",
         "format": "Bolsa Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -52,7 +52,7 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-CRE-2026-01"
       }
     ],
-    "price": 114.9,
+    "price": 89.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana Grado Farmacéutico (USP)",
     "coaRequired": true,
@@ -67,8 +67,8 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "HPLC / USP",
       "coaPdf": "docs/coa/coa-creatina-monohidratada.pdf"
     },
-    "regularPrice": 134.9,
-    "discountBadge": "-15% WEB",
+    "regularPrice": 109.9,
+    "discountBadge": "-18% WEB",
     "highlightBadge": "🔥 MÁS VENDIDO",
     "seoSections": [
       {
@@ -163,8 +163,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 174.9,
-        "regularPrice": 199.9,
+        "price": 124.9,
+        "regularPrice": 149.9,
         "weight": "1 kg",
         "format": "Bolsa Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -189,7 +189,7 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-WPC-2026-01"
       }
     ],
-    "price": 174.9,
+    "price": 124.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana (Wisconsin, USA)",
     "coaRequired": true,
@@ -204,8 +204,8 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "HPLC / USP",
       "coaPdf": "docs/coa/coa-whey-protein-80.pdf"
     },
-    "regularPrice": 199.9,
-    "discountBadge": "-13% WEB",
+    "regularPrice": 149.9,
+    "discountBadge": "-17% WEB",
     "highlightBadge": "💪 80% PROTEÍNA REAL",
     "description": "Concentrado de proteína de suero de leche (WPC 80) obtenido por ultrafiltración a baja temperatura. Conserva todas las fracciones bioactivas (inmunoglobulinas, lactoferrina) con un perfil completo de aminoácidos esenciales y BCAAs naturales.",
     "benefits": [
@@ -278,8 +278,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 89.9,
-        "regularPrice": 109.9,
+        "price": 79.9,
+        "regularPrice": 99.9,
         "weight": "1 kg",
         "format": "Bolsa de Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -304,7 +304,7 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-GLU-2026-01"
       }
     ],
-    "price": 89.9,
+    "price": 79.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana Grado Fermentación Vegetal",
     "coaRequired": true,
@@ -319,8 +319,8 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "HPLC / USP",
       "coaPdf": "docs/coa/coa-l-glutamina.pdf"
     },
-    "regularPrice": 109.9,
-    "discountBadge": "-18% WEB",
+    "regularPrice": 99.9,
+    "discountBadge": "-20% WEB",
     "description": "L-Glutamina pura de origen vegetal por fermentación natural. El aminoácido más abundante en el músculo y el combustible primordial de los enterocitos (células del intestino) y el sistema inmune.",
     "benefits": [
       "Evita la pérdida y degradación de masa muscular (anticatabólico).",
@@ -391,8 +391,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 149.9,
-        "regularPrice": 174.9,
+        "price": 69.9,
+        "regularPrice": 89.9,
         "weight": "1 kg",
         "format": "Bolsa Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -417,7 +417,7 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-ARG-2026-01"
       }
     ],
-    "price": 149.9,
+    "price": 69.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana Grado Farmacéutico",
     "coaRequired": true,
@@ -432,8 +432,8 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "Titulación / Control Interno",
       "coaPdf": "docs/coa/coa-l-arginina.pdf"
     },
-    "regularPrice": 174.9,
-    "discountBadge": "-14% WEB",
+    "regularPrice": 89.9,
+    "discountBadge": "-22% WEB",
     "description": "Precursor natural directo del óxido nítrico (NO). Dilata los vasos sanguíneos, optimiza la llegada de nutrientes y oxígeno al tejido muscular y apoya la salud cardiovascular.",
     "benefits": [
       "Mejora notablemente la circulación sanguínea y el bombeo muscular.",
@@ -504,8 +504,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 62.9,
-        "regularPrice": 74.9,
+        "price": 57.9,
+        "regularPrice": 69.9,
         "weight": "1 kg",
         "format": "Bolsa Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -545,7 +545,7 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-SOY-2026-01"
       }
     ],
-    "price": 62.9,
+    "price": 57.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana No-GMO",
     "coaRequired": true,
@@ -560,8 +560,8 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "HPLC / USP",
       "coaPdf": "docs/coa/coa-proteina-soya.pdf"
     },
-    "regularPrice": 74.9,
-    "discountBadge": "-16% WEB",
+    "regularPrice": 69.9,
+    "discountBadge": "-17% WEB",
     "highlightBadge": "🌱 90% AISLADO VEGANO",
     "description": "Proteína vegetal pura extraída de soya no transgénica. Contiene todos los 9 aminoácidos esenciales, con altísimo contenido de glutamina y arginina natural. Textura suave ideal para batidos y repostería fitness.",
     "benefits": [
@@ -633,8 +633,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 74.9,
-        "regularPrice": 89.9,
+        "price": 69.9,
+        "regularPrice": 84.9,
         "weight": "1 kg",
         "format": "Bolsa de Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -659,7 +659,7 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-COL-2026-01"
       }
     ],
-    "price": 74.9,
+    "price": 69.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana (Bovino Pastoreo)",
     "coaRequired": true,
@@ -674,8 +674,8 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "HPLC / USP",
       "coaPdf": "docs/coa/coa-colageno-hidrolizado.pdf"
     },
-    "regularPrice": 89.9,
-    "discountBadge": "-17% WEB",
+    "regularPrice": 84.9,
+    "discountBadge": "-18% WEB",
     "highlightBadge": "✨ PÉPTIDOS BIOACTIVOS",
     "description": "Péptidos de colágeno bioactivos hidrolizados enzimáticamente. Al tener un peso molecular ultrabajo, se absorbe en más del 90% en el tracto digestivo estimulando la producción natural de colágeno en piel, cartílagos y ligamentos.",
     "benefits": [
@@ -747,8 +747,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 79.9,
-        "regularPrice": 95.9,
+        "price": 74.9,
+        "regularPrice": 89.9,
         "weight": "1 kg",
         "format": "Bolsa de Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -773,7 +773,7 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-GLS-2026-01"
       }
     ],
-    "price": 79.9,
+    "price": 74.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana Certificada",
     "coaRequired": true,
@@ -788,7 +788,7 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "HPLC / USP",
       "coaPdf": "docs/coa/coa-glucosamina-sulfato.pdf"
     },
-    "regularPrice": 95.9,
+    "regularPrice": 89.9,
     "discountBadge": "-17% WEB",
     "highlightBadge": "🦴 SALUD ARTICULAR",
     "description": "Componente esencial de los glucosaminoglicanos y proteoglicanos del cartílago articular y líquido sinovial. Ideal para deportistas con alto impacto articular y personas con osteoartritis o rigidez matutina.",
@@ -861,8 +861,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 129.9,
-        "regularPrice": 155.9,
+        "price": 98.9,
+        "regularPrice": 119.9,
         "weight": "1 kg",
         "format": "Bolsa de Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -887,14 +887,14 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": null
       }
     ],
-    "price": 129.9,
+    "price": 98.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana Grado USP / FCC",
     "coaRequired": false,
     "coaCertified": true,
     "coaPurity": "99.8% Grado Farmacéutico",
-    "regularPrice": 155.9,
-    "discountBadge": "-17% WEB",
+    "regularPrice": 119.9,
+    "discountBadge": "-18% WEB",
     "highlightBadge": "🍊 VITAMINA C ALCALINA",
     "description": "Forma amortiguada (tamponada) y no ácida de la Vitamina C. Con un pH neutro entre 7.0 y 8.0, permite megadosis de antioxidantes sin irritar el estómago, acidez gástrica ni reflujo.",
     "benefits": [
@@ -966,8 +966,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 149.9,
-        "regularPrice": 174.9,
+        "price": 109.9,
+        "regularPrice": 129.9,
         "weight": "1 kg",
         "format": "Bolsa Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -992,7 +992,7 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-ESP-2026-01"
       }
     ],
-    "price": 149.9,
+    "price": 109.9,
     "unit": "1KG",
     "origin": "Cultivo Certificado Grado Americano",
     "coaRequired": true,
@@ -1007,8 +1007,8 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "HPLC / USP",
       "coaPdf": "docs/coa/coa-espirulina-pura.pdf"
     },
-    "regularPrice": 174.9,
-    "discountBadge": "-14% WEB",
+    "regularPrice": 129.9,
+    "discountBadge": "-15% WEB",
     "highlightBadge": "🌿 SUPERALIMENTO 100%",
     "description": "Microalga catalogada como uno de los alimentos más densos en nutrientes del planeta por la OMS y la NASA. Fuente excepcional de ficocianina, hierro de fácil asimilación, clorofila y aminoácidos.",
     "benefits": [
@@ -1080,8 +1080,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 254.9,
-        "regularPrice": 299.9,
+        "price": 164.9,
+        "regularPrice": 194.9,
         "weight": "1 kg",
         "format": "Bolsa Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -1106,7 +1106,7 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-TEV-2026-01"
       }
     ],
-    "price": 254.9,
+    "price": 164.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana Estandarizada",
     "coaRequired": true,
@@ -1121,7 +1121,7 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "UV / USP",
       "coaPdf": "docs/coa/coa-te-verde-extracto.pdf"
     },
-    "regularPrice": 299.9,
+    "regularPrice": 194.9,
     "discountBadge": "-15% WEB",
     "description": "Extracto concentrado de Camellia sinensis con altísima concentración de catequinas y antioxidantes celulares. Estimula la termogénesis natural y protege las células contra el daño oxidativo y el envejecimiento prematuro.",
     "benefits": [
@@ -1195,8 +1195,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 39.9,
-        "regularPrice": 49.9,
+        "price": 44.9,
+        "regularPrice": 54.9,
         "weight": "1 kg",
         "format": "Bolsa de Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -1221,7 +1221,7 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-CMG-2026-01"
       }
     ],
-    "price": 39.9,
+    "price": 44.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana Grado USP",
     "coaRequired": true,
@@ -1236,8 +1236,8 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "HPLC / USP",
       "coaPdf": "docs/coa/coa-citrato-magnesio.pdf"
     },
-    "regularPrice": 49.9,
-    "discountBadge": "-20% WEB",
+    "regularPrice": 54.9,
+    "discountBadge": "-18% WEB",
     "highlightBadge": "🔥 MÁS VENDIDO",
     "seoSections": [
       {
@@ -1323,8 +1323,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 79.9,
-        "regularPrice": 95.9,
+        "price": 64.9,
+        "regularPrice": 79.9,
         "weight": "1 kg",
         "format": "Bolsa de Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -1349,7 +1349,7 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-GMG-2026-01"
       }
     ],
-    "price": 79.9,
+    "price": 64.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana Grado Quelado Puro",
     "coaRequired": true,
@@ -1364,8 +1364,8 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "HPLC / USP",
       "coaPdf": "docs/coa/coa-bisglicinato-magnesio.pdf"
     },
-    "regularPrice": 95.9,
-    "discountBadge": "-17% WEB",
+    "regularPrice": 79.9,
+    "discountBadge": "-19% WEB",
     "highlightBadge": "🌙 NOBLE & QUELADO",
     "description": "La forma más avanzada y delicada de magnesio. Al estar unido a dos moléculas de glicina, no causa efecto laxante ni malestar gástrico. Cruza con facilidad hacia el sistema nervioso central promoviendo relajación cerebral profunda y sueño REM.",
     "benefits": [
@@ -1437,8 +1437,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 32.9,
-        "regularPrice": 39.9,
+        "price": 34.9,
+        "regularPrice": 42.9,
         "weight": "1 kg",
         "format": "Bolsa de Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -1463,7 +1463,7 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-CLMG-2026-01"
       }
     ],
-    "price": 32.9,
+    "price": 34.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana Grado Farmacéutico",
     "coaRequired": true,
@@ -1478,8 +1478,8 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "BP / USPNF / FCC",
       "coaPdf": "docs/coa/coa-cloruro-magnesio.pdf"
     },
-    "regularPrice": 39.9,
-    "discountBadge": "-18% WEB",
+    "regularPrice": 42.9,
+    "discountBadge": "-19% WEB",
     "highlightBadge": "⚡ SAL MINERAL PURA",
     "description": "La sal clásica de magnesio más tradicional en Perú. Altamente biodisponible y desintoxicante. Aporta iones de cloro y magnesio esenciales para el equilibrio electrolítico, la fijación de calcio en huesos y el alivio articular.",
     "benefits": [
@@ -1551,8 +1551,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 49.9,
-        "regularPrice": 59.9,
+        "price": 44.9,
+        "regularPrice": 54.9,
         "weight": "1 kg",
         "format": "Bolsa de Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -1577,7 +1577,7 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-CPOT-2026-01"
       }
     ],
-    "price": 49.9,
+    "price": 44.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana Grado USP / FCC",
     "coaRequired": true,
@@ -1592,8 +1592,8 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "FCC",
       "coaPdf": "docs/coa/coa-citrato-potasio.pdf"
     },
-    "regularPrice": 59.9,
-    "discountBadge": "-17% WEB",
+    "regularPrice": 54.9,
+    "discountBadge": "-18% WEB",
     "description": "Sal potásica que alcaliniza la orina y equilibra el exceso de sodio en la dieta moderna. Mineral electrolítico indispensable para la regulación de la tensión arterial y la prevención de la formación de cristales renales.",
     "benefits": [
       "Ayuda a regular los niveles de presión arterial contrarrestando el sodio.",
@@ -1664,8 +1664,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 24.9,
-        "regularPrice": 29.9,
+        "price": 26.9,
+        "regularPrice": 32.9,
         "weight": "1 kg",
         "format": "Bolsa de Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -1690,7 +1690,7 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-EPS-2026-01"
       }
     ],
-    "price": 24.9,
+    "price": 26.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana Grado USP",
     "coaRequired": true,
@@ -1705,8 +1705,8 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "USP",
       "coaPdf": "docs/coa/coa-sal-de-epsom.pdf"
     },
-    "regularPrice": 29.9,
-    "discountBadge": "-17% WEB",
+    "regularPrice": 32.9,
+    "discountBadge": "-18% WEB",
     "highlightBadge": "🛁 PURIFICACIÓN PURA",
     "description": "Sulfato de magnesio puro para baños de inmersión relajantes, pediluvios y desintoxicación corporal. El magnesio se absorbe de forma transdérmica relajando los músculos sobrecargados y aliviando el estrés acumulado.",
     "benefits": [
@@ -1777,8 +1777,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 219.9,
-        "regularPrice": 259.9,
+        "price": 118.9,
+        "regularPrice": 144.9,
         "weight": "1 kg",
         "format": "Bolsa Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -1803,7 +1803,7 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-ASH-2026-01"
       }
     ],
-    "price": 219.9,
+    "price": 118.9,
     "unit": "1KG",
     "origin": "Materia Prima Americana Estandarizada",
     "coaRequired": true,
@@ -1818,8 +1818,8 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "USP - HPLC",
       "coaPdf": "docs/coa/coa-ashwagandha.pdf"
     },
-    "regularPrice": 259.9,
-    "discountBadge": "-15% WEB",
+    "regularPrice": 144.9,
+    "discountBadge": "-18% WEB",
     "highlightBadge": "🧘 ADAPTÓGENO PURO",
     "description": "El adaptógeno ayurvédico rey para regular el eje hipotálamo-hipófisis-adrenal (HHA). Disminuye los niveles de cortisol circulante, modula la respuesta ante situaciones de tensión, mejora la claridad mental y el sueño profundo.",
     "benefits": [
@@ -1892,8 +1892,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 84.9,
-        "regularPrice": 99.9,
+        "price": 69.9,
+        "regularPrice": 84.9,
         "weight": "1 kg",
         "format": "Bolsa Polietileno Sellada (Grado Alimenticio)",
         "packagingType": "bolsa",
@@ -1933,14 +1933,14 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": null
       }
     ],
-    "price": 84.9,
+    "price": 69.9,
     "unit": "1KG",
     "origin": "Materia Prima Grado Alimenticio (FCC / USP)",
     "coaRequired": false,
     "coaCertified": true,
     "coaPurity": "99.5% – 100% Pureza (18 – 60 mesh)",
-    "regularPrice": 99.9,
-    "discountBadge": "-15% WEB",
+    "regularPrice": 84.9,
+    "discountBadge": "-18% WEB",
     "seoSections": [
       {
         "heading": "Para qué se usa y principales aplicaciones",

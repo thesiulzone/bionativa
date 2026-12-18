@@ -14,11 +14,11 @@
       "mpn": "BIO-CRE-BOL-1K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "134900000",
+        "amountMicros": "109900000",
         "currencyCode": "PEN"
       },
       "salePrice": {
-        "amountMicros": "114900000",
+        "amountMicros": "89900000",
         "currencyCode": "PEN"
       },
       "itemGroupId": "BIO-CRE",
@@ -86,11 +86,11 @@
       "mpn": "BIO-WPC-BOL-1K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "199900000",
+        "amountMicros": "149900000",
         "currencyCode": "PEN"
       },
       "salePrice": {
-        "amountMicros": "174900000",
+        "amountMicros": "124900000",
         "currencyCode": "PEN"
       },
       "itemGroupId": "BIO-WPC",
@@ -158,11 +158,11 @@
       "mpn": "BIO-GLU-BOL-1K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "109900000",
+        "amountMicros": "99900000",
         "currencyCode": "PEN"
       },
       "salePrice": {
-        "amountMicros": "89900000",
+        "amountMicros": "79900000",
         "currencyCode": "PEN"
       },
       "itemGroupId": "BIO-GLU",
@@ -230,11 +230,11 @@
       "mpn": "BIO-ARG-BOL-1K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "174900000",
+        "amountMicros": "89900000",
         "currencyCode": "PEN"
       },
       "salePrice": {
-        "amountMicros": "149900000",
+        "amountMicros": "69900000",
         "currencyCode": "PEN"
       },
       "itemGroupId": "BIO-ARG",
@@ -302,11 +302,11 @@
       "mpn": "BIO-SOY-BOL-1K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "74900000",
+        "amountMicros": "69900000",
         "currencyCode": "PEN"
       },
       "salePrice": {
-        "amountMicros": "62900000",
+        "amountMicros": "57900000",
         "currencyCode": "PEN"
       },
       "itemGroupId": "BIO-SOY",
@@ -416,11 +416,11 @@
       "mpn": "BIO-COL-BOL-1K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "89900000",
+        "amountMicros": "84900000",
         "currencyCode": "PEN"
       },
       "salePrice": {
-        "amountMicros": "74900000",
+        "amountMicros": "69900000",
         "currencyCode": "PEN"
       },
       "itemGroupId": "BIO-COL",
@@ -488,11 +488,11 @@
       "mpn": "BIO-GLS-BOL-1K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "95900000",
+        "amountMicros": "89900000",
         "currencyCode": "PEN"
       },
       "salePrice": {
-        "amountMicros": "79900000",
+        "amountMicros": "74900000",
         "currencyCode": "PEN"
       },
       "itemGroupId": "BIO-GLS",
@@ -560,11 +560,11 @@
       "mpn": "BIO-ASC-BOL-1K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "155900000",
+        "amountMicros": "119900000",
         "currencyCode": "PEN"
       },
       "salePrice": {
-        "amountMicros": "129900000",
+        "amountMicros": "98900000",
         "currencyCode": "PEN"
       },
       "itemGroupId": "BIO-ASC",
@@ -632,11 +632,11 @@
       "mpn": "BIO-ESP-BOL-1K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "174900000",
+        "amountMicros": "129900000",
         "currencyCode": "PEN"
       },
       "salePrice": {
-        "amountMicros": "149900000",
+        "amountMicros": "109900000",
         "currencyCode": "PEN"
       },
       "itemGroupId": "BIO-ESP",
@@ -704,11 +704,11 @@
       "mpn": "BIO-TEV-BOL-1K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "299900000",
+        "amountMicros": "194900000",
         "currencyCode": "PEN"
       },
       "salePrice": {
-        "amountMicros": "254900000",
+        "amountMicros": "164900000",
         "currencyCode": "PEN"
       },
       "itemGroupId": "BIO-TEV",
@@ -776,11 +776,11 @@
       "mpn": "BIO-CMG-BOL-1K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "49900000",
+        "amountMicros": "54900000",
         "currencyCode": "PEN"
       },
       "salePrice": {
-        "amountMicros": "39900000",
+        "amountMicros": "44900000",
         "currencyCode": "PEN"
       },
       "itemGroupId": "BIO-CMG",
@@ -848,11 +848,11 @@
       "mpn": "BIO-GMG-BOL-1K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "95900000",
+        "amountMicros": "79900000",
         "currencyCode": "PEN"
       },
       "salePrice": {
-        "amountMicros": "79900000",
+        "amountMicros": "64900000",
         "currencyCode": "PEN"
       },
       "itemGroupId": "BIO-GMG",
@@ -920,11 +920,11 @@
       "mpn": "BIO-CLMG-BOL-1K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "39900000",
+        "amountMicros": "42900000",
         "currencyCode": "PEN"
       },
       "salePrice": {
-        "amountMicros": "32900000",
+        "amountMicros": "34900000",
         "currencyCode": "PEN"
       },
       "itemGroupId": "BIO-CLMG",
@@ -992,11 +992,11 @@
       "mpn": "BIO-CPOT-BOL-1K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "59900000",
+        "amountMicros": "54900000",
         "currencyCode": "PEN"
       },
       "salePrice": {
-        "amountMicros": "49900000",
+        "amountMicros": "44900000",
         "currencyCode": "PEN"
       },
       "itemGroupId": "BIO-CPOT",
@@ -1064,11 +1064,11 @@
       "mpn": "BIO-EPS-BOL-1K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "29900000",
+        "amountMicros": "32900000",
         "currencyCode": "PEN"
       },
       "salePrice": {
-        "amountMicros": "24900000",
+        "amountMicros": "26900000",
         "currencyCode": "PEN"
       },
       "itemGroupId": "BIO-EPS",
@@ -1136,11 +1136,11 @@
       "mpn": "BIO-ASH-BOL-1K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "259900000",
+        "amountMicros": "144900000",
         "currencyCode": "PEN"
       },
       "salePrice": {
-        "amountMicros": "219900000",
+        "amountMicros": "118900000",
         "currencyCode": "PEN"
       },
       "itemGroupId": "BIO-ASH",
@@ -1208,11 +1208,11 @@
       "mpn": "BIO-ERI-BOL-1K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "99900000",
+        "amountMicros": "84900000",
         "currencyCode": "PEN"
       },
       "salePrice": {
-        "amountMicros": "84900000",
+        "amountMicros": "69900000",
         "currencyCode": "PEN"
       },
       "itemGroupId": "BIO-ERI",
