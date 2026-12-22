@@ -135,45 +135,45 @@
     "productId": "proteina-soya-vegetal",
     "variantId": "bolsa-1kg",
     "warehouse": "lima-principal",
-    "stockAvailable": 0,
+    "stockAvailable": 25,
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
     "activeLotId": "BN-SOY-2026-01",
-    "updatedAt": "2026-12-17T13:10:00-05:00"
+    "updatedAt": "2026-12-22T13:20:00-05:00"
   },
   "BIO-SOY-POT-1K": {
     "productId": "proteina-soya-vegetal",
     "variantId": "pote-1kg",
     "warehouse": "lima-principal",
-    "stockAvailable": 0,
+    "stockAvailable": 25,
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
     "activeLotId": "BN-SOY-2026-01",
-    "updatedAt": "2026-12-17T13:10:00-05:00"
+    "updatedAt": "2026-12-22T13:20:00-05:00"
   },
   "BIO-SOY-BOL-5K": {
     "productId": "proteina-soya-vegetal",
     "variantId": "bolsa-5kg",
     "warehouse": "lima-principal",
-    "stockAvailable": 0,
+    "stockAvailable": 25,
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
     "activeLotId": "BN-SOY-2026-01",
-    "updatedAt": "2026-12-17T13:10:00-05:00"
+    "updatedAt": "2026-12-22T13:20:00-05:00"
   },
   "BIO-SOY-IND-20K": {
     "productId": "proteina-soya-vegetal",
     "variantId": "saco-20kg",
     "warehouse": "lima-principal",
-    "stockAvailable": 0,
+    "stockAvailable": 25,
     "stockReserved": 0,
     "minStockAlert": 5,
     "allowBackorder": false,
     "activeLotId": "BN-SOY-2026-01",
-    "updatedAt": "2026-12-17T13:10:00-05:00"
+    "updatedAt": "2026-12-22T13:20:00-05:00"
   },
   "BIO-COL-BOL-1K": {
     "productId": "colageno-hidrolizado",

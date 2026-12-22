@@ -512,7 +512,7 @@ const BIONATIVA_PRODUCTS = [
         "sku": "BIO-SOY-BOL-1K",
         "image": "img/products/proteina-soya-vegetal-bolsa-1kg.jpg",
         "weightGrams": 1000,
-        "stockStatus": "out_of_stock",
+        "stockStatus": "in_stock",
         "activeLotId": "BN-SOY-2026-01"
       },
       {
@@ -526,7 +526,7 @@ const BIONATIVA_PRODUCTS = [
         "sku": "BIO-SOY-BOL-5K",
         "image": "img/products/proteina-soya-vegetal-bolsa-1kg.jpg",
         "weightGrams": 5000,
-        "stockStatus": "out_of_stock",
+        "stockStatus": "in_stock",
         "activeLotId": "BN-SOY-2026-01"
       },
       {
@@ -541,7 +541,7 @@ const BIONATIVA_PRODUCTS = [
         "image": "img/products/industrial/proteina-soya-vegetal-20kg.jpg",
         "isBulk": true,
         "weightGrams": 20000,
-        "stockStatus": "out_of_stock",
+        "stockStatus": "in_stock",
         "activeLotId": "BN-SOY-2026-01"
       }
     ],
