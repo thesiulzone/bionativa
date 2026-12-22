@@ -302,11 +302,11 @@
       "mpn": "BIO-SOY-BOL-1K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "69900000",
+        "amountMicros": "94900000",
         "currencyCode": "PEN"
       },
       "salePrice": {
-        "amountMicros": "57900000",
+        "amountMicros": "79000000",
         "currencyCode": "PEN"
       },
       "itemGroupId": "BIO-SOY",
@@ -340,11 +340,11 @@
       "mpn": "BIO-SOY-BOL-5K",
       "identifierExists": false,
       "price": {
-        "amountMicros": "314900000",
+        "amountMicros": "395000000",
         "currencyCode": "PEN"
       },
       "salePrice": {
-        "amountMicros": "270900000",
+        "amountMicros": "250000000",
         "currencyCode": "PEN"
       },
       "itemGroupId": "BIO-SOY",
@@ -382,7 +382,7 @@
         "currencyCode": "PEN"
       },
       "salePrice": {
-        "amountMicros": "649900000",
+        "amountMicros": "639000000",
         "currencyCode": "PEN"
       },
       "itemGroupId": "BIO-SOY",

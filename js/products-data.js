@@ -504,8 +504,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-1kg",
         "name": "Bolsa de Polietileno 1 kg",
-        "price": 57.9,
-        "regularPrice": 69.9,
+        "price": 79,
+        "regularPrice": 94.9,
         "weight": "1 kg",
         "format": "Bolsa Polietileno Sellada (Formato Ahorro)",
         "packagingType": "bolsa",
@@ -518,8 +518,8 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "bolsa-5kg",
         "name": "Bolsa de Polietileno 5 kg",
-        "price": 270.9,
-        "regularPrice": 314.9,
+        "price": 250,
+        "regularPrice": 395,
         "weight": "5 kg",
         "format": "Bolsa Polietileno Sellada (Formato Familiar / Gym)",
         "packagingType": "bolsa",
@@ -532,7 +532,7 @@ const BIONATIVA_PRODUCTS = [
       {
         "id": "saco-20kg",
         "name": "Saco Industrial 20 kg (Mayorista / Granel)",
-        "price": 649.9,
+        "price": 639,
         "regularPrice": 769.9,
         "weight": "20 kg",
         "format": "Saco Kraft Multicapa de Alta Resistencia",
@@ -545,7 +545,7 @@ const BIONATIVA_PRODUCTS = [
         "activeLotId": "BN-SOY-2026-01"
       }
     ],
-    "price": 57.9,
+    "price": 79,
     "unit": "1KG",
     "origin": "Materia Prima Americana No-GMO",
     "coaRequired": true,
@@ -560,7 +560,7 @@ const BIONATIVA_PRODUCTS = [
       "assayMethod": "HPLC / USP",
       "coaPdf": "docs/coa/coa-proteina-soya.pdf"
     },
-    "regularPrice": 69.9,
+    "regularPrice": 94.9,
     "discountBadge": "-17% WEB",
     "highlightBadge": "🌱 90% AISLADO VEGANO",
     "description": "Proteína vegetal pura extraída de soya no transgénica. Contiene todos los 9 aminoácidos esenciales, con altísimo contenido de glutamina y arginina natural. Textura suave ideal para batidos y repostería fitness.",
