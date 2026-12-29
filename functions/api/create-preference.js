@@ -137,13 +137,13 @@ export async function onRequestPost({ request, env, waitUntil }) {
         destinationOffice: shippingDetails.destinationOffice || "",
         shippingCost: Number(checkout.shippingCost || 0)
       },
-      items: (checkout.items || []).map(it => ({
-        sku: it.id || "",
-        name: it.title || "Producto BioNativa",
-        variantName: "",
+      items: (checkout.erpItems || checkout.items || []).map(it => ({
+        sku: it.sku || it.id || "",
+        name: it.name || it.title || "Producto BioNativa",
+        variantName: it.variantName || "",
         quantity: Number(it.quantity || 1),
-        unitPrice: Number(it.unit_price || 0),
-        discount: 0
+        unitPrice: Number(it.unitPrice ?? it.unit_price ?? 0),
+        discount: Number(it.discount || 0)
       })),
       notes: `Términos aceptados: v${termsVersion} (${termsAcceptedAt})`
     }).catch(() => null);

@@ -190,3 +190,37 @@ test("Cloudflare worker routes payment verification to the server handler", asyn
     globalThis.fetch = originalFetch;
   }
 });
+
+test("RED: ignora linkBenefits arbitrarios enviados por el cliente sin respaldo en PROMOTIONS_KV", () => {
+  const result = buildCheckout(
+    {
+      items: [{ productId: "creatina-monohidratada", variantId: "bolsa-1kg", quantity: 1 }],
+      shippingId: "lima-express",
+      linkBenefits: {
+        discountType: "percent",
+        discountValue: 100,
+        freeShippingOver200: true
+      }
+    },
+    null
+  );
+
+  // Precio base: S/ 89.90 + S/ 12.00 envío + 4.71% comisión = S/ 106.70 (nunca 0 ni envío gratis)
+  assert.equal(result.shippingCost, 12);
+  assert.ok(result.total > 100, `Total manipulado detectado: ${result.total}`);
+});
+
+test("RED: expone erpItems con la cantidad real comprada y sin líneas de envío/recargo", () => {
+  const result = buildCheckout(
+    {
+      items: [{ productId: "creatina-monohidratada", variantId: "bolsa-1kg", quantity: 3 }],
+      shippingId: "lima-express"
+    },
+    null
+  );
+
+  assert.ok(Array.isArray(result.erpItems), "Falta result.erpItems para el ERP");
+  assert.equal(result.erpItems.length, 1);
+  assert.equal(result.erpItems[0].quantity, 3);
+  assert.equal(result.erpItems[0].unitPrice, 89.9);
+});

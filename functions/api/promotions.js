@@ -1,4 +1,40 @@
 const KV_KEY = "bionativa_promotions_config_v1";
+const ADMIN_WINDOW_MS = 5 * 60 * 1000;
+const MAX_ADMIN_ATTEMPTS = 10;
+const adminAttempts = new Map();
+
+function timingSafeEqual(a, b) {
+  const enc = new TextEncoder();
+  const ab = enc.encode(String(a || ""));
+  const bb = enc.encode(String(b || ""));
+  if (ab.length !== bb.length) return false;
+  let diff = 0;
+  for (let i = 0; i < ab.length; i += 1) {
+    diff |= ab[i] ^ bb[i];
+  }
+  return diff === 0;
+}
+
+function isAdminRateLimited(ip) {
+  const now = Date.now();
+  const entry = adminAttempts.get(ip);
+  if (!entry) return false;
+  if (now >= entry.resetAt) {
+    adminAttempts.delete(ip);
+    return false;
+  }
+  return entry.count >= MAX_ADMIN_ATTEMPTS;
+}
+
+function recordFailedAdmin(ip) {
+  const now = Date.now();
+  const entry = adminAttempts.get(ip);
+  if (!entry || now >= entry.resetAt) {
+    adminAttempts.set(ip, { count: 1, resetAt: now + ADMIN_WINDOW_MS });
+    return;
+  }
+  entry.count += 1;
+}
 
 /**
  * GET /api/promotions
@@ -46,13 +82,23 @@ export async function onRequestPost({ request, env }) {
     );
   }
 
+  const clientIp = request.headers.get("CF-Connecting-IP") || "local";
+  if (isAdminRateLimited(clientIp)) {
+    return Response.json(
+      { ok: false, error: "Demasiados intentos fallidos. Espera 5 minutos." },
+      { status: 429 }
+    );
+  }
+
   const providedKey = request.headers.get("X-Admin-Key") || "";
-  if (!providedKey || providedKey !== expectedKey) {
+  if (!providedKey || !timingSafeEqual(providedKey, expectedKey)) {
+    recordFailedAdmin(clientIp);
     return Response.json(
       { ok: false, error: "Clave de administrador incorrecta." },
       { status: 401 }
     );
   }
+  adminAttempts.delete(clientIp);
 
   try {
     const body = await request.json();

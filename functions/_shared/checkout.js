@@ -122,6 +122,8 @@ export function buildCheckout(body, promoConfig = null) {
       id: `${product.id}__${variant.id}`,
       productId: product.id,
       variantId: variant.id,
+      productName: product.name,
+      variantName: variant.name,
       title: `${product.name} — ${variant.name} (x${quantity})`,
       quantity,
       regularLineTotal: money(regularUnitPrice * quantity),
@@ -214,8 +216,10 @@ export function buildCheckout(body, promoConfig = null) {
     }
   }
 
-  // Descuento global exclusivo de enlace (% o importe fijo)
-  const linkBenefits = body?.linkBenefits && typeof body.linkBenefits === "object" ? body.linkBenefits : {};
+  // Descuento global exclusivo de enlace (% o importe fijo) solo si está respaldado por PROMOTIONS_KV
+  const linkBenefits = hasKvConfig && promoConfig.linkBenefits && typeof promoConfig.linkBenefits === "object"
+    ? promoConfig.linkBenefits
+    : {};
   const linkDiscType = linkBenefits.discountType;
   const linkDiscVal = Math.max(0, Number(linkBenefits.discountValue) || 0);
   if ((linkDiscType === "percent" || linkDiscType === "fixed_amount") && linkDiscVal > 0 && subtotal > 0) {
@@ -240,11 +244,27 @@ export function buildCheckout(body, promoConfig = null) {
   }));
   const allocatedProducts = money(finalItems.reduce((sum, item) => sum + item.unit_price, 0));
   if (subtotal > 0 && allocatedProducts !== subtotal) finalItems[0].unit_price = money(finalItems[0].unit_price + subtotal - allocatedProducts);
+
+  const erpItems = items.map((item, idx) => {
+    const allocatedLineTotal = finalItems[idx].unit_price;
+    return {
+      sku: item.id,
+      productId: item.productId,
+      variantId: item.variantId,
+      name: item.productName,
+      variantName: item.variantName,
+      quantity: item.quantity,
+      unitPrice: money(allocatedLineTotal / item.quantity),
+      discount: money(Math.max(0, item.regularLineTotal - allocatedLineTotal))
+    };
+  });
+
   if (shippingCost > 0) finalItems.push({ id: `envio-${body.shippingId}`, title: `Envío: ${shipping.name}`, quantity: 1, currency_id: "PEN", unit_price: shippingCost });
   if (cardFee > 0) finalItems.push({ id: "recargo-tarjeta-mp", title: "Comisión pasarela tarjeta (3.99% + IGV)", quantity: 1, currency_id: "PEN", unit_price: cardFee });
 
   return {
     items: finalItems,
+    erpItems,
     shippingCost,
     total: money(subtotal + shippingCost + cardFee),
     couponApplied,
